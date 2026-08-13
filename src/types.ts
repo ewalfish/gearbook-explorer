@@ -42,6 +42,13 @@ export interface GearRecord {
     country?: string
     year_introduced?: number
     year_discontinued?: number
+    /**
+     * Measured weight in integer grams — body-only for interchangeable-lens
+     * cameras, the complete camera for fixed-lens ones, the bare lens for
+     * lenses. Measured or absent, never estimated: a null here means no
+     * source stated one.
+     */
+    weight_g?: number
     variants?: Variant[]
     manual_url?: string
     /**

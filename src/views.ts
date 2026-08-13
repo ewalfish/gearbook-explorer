@@ -234,6 +234,10 @@ function cameraSpecFields(d: GearRecord['data']): SpecRow[] {
     ].filter(Boolean).join(' · ')
     rows.push({ label: 'Sensor', valueHtml: esc(s) })
   }
+  // Body-only grams for interchangeable-lens bodies, the complete camera for
+  // fixed-lens ones — the shipping-estimate fact, so it reads as a weight,
+  // not a bare number.
+  if (d.weight_g) rows.push({ label: 'Weight', valueHtml: esc(`${d.weight_g} g`) })
   if (d.country) rows.push({ label: 'Country', valueHtml: esc(d.country) })
   const years = yearsRange(d)
   if (years) rows.push({ label: 'Years', valueHtml: esc(years) })
@@ -254,6 +258,8 @@ function lensSpecFields(d: GearRecord['data']): SpecRow[] {
   if (d.filter_size) rows.push({ label: 'Filter size', valueHtml: esc(`${d.filter_size} mm`) })
   if (d.elements_groups) rows.push({ label: 'Elements / groups', valueHtml: esc(d.elements_groups) })
   if (d.min_focus) rows.push({ label: 'Min focus', valueHtml: esc(d.min_focus) })
+  // Bare-lens grams — no caps, no hood.
+  if (d.weight_g) rows.push({ label: 'Weight', valueHtml: esc(`${d.weight_g} g`) })
   const years = yearsRange(d)
   if (years) rows.push({ label: 'Years', valueHtml: esc(years) })
   return rows
