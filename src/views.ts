@@ -412,6 +412,42 @@ function lensShootingTodayText(d: GearRecord['data']): string {
   return parts.join(' ')
 }
 
+/**
+ * Focal-length presets. The bands are wide on purpose: under containment a
+ * narrow band excludes essentially every zoom (the median zoom spans 100mm),
+ * so these are sized to stay populated rather than to be optically exact. A
+ * user who genuinely wants 40–55mm types it into the custom range instead.
+ */
+export const FOCAL_PRESETS: ReadonlyArray<readonly [string, string, number, number]> = [
+  ['wide', 'Wide (under 35mm)', 0, 34.9],
+  ['normal', 'Normal (35–70mm)', 35, 70],
+  ['short-tele', 'Short tele (70–135mm)', 70, 135],
+  ['tele', 'Tele (135mm+)', 135, Infinity],
+]
+
+/** A preset key, or an explicit `min-max` in mm. Returns null when unparseable,
+ *  so a hand-edited URL degrades to "no focal filter" rather than to zero rows. */
+export function parseFocalBand(raw: string | null): [number, number] | null {
+  if (!raw) return null
+  const preset = FOCAL_PRESETS.find((p) => p[0] === raw)
+  if (preset) return [preset[2], preset[3]]
+  const m = /^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/.exec(raw)
+  if (!m) return null
+  const lo = parseFloat(m[1]), hi = parseFloat(m[2])
+  if (!(hi >= lo)) return null
+  return [lo, hi]
+}
+
+/** Labels for the derived frame-shape buckets — see frameShape() in data.ts. */
+export const SHAPE_LABELS: Readonly<Record<string, string>> = {
+  'square': 'Square (1:1)',
+  '5:4': '5:4',
+  '4:3': '4:3',
+  '3:2': '3:2',
+  'wide': 'Wide',
+  'pano': 'Panoramic',
+}
+
 /** Omitted entirely — not rendered with an empty paragraph — when the record
  *  carries too few fields to say anything true. */
 function fillerPanelsHtml(kind: Kind, d: GearRecord['data']): string {
@@ -843,8 +879,19 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const mount = params.get('mount')
   const manufacturer = params.get('manufacturer')
   const medium = params.get('medium')
+  const frame = params.get('frame')
+  const shape = params.get('shape')
   const sort = params.get('sort') === 'year' ? 'year' : 'name'
   const expand = params.get('expand')
+
+  // `focal` is either a preset key or an explicit "min-max" in mm. Presets are
+  // the primary control and a custom range the escape hatch, because a
+  // free-range control is a zero-result trap here: walking 5mm-wide bands
+  // across the M42 lenses, 69 of 99 return nothing under containment. A preset
+  // is pre-computed against the real distribution and shows its count before
+  // you click, which is the same promise every other facet on this page makes.
+  const focalRaw = params.get('focal')
+  const focalBand = parseFocalBand(focalRaw)
 
   // One predicate per facet param. The results list applies every one of
   // them; a facet GROUP's own counts apply every one EXCEPT its own — so
@@ -862,6 +909,18 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
     medium: medium ? (r) => r.medium === medium : null,
     mount: mount ? (r) => r.mounts.some((m) => slugify(m) === mount) : null,
     manufacturer: manufacturer ? (r) => slugify(r.manufacturer) === manufacturer : null,
+    frame: frame ? (r) => r.kind === 'camera' && r.frame === frame : null,
+    shape: shape ? (r) => r.kind === 'camera' && r.shape === shape : null,
+    // CONTAINMENT, not overlap: a lens matches a band only if its whole focal
+    // range sits inside it. Measured on the shipped asset, "40–55mm" returns
+    // 1,339 lenses under overlap — 676 of them zooms like 28–200mm that
+    // technically reach 50mm — against 662 under containment, of which ZERO
+    // are zooms. The second set is what someone asking for a 40–55mm lens
+    // pictures. There is deliberately no mode toggle: the overlap user ("what
+    // can I shoot at 50mm") is rare enough not to be worth a second stateful
+    // control on a page that is otherwise entirely links.
+    focal: focalBand ? (r) => r.kind === 'lens' && r.focalMin > 0
+      && r.focalMin >= focalBand[0] && r.focalMax <= focalBand[1] : null,
   }
   function filterExcept(...exclude: string[]): CatalogRecord[] {
     const active = Object.entries(predicates).filter(([k, p]) => p && !exclude.includes(k)).map(([, p]) => p!)
@@ -884,6 +943,12 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   if (medium) filters.push({ label: medium, param: 'medium' })
   if (mount) filters.push({ label: rows[0]?.mounts.find((m) => slugify(m) === mount) ?? mount, param: 'mount' })
   if (manufacturer) filters.push({ label: rows[0]?.manufacturer ?? manufacturer, param: 'manufacturer' })
+  if (frame) filters.push({ label: frame, param: 'frame' })
+  if (shape) filters.push({ label: SHAPE_LABELS[shape] ?? shape, param: 'shape' })
+  if (focalBand && focalRaw) {
+    const preset = FOCAL_PRESETS.find((p) => p[0] === focalRaw)
+    filters.push({ label: preset ? preset[1] : `${focalBand[0]}–${focalBand[1]}mm`, param: 'focal' })
+  }
 
   document.title = filters.length
     ? `${filters.map((f) => f.label).join(' · ')} — Gearbook`
@@ -999,6 +1064,9 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const formatBase = filterExcept('format')
   const mediumBase = filterExcept('medium').filter((r) => r.kind === 'camera')
   const mountBase = filterExcept('mount')
+  const frameBase = filterExcept('frame').filter((r) => r.kind === 'camera')
+  const shapeBase = filterExcept('shape').filter((r) => r.kind === 'camera')
+  const focalBase = filterExcept('focal').filter((r) => r.kind === 'lens')
 
   const mfrSorted = countBy((r) => r.manufacturer, mfrBase)
   const mfrTrunc = truncate('manufacturer', mfrSorted, (v) => manufacturer !== null && slugify(v) === manufacturer)
@@ -1048,6 +1116,50 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const mountTrunc = truncate('mount', mountSorted, (v) => mount !== null && slugify(v) === mount)
   const mountFacet = mountTrunc.lead + mountTrunc.entries.map(([v, n]) => facetLink('mount', slugify(v), v, n)).join('')
 
+  // Frame size, verbatim. 210 distinct values sounds unusable but the top 10
+  // cover 80.5% of the 13,249 cameras that have one and the whole tail below
+  // rank 30 is 136 values over 179 records — exactly the shape the existing
+  // top-10 + "Show all" truncation was built for. This is the facet that
+  // answers "find me 6×9": it is a single string, 1,195 records, rank 3.
+  const frameSorted = countBy((r) => r.frame, frameBase)
+  const frameTrunc = truncate('frame', frameSorted, (v) => v === frame)
+  const frameFacet = frameTrunc.lead + frameTrunc.entries.map(([v, n]) => facetLink('frame', v, v, n)).join('')
+
+  // Shape, derived. This is the facet that answers "find me squares", which
+  // the one above structurally cannot: square frames are 2,396 cameras spread
+  // over 37 distinct strings in three units, so they can only ever appear as
+  // 37 separate low-count rows there. Sorted by the bucket order rather than
+  // by count — a ratio scale reads oddly shuffled into frequency order.
+  const SHAPE_ORDER = ['square', '5:4', '4:3', '3:2', 'wide', 'pano']
+  const shapeCounts = new Map(countBy((r) => r.shape, shapeBase))
+  const shapeFacet = SHAPE_ORDER
+    .filter((v) => (shapeCounts.get(v) ?? 0) > 0 || v === shape)
+    .map((v) => facetLink('shape', v, SHAPE_LABELS[v] ?? v, shapeCounts.get(v) ?? 0)).join('')
+
+  // Focal length: presets, counted the same way every other facet is, so the
+  // number is visible before the click. `focalBase` already has every OTHER
+  // filter applied, so these counts respond to the mount you picked.
+  const focalFacet = FOCAL_PRESETS.map(([key, label, lo, hi]) => {
+    const n = focalBase.filter((r) => r.focalMin > 0 && r.focalMin >= lo && r.focalMax <= hi).length
+    return facetLink('focal', key, label, n)
+  }).join('')
+  // The escape hatch for a specific band. GET so it stays a plain link-shaped
+  // navigation like everything else, and it carries the other active params
+  // forward as hidden inputs rather than rebuilding them.
+  const focalCustom = `
+    <form class="facet-custom" data-focal-custom>
+      ${[...params].filter(([k]) => k !== 'focal' && k !== 'expand')
+        .map(([k, v]) => `<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')}
+      <label class="facet-custom-label">Custom range (mm)</label>
+      <span class="facet-custom-row">
+        <input type="number" name="fmin" min="0" step="1" placeholder="min" value="${esc(focalRaw && /^\d/.test(focalRaw) ? focalRaw.split('-')[0] : '')}" aria-label="Minimum focal length in mm">
+        <span aria-hidden="true">–</span>
+        <input type="number" name="fmax" min="0" step="1" placeholder="max" value="${esc(focalRaw && /^\d/.test(focalRaw) ? (focalRaw.split('-')[1] ?? '') : '')}" aria-label="Maximum focal length in mm">
+        <button type="submit">Apply</button>
+      </span>
+      <span class="facet-custom-count text-muted" data-focal-count aria-live="polite"></span>
+    </form>`
+
   // 'Name' is the pipeline's default order (no param); 'Year' is a view
   // preference, so — unlike a facet pick — it survives on `params` untouched
   // (expand included) rather than being explicitly carried forward.
@@ -1058,6 +1170,29 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
     return `<a class="sort-link${sort === value ? ' is-active' : ''}" data-facet="${esc(`sort:${value}`)}" href="#/browse?${next.toString()}">${label}</a>`
   }
   const sortControl = `<div class="sort-control"><span class="text-muted sort-control-label">Sort</span>${sortLink('name', 'Name')}${sortLink('year', 'Year')}</div>`
+
+  // Cameras vs Lenses is a SECTION choice, not another filter — it decides
+  // which questions the rest of the sidebar can even ask, so it sits above the
+  // grid as a segmented control rather than becoming a tenth facet group.
+  // Switching kind drops every axis that belongs to the other kind; carrying
+  // `body=slr` into a lens view would leave a chip nothing could satisfy.
+  const CAMERA_ONLY = ['body', 'traits', 'format', 'medium', 'frame', 'shape']
+  const LENS_ONLY = ['ltype', 'focal']
+  const kindLink = (value: '' | 'camera' | 'lens', label: string) => {
+    const next = new URLSearchParams(params)
+    next.delete('expand')
+    for (const p of [...CAMERA_ONLY, ...LENS_ONLY]) next.delete(p)
+    if (value) next.set('kind', value); else next.delete('kind')
+    const active = (kind ?? '') === value
+    const qs = next.toString()
+    const n = value ? catalog.filter((r) => r.kind === value).length : catalog.length
+    return `<a class="kind-link${active ? ' is-active' : ''}" data-facet="${esc(`kind:${value}`)}"${active ? ' aria-current="true"' : ''} href="#/browse${qs ? `?${qs}` : ''}">${esc(label)} <span class="text-muted">${n.toLocaleString('en-US')}</span></a>`
+  }
+  const kindControl = `<div class="kind-control" role="group" aria-label="Cameras or lenses">${kindLink('', 'Everything')}${kindLink('camera', 'Cameras')}${kindLink('lens', 'Lenses')}</div>`
+  // With no kind chosen the sidebar shows everything, as it always has — the
+  // control is an affordance, not a gate.
+  const showCameraFacets = kind !== 'lens'
+  const showLensFacets = kind !== 'camera'
 
   // Finding 2a: at phone width, ~70 facet values ahead of the first result
   // is a wall — render each group as a native <details> accordion instead.
@@ -1088,15 +1223,19 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
         <span class="text-muted browse-count">${rows.length.toLocaleString('en-US')} records</span>
         ${sortControl}
       </div>
+      ${kindControl}
       <div class="browse-grid">
         <aside class="facet-col">
           ${facetGroup('Manufacturer', mfrFacet, mfrTrunc.footer, { groupKey: 'manufacturer', active: manufacturer !== null, mobile: isMobile, searchable: mfrSorted.length > 10, persistentFooter: mfrDirectoryLink })}
-          ${facetGroup('Body type', bodyFacet, bodyTrunc.footer, { groupKey: 'body', active: body !== null, mobile: isMobile, searchable: bodySorted.length > 10 })}
-          ${facetGroup('Traits', traitsFacet, traitsTrunc.footer, { groupKey: 'traits', active: traits.length > 0, mobile: isMobile, searchable: traitsSorted.length > 10 })}
-          ${facetGroup('Lens type', ltypeFacet, ltypeTrunc.footer, { groupKey: 'ltype', active: ltype !== null, mobile: isMobile, searchable: ltypeSorted.length > 10 })}
-          ${facetGroup('Film format', formatFacet, formatTrunc.footer, { groupKey: 'format', active: format !== null, mobile: isMobile, searchable: formatSorted.length > 10 })}
-          ${facetGroup('Medium', mediumFacet, mediumTrunc.footer, { groupKey: 'medium', active: medium !== null, mobile: isMobile, searchable: mediumSorted.length > 10 })}
+          ${showCameraFacets ? facetGroup('Body type', bodyFacet, bodyTrunc.footer, { groupKey: 'body', active: body !== null, mobile: isMobile, searchable: bodySorted.length > 10 }) : ''}
+          ${showCameraFacets ? facetGroup('Traits', traitsFacet, traitsTrunc.footer, { groupKey: 'traits', active: traits.length > 0, mobile: isMobile, searchable: traitsSorted.length > 10 }) : ''}
+          ${showLensFacets ? facetGroup('Lens type', ltypeFacet, ltypeTrunc.footer, { groupKey: 'ltype', active: ltype !== null, mobile: isMobile, searchable: ltypeSorted.length > 10 }) : ''}
+          ${showCameraFacets ? facetGroup('Film format', formatFacet, formatTrunc.footer, { groupKey: 'format', active: format !== null, mobile: isMobile, searchable: formatSorted.length > 10 }) : ''}
+          ${showCameraFacets ? facetGroup('Medium', mediumFacet, mediumTrunc.footer, { groupKey: 'medium', active: medium !== null, mobile: isMobile, searchable: mediumSorted.length > 10 }) : ''}
           ${facetGroup('Mount', mountFacet, mountTrunc.footer, { groupKey: 'mount', active: mount !== null, mobile: isMobile, searchable: mountSorted.length > 10 })}
+          ${showCameraFacets ? facetGroup('Frame size', frameFacet, frameTrunc.footer, { groupKey: 'frame', active: frame !== null, mobile: isMobile, searchable: frameSorted.length > 10 }) : ''}
+          ${showCameraFacets ? facetGroup('Frame shape', shapeFacet, '', { groupKey: 'shape', active: shape !== null, mobile: isMobile }) : ''}
+          ${showLensFacets ? facetGroup('Focal length', focalFacet, '', { groupKey: 'focal', active: focalBand !== null, mobile: isMobile, persistentFooter: focalCustom }) : ''}
         </aside>
         <div class="browse-list" id="browse-list" tabindex="-1">${listRows || emptyNote}
           ${rows.length > PAGE_SIZE ? `<button class="btn btn-secondary load-more" id="load-more">Show more (${(rows.length - PAGE_SIZE).toLocaleString('en-US')} remaining)</button>` : ''}
@@ -1118,6 +1257,46 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   attachFacetSearch(app(), 'format', formatSorted, (v, n) => facetLink('format', v, v, n), (v) => v)
   attachFacetSearch(app(), 'medium', mediumSorted, (v, n) => facetLink('medium', v, cap(v), n), (v) => cap(v))
   attachFacetSearch(app(), 'mount', mountSorted, (v, n) => facetLink('mount', slugify(v), v, n), (v) => v)
+  attachFacetSearch(app(), 'frame', frameSorted, (v, n) => facetLink('frame', v, v, n), (v) => v)
+
+  // The custom focal range. A native GET submit cannot produce a hash route,
+  // so the form is intercepted; the live count exists because this is the one
+  // control on the page that can be steered into an empty result — 69 of 99
+  // 5mm-wide bands over the M42 lenses match nothing under containment — and
+  // every other facet promises you a count before you commit. Submitting an
+  // empty band is blocked rather than navigated, so the promise still holds.
+  const customForm = app().querySelector<HTMLFormElement>('[data-focal-custom]')
+  if (customForm) {
+    const countEl = customForm.querySelector<HTMLElement>('[data-focal-count]')!
+    const submitEl = customForm.querySelector<HTMLButtonElement>('button[type=submit]')!
+    const readBand = (): [number, number] | null => {
+      const fd = new FormData(customForm)
+      const lo = parseFloat(String(fd.get('fmin') ?? '')), hi = parseFloat(String(fd.get('fmax') ?? ''))
+      if (!Number.isFinite(lo) || !Number.isFinite(hi) || hi < lo) return null
+      return [lo, hi]
+    }
+    const update = () => {
+      const band = readBand()
+      if (!band) { countEl.textContent = ''; submitEl.disabled = false; return }
+      const n = focalBase.filter((r) => r.focalMin > 0 && r.focalMin >= band[0] && r.focalMax <= band[1]).length
+      countEl.textContent = n === 1 ? '1 lens matches' : `${n.toLocaleString('en-US')} lenses match`
+      submitEl.disabled = n === 0
+    }
+    customForm.addEventListener('input', update)
+    customForm.addEventListener('submit', (e) => {
+      e.preventDefault()
+      const band = readBand()
+      if (!band) return
+      const next = new URLSearchParams()
+      for (const [k, v] of new FormData(customForm)) {
+        if (k === 'fmin' || k === 'fmax' || typeof v !== 'string' || !v) continue
+        next.set(k, v)
+      }
+      next.set('focal', `${band[0]}-${band[1]}`)
+      location.hash = `#/browse?${next.toString()}`
+    })
+    update()
+  }
 
   let offset = PAGE_SIZE
   document.getElementById('load-more')?.addEventListener('click', function grow() {

@@ -113,12 +113,19 @@ export interface SearchIndexFile {
 }
 
 /** catalog.json — one lite row per record, for typeahead display, browse and related lists:
- *  [id, kind, name, manufacturer, yearIntroduced, confidence ('h'|'m'|'l'), factsLine, type, format, mounts, medium, traits]
+ *  [id, kind, name, manufacturer, yearIntroduced, confidence ('h'|'m'|'l'), factsLine, type, format, mounts, medium, traits, frame, focalMin, focalMax]
  *  `type` is body_type for cameras, lens_type for lenses — camera_type is never read.
- *  `traits` is cameras only ([] for lenses). */
+ *  `traits` is cameras only ([] for lenses).
+ *  `frame` is the camera's frame_size string ('' for lenses); `focalMin`/`focalMax`
+ *  are the lens's focal bounds in mm (0 for cameras).
+ *
+ *  The frame SHAPE (square / 3:2 / …) is deliberately NOT a slot here: it is a
+ *  pure function of `frame`, so shipping it would put one fact in the file
+ *  twice and let the copies drift. It is derived in parseCatalog instead, which
+ *  keeps the bucket boundaries in exactly one place. */
 export type CatalogRowTuple = [
   string, 'c' | 'l', string, string, number | 0, 'h' | 'm' | 'l', string,
-  string, string, string[], string, string[],
+  string, string, string[], string, string[], string, number, number,
 ]
 
 export interface CatalogFile {
@@ -139,6 +146,13 @@ export interface CatalogRecord {
   mounts: string[]
   medium: string
   traits: string[]
+  /** camera frame_size verbatim, e.g. "24×36 mm" — '' when unrecorded or a lens */
+  frame: string
+  /** derived from `frame`: 'square' | '5:4' | '4:3' | '3:2' | 'wide' | 'pano', '' when unparseable */
+  shape: string
+  /** lens focal bounds in mm; equal for a prime, 0 for a camera */
+  focalMin: number
+  focalMax: number
 }
 
 export interface CuratedEntry {

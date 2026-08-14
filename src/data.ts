@@ -67,6 +67,36 @@ export async function loadRecord(id: string): Promise<(GearRecord & { kind: Kind
   return shardCache.get(key)![id] ?? null
 }
 
+/**
+ * The frame SHAPE buckets, derived from the recorded frame_size rather than
+ * shipped alongside it — one fact, one place, no drift.
+ *
+ * Shape is what a flat frame_size facet structurally cannot answer: "find me
+ * squares" spans 37 distinct strings across three units (6×6 cm, 28×28 mm,
+ * 4×4 cm, 24×24 mm, 79×77 mm…), 2,396 cameras in all, and no amount of
+ * scrolling a value list surfaces them as one group. Conversely "find me 6×9"
+ * IS a single string and needs no derivation, which is why both facets ship —
+ * they answer different questions and neither subsumes the other.
+ *
+ * The ratio is orientation-free (long side over short), so a 24×36 mm frame
+ * and a 36×24 mm one bucket together. Boundaries are deliberately generous at
+ * the square end: 79×77 mm is 1.026 and reads as square to anyone looking at
+ * the picture, so the cut sits at 1.10 rather than demanding exactly 1:1.
+ */
+export function frameShape(frame: string): string {
+  const m = /^([\d.]+)\s*[×x]\s*([\d.]+)/.exec(frame)
+  if (!m) return ''
+  const a = parseFloat(m[1]), b = parseFloat(m[2])
+  if (!(a > 0) || !(b > 0)) return ''
+  const r = Math.max(a, b) / Math.min(a, b)
+  if (r < 1.10) return 'square'
+  if (r < 1.32) return '5:4'
+  if (r < 1.42) return '4:3'
+  if (r < 1.65) return '3:2'
+  if (r < 2.6) return 'wide'
+  return 'pano'
+}
+
 function parseCatalog(f: CatalogFile): CatalogRecord[] {
   return f.records.map((r) => ({
     id: r[0],
@@ -81,6 +111,10 @@ function parseCatalog(f: CatalogFile): CatalogRecord[] {
     mounts: r[9],
     medium: r[10],
     traits: r[11] ?? [],
+    frame: r[12] ?? '',
+    shape: frameShape(r[12] ?? ''),
+    focalMin: r[13] ?? 0,
+    focalMax: r[14] ?? 0,
   }))
 }
 

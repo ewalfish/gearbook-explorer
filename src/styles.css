@@ -449,6 +449,39 @@ a { color: var(--color-accent-700); text-underline-offset: 3px; }
 }
 
 /* — browse — */
+/* Cameras vs Lenses: a section choice, so it reads as a segmented control
+   above the grid rather than as a tenth facet group inside it. */
+.kind-control {
+  display: flex; gap: 2px; margin: 0 0 22px; padding: 2px;
+  background: var(--color-divider); border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md); width: fit-content; max-width: 100%; flex-wrap: wrap;
+}
+.kind-link {
+  padding: 7px 16px; font-size: 13px; text-decoration: none; color: inherit;
+  background: var(--color-bg); border-radius: var(--radius-sm);
+}
+.kind-link.is-active { background: var(--color-text); color: var(--color-bg); }
+.kind-link.is-active .text-muted { color: inherit; opacity: 0.65; }
+
+/* The focal-length escape hatch. Deliberately plain number inputs — a
+   two-handle slider would be the only stateful widget on a page that is
+   otherwise entirely counted links, and it hides the distribution it filters. */
+.facet-custom { display: flex; flex-direction: column; gap: 6px; padding: 10px 0 2px; }
+.facet-custom-label { font-size: 12px; }
+.facet-custom-row { display: flex; align-items: center; gap: 6px; }
+.facet-custom-row input {
+  width: 4.5em; padding: 4px 6px; font: inherit; font-size: 12px;
+  border: 1px solid var(--color-divider); border-radius: var(--radius-sm);
+  background: var(--color-bg); color: var(--color-text);
+}
+.facet-custom-row button {
+  padding: 4px 10px; font: inherit; font-size: 12px; cursor: pointer;
+  border: 1px solid var(--color-divider); border-radius: var(--radius-sm);
+  background: var(--color-surface); color: var(--color-text);
+}
+.facet-custom-row button:disabled { opacity: 0.45; cursor: not-allowed; }
+.facet-custom-count { font-size: 12px; min-height: 1.2em; }
+
 .browse { padding: 32px 48px 44px; }
 .browse-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
 .browse-head h2 { margin: 0; }

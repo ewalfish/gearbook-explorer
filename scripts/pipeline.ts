@@ -155,6 +155,9 @@ export function buildAll() {
       mountsOf(rec, kind),
       kind === 'camera' ? (rec.data.medium ?? '') : '',
       kind === 'camera' ? (rec.data.traits ?? []) : [],
+      kind === 'camera' ? (rec.data.frame_size ?? '') : '',
+      kind === 'lens' ? (rec.data.focal_min_mm ?? 0) : 0,
+      kind === 'lens' ? (rec.data.focal_max_mm ?? 0) : 0,
     ])
     // eslint-disable-next-line no-empty
   }
