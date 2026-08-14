@@ -324,8 +324,10 @@ describe('manufacturer is a company, not a prefix', () => {
       (all.find((r) => r.name === name)?.data as { manufacturer?: string } | undefined)?.manufacturer
     // 'Asahi Pentax' until v3.14.0 — the brand-hygiene pass folded the whole
     // Asahi/Takumar family to the marketed brand (forge docs/brand-cleanup-2026-07-27.md)
-    expect(makerOf('SMC Takumar 50 mm f/ 1.4')).toBe('Pentax')
-    expect(makerOf('RE Auto-Topcor 58 mm f/ 1.4')).toBe('Topcon')
+    // Names are the TIGHT form as of v4.2.0 (normNameSpacing in the forge);
+    // these lookups are by exact name, so they follow the respacing.
+    expect(makerOf('SMC Takumar 50mm f/1.4')).toBe('Pentax')
+    expect(makerOf('RE Auto-Topcor 58mm f/1.4')).toBe('Topcon')
     expect(makerOf('Carl Zeiss Jena Werra 1e')).toBe('Carl Zeiss Jena')
   })
 })

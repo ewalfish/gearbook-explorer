@@ -5,6 +5,8 @@
 {"from_id":"20b386d02a7ece79","from_name":"Canon Digital Ixus 800 IS","gearbook_kind":"camera","to_id":"aa501ad80b0454a1","to_name":"Canon PowerShot SD700 IS"}
 {"from_id":"597659afce68484d","from_name":"Fuji G617 Professional","gearbook_kind":"camera","to_id":"17202e955df3721e","to_name":"Fujica Panorama G617"}
 {"from_id":"0b0fea8019cc482d","from_name":"Fujifilm GX680","gearbook_kind":"camera","to_id":"2934bbbad1f4002e","to_name":"Fuji GX680"}
+{"from_id":"2555189cf592e582","from_name":"Canon Prima Tele","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
+{"from_id":"f2a643e1347d5bb0","from_name":"Canon Sure Shot Multi Tele/Prima Tele/Autoboy Tele 6","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
 {"from_id":"2a9886d435d54db3","from_name":"Pentacon Praktica Nova","gearbook_kind":"camera","to_id":"6177a5ddd7a85b4e","to_name":"Praktica Nova"}
 {"from_id":"b3fd43d88d43e828","from_name":"Pentacon Praktica LTL","gearbook_kind":"camera","to_id":"df78455cdbcd067a","to_name":"Praktica LTL"}
 {"from_id":"b534eccac0a6d5e3","from_name":"Minolta Dynax 404si","gearbook_kind":"camera","to_id":"2a2e0f8b673fb060","to_name":"Minolta Maxxum STsi"}
@@ -173,8 +175,6 @@
 {"from_id":"e40350a843d5cd15","from_name":"Canon Sure Shot Ace/Prima Shot/Autoboy Prisma","gearbook_kind":"camera","to_id":"26586116fb98aa57","to_name":"Canon Prima Shot"}
 {"from_id":"0c6671cac69d259d","from_name":"Canon Prima Super 130","gearbook_kind":"camera","to_id":"9e9e55f57c6a990f","to_name":"Canon Sure Shot 130u"}
 {"from_id":"e5aa2564a5d9079c","from_name":"Canon Sure Shot 130u/Prima Super 130/Autoboy N130","gearbook_kind":"camera","to_id":"9e9e55f57c6a990f","to_name":"Canon Sure Shot 130u"}
-{"from_id":"2555189cf592e582","from_name":"Canon Prima Tele","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
-{"from_id":"f2a643e1347d5bb0","from_name":"Canon Sure Shot Multi Tele/Prima Tele/Autoboy Tele 6","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
 {"from_id":"5c0d30d9cb054e05","from_name":"Canon Prima Zoom 80u","gearbook_kind":"camera","to_id":"660261ccdbfdb988","to_name":"Canon Sure Shot 80u"}
 {"from_id":"ef886d694e6e97c7","from_name":"Canon Sure Shot 80u/Prima Zoom 80u/Autoboy N80","gearbook_kind":"camera","to_id":"660261ccdbfdb988","to_name":"Canon Sure Shot 80u"}
 {"from_id":"55454d34b5ffbf9e","from_name":"Canon Sure Shot 130u II Date/Prima Super 130u Date/Autoboy N130 II","gearbook_kind":"camera","to_id":"1d473cc4934870cc","to_name":"Canon Sure Shot 130u II Date"}
@@ -404,12 +404,12 @@
 {"from_id":"41328e59dc7269b9","from_name":"Olympus µ","gearbook_kind":"camera","to_id":"d57c8520ba64b187","to_name":"Olympus Infinity Stylus"}
 {"from_id":"e68d5e430fc40668","from_name":"Olympus Mju-1","gearbook_kind":"camera","to_id":"d57c8520ba64b187","to_name":"Olympus Infinity Stylus"}
 {"from_id":"94ba7f689bb81711","from_name":"Minolta Riva Zoom 90","gearbook_kind":"camera","to_id":"e92e32cb89257b5b","to_name":"Minolta Freedom Zoom 90"}
-{"from_id":"97892a25def90b18","from_name":"Canon FL 400 mm f/ 5.6","gearbook_kind":"lens","to_id":"d19acc1878825afa","to_name":"Canon FL 400 mm f/ 4.5"}
-{"from_id":"b4357a7fc480ac85","from_name":"Canon FL 300 mm f/ 2.8 S.S.C. florite","gearbook_kind":"lens","to_id":"513c5f7b3712af41","to_name":"Canon FL 300 mm f/ 2.8 S.S.C. Fluorite"}
+{"from_id":"97892a25def90b18","from_name":"Canon FL 400 mm f/ 5.6","gearbook_kind":"lens","to_id":"d19acc1878825afa","to_name":"Canon FL 400mm f/4.5"}
+{"from_id":"b4357a7fc480ac85","from_name":"Canon FL 300 mm f/ 2.8 S.S.C. florite","gearbook_kind":"lens","to_id":"513c5f7b3712af41","to_name":"Canon FL 300mm f/2.8 S.S.C. Fluorite"}
 {"from_id":"808f79701ac06d0a","from_name":"Mamiya Mamiya-Sekor C 37mm f/4.5 Fisheye","gearbook_kind":"lens","to_id":"523ce25cc484d60d","to_name":"Mamiya-Sekor C 37mm f/4.5 Fisheye"}
-{"from_id":"da194be6f162822c","from_name":"Mamiya Mamiya-Sekor C 50mm f/4.5","gearbook_kind":"lens","to_id":"c405efdbe262d6b3","to_name":"Mamiya Sekor C 50 mm f/ 4.5"}
+{"from_id":"da194be6f162822c","from_name":"Mamiya Mamiya-Sekor C 50mm f/4.5","gearbook_kind":"lens","to_id":"c405efdbe262d6b3","to_name":"Mamiya Sekor C 50mm f/4.5"}
 {"from_id":"f17bfce1533b8eb7","from_name":"Mamiya Mamiya-Sekor C 65mm f/4.5","gearbook_kind":"lens","to_id":"b7c47aeb2f14a1e7","to_name":"Mamiya-Sekor C 65mm f/4.5"}
-{"from_id":"d9de6e344b563281","from_name":"Mamiya Mamiya-Sekor C 90mm f/3.8","gearbook_kind":"lens","to_id":"24c5f25c783bd77c","to_name":"Mamiya Sekor-C 90 mm f/ 3.8"}
+{"from_id":"d9de6e344b563281","from_name":"Mamiya Mamiya-Sekor C 90mm f/3.8","gearbook_kind":"lens","to_id":"24c5f25c783bd77c","to_name":"Mamiya Sekor-C 90mm f/3.8"}
 {"from_id":"ff4a870b7a6dd381","from_name":"Mamiya Mamiya-Sekor C 127mm f/3.8","gearbook_kind":"lens","to_id":"287d3077d5074b83","to_name":"Mamiya-Sekor C 127mm f/3.8"}
 {"from_id":"7669d0601c66f5fa","from_name":"Mamiya Mamiya-Sekor Macro C 140mm f/4.5","gearbook_kind":"lens","to_id":"e9977042fdd8661b","to_name":"Mamiya-Sekor Macro C 140mm f/4.5"}
 {"from_id":"0bc172a921330a0a","from_name":"Mamiya Mamiya-Sekor SF C 150mm f/4 Soft Focus","gearbook_kind":"lens","to_id":"9a7fe9381f9e1697","to_name":"Mamiya-Sekor SF C 150mm f/4 Soft Focus"}
@@ -458,82 +458,82 @@
 {"from_id":"83948a9d5a066e48","from_name":"Mamiya Mamiya-Sekor Zoom Z 100-200mm f/5.2 W","gearbook_kind":"lens","to_id":"af3fb3318b6ff83f","to_name":"Mamiya-Sekor Zoom Z 100-200mm f/5.2 W"}
 {"from_id":"bb4e912850463a84","from_name":"Mamiya Mamiya-Sekor M 75mm f/4.5 L SB Tilt-Shift","gearbook_kind":"lens","to_id":"7ff76817c8950804","to_name":"Mamiya-Sekor M 75mm f/4.5 L SB Tilt-Shift"}
 {"from_id":"dd32a86f81dd2b26","from_name":"Mamiya Mamiya-Sekor M 180mm f/4.5 L SB Tilt-Shift","gearbook_kind":"lens","to_id":"50e17aa961f116ee","to_name":"Mamiya-Sekor M 180mm f/4.5 L SB Tilt-Shift"}
-{"from_id":"891a3d4ad6bd759d","from_name":"Nikon Z DX 16-50mm f/3.5-6.3 VR","gearbook_kind":"lens","to_id":"c84ce9af807c7a89","to_name":"Nikon Nikkor Z DX 16-50 mm f/ 3.5-6.3 VR"}
-{"from_id":"a39de286dab57eca","from_name":"Nikon Z 24-70mm f/4 S","gearbook_kind":"lens","to_id":"7f0006b659b35891","to_name":"Nikon Nikkor Z 24-70 mm f/ 4 S"}
-{"from_id":"25daec9b631930ec","from_name":"Nikon Z 40mm f/2","gearbook_kind":"lens","to_id":"b546a880302e2cb7","to_name":"Nikon Nikkor Z 40 mm f/ 2"}
-{"from_id":"3ac701a64cc94996","from_name":"Nikon Z 50mm f/1.8 S","gearbook_kind":"lens","to_id":"0a422450d4291c48","to_name":"Nikon Nikkor Z 50 mm f/ 1.8 S"}
-{"from_id":"fe3c36bcbac4d5b6","from_name":"Nikon Z MC 105mm f/2.8 VR S","gearbook_kind":"lens","to_id":"0772a48d7d9c5fe4","to_name":"Nikon Nikkor Z MC 105 mm f/ 2.8 VR S"}
-{"from_id":"8963510784d52519","from_name":"Nikon Z DX 50-250mm f/4.5-6.3 VR","gearbook_kind":"lens","to_id":"93eea5a5ea042264","to_name":"Nikon Nikkor Z DX 50-250 mm f/ 4.5-6.3 VR"}
-{"from_id":"805c209c0aae0de8","from_name":"Nikon Z 28mm f/2.8","gearbook_kind":"lens","to_id":"38cc392ad47b270f","to_name":"Nikon Nikkor Z 28 mm f/ 2.8"}
-{"from_id":"48068e1761054183","from_name":"Nikon Nikkor-H.C 50 mm f / 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50 mm f/ 2 non-Ai"}
-{"from_id":"8fc21679482c26cf","from_name":"Nikon Nikkor 50 mm f/ 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50 mm f/ 2 non-Ai"}
-{"from_id":"b1b18c2bee628c88","from_name":"Nikon Micro Nikkor 55 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55 mm f/ 3.5 non-Ai"}
-{"from_id":"94405d1e97635732","from_name":"Nikon Micro Nikkor-P.C 55 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55 mm f/ 3.5 non-Ai"}
-{"from_id":"bfbd40805548a811","from_name":"Micro-Nikkor-PC 55 mm f/ 3.5 Auto","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55 mm f/ 3.5 non-Ai"}
-{"from_id":"20dfc033c996089d","from_name":"Nikon Nikkor-P.C 105 mm f/ 2.5 non-Ai","gearbook_kind":"lens","to_id":"9bae068702fc7eec","to_name":"Nikon Nikkor-P 105 mm f/ 2.5 non-Ai (II)"}
-{"from_id":"f79682d84e4c1732","from_name":"ARSAT-H 50 mm f/ 2","gearbook_kind":"lens","to_id":"6eaa703e0eacf420","to_name":"Helios-81 50 mm f/ 2"}
-{"from_id":"e504112d3ce2a75a","from_name":"ARSAT-H 50 mm f/1.4","gearbook_kind":"lens","to_id":"cafa7d830375a45a","to_name":"Helios-123N 50 mm f/ 1.4 МС"}
+{"from_id":"891a3d4ad6bd759d","from_name":"Nikon Z DX 16-50mm f/3.5-6.3 VR","gearbook_kind":"lens","to_id":"c84ce9af807c7a89","to_name":"Nikon Nikkor Z DX 16-50mm f/3.5-6.3 VR"}
+{"from_id":"a39de286dab57eca","from_name":"Nikon Z 24-70mm f/4 S","gearbook_kind":"lens","to_id":"7f0006b659b35891","to_name":"Nikon Nikkor Z 24-70mm f/4 S"}
+{"from_id":"25daec9b631930ec","from_name":"Nikon Z 40mm f/2","gearbook_kind":"lens","to_id":"b546a880302e2cb7","to_name":"Nikon Nikkor Z 40mm f/2"}
+{"from_id":"3ac701a64cc94996","from_name":"Nikon Z 50mm f/1.8 S","gearbook_kind":"lens","to_id":"0a422450d4291c48","to_name":"Nikon Nikkor Z 50mm f/1.8 S"}
+{"from_id":"fe3c36bcbac4d5b6","from_name":"Nikon Z MC 105mm f/2.8 VR S","gearbook_kind":"lens","to_id":"0772a48d7d9c5fe4","to_name":"Nikon Nikkor Z MC 105mm f/2.8 VR S"}
+{"from_id":"8963510784d52519","from_name":"Nikon Z DX 50-250mm f/4.5-6.3 VR","gearbook_kind":"lens","to_id":"93eea5a5ea042264","to_name":"Nikon Nikkor Z DX 50-250mm f/4.5-6.3 VR"}
+{"from_id":"805c209c0aae0de8","from_name":"Nikon Z 28mm f/2.8","gearbook_kind":"lens","to_id":"38cc392ad47b270f","to_name":"Nikon Nikkor Z 28mm f/2.8"}
+{"from_id":"48068e1761054183","from_name":"Nikon Nikkor-H.C 50 mm f / 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50mm f/2 non-Ai"}
+{"from_id":"8fc21679482c26cf","from_name":"Nikon Nikkor 50 mm f/ 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50mm f/2 non-Ai"}
+{"from_id":"b1b18c2bee628c88","from_name":"Nikon Micro Nikkor 55 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55mm f/3.5 non-Ai"}
+{"from_id":"94405d1e97635732","from_name":"Nikon Micro Nikkor-P.C 55 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55mm f/3.5 non-Ai"}
+{"from_id":"bfbd40805548a811","from_name":"Micro-Nikkor-PC 55 mm f/ 3.5 Auto","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55mm f/3.5 non-Ai"}
+{"from_id":"20dfc033c996089d","from_name":"Nikon Nikkor-P.C 105 mm f/ 2.5 non-Ai","gearbook_kind":"lens","to_id":"9bae068702fc7eec","to_name":"Nikon Nikkor-P 105mm f/2.5 non-Ai (II)"}
+{"from_id":"f79682d84e4c1732","from_name":"ARSAT-H 50 mm f/ 2","gearbook_kind":"lens","to_id":"6eaa703e0eacf420","to_name":"Helios-81 50mm f/2"}
+{"from_id":"e504112d3ce2a75a","from_name":"ARSAT-H 50 mm f/1.4","gearbook_kind":"lens","to_id":"cafa7d830375a45a","to_name":"Helios-123N 50mm f/1.4 МС"}
 {"from_id":"9cf6eb8bedfda7db","from_name":"Jupiter-3","gearbook_kind":"lens","to_id":"c95ba73ff0d1ab03","to_name":"Jupiter-3 50mm f/1.5 M39 LTM"}
 {"from_id":"1d6c0583a8155622","from_name":"Jupiter-3 50 mm f/ 1.5","gearbook_kind":"lens","to_id":"c95ba73ff0d1ab03","to_name":"Jupiter-3 50mm f/1.5 M39 LTM"}
 {"from_id":"15b697e2e57727e5","from_name":"Jupiter-12 35 mm f/ 2.8","gearbook_kind":"lens","to_id":"b5049f6c5331a736","to_name":"Jupiter-12 35mm f/2.8 M39 LTM"}
-{"from_id":"04d2c10bf4f97b52","from_name":"Tair-3 300mm 1:4.5","gearbook_kind":"lens","to_id":"3bc0a2056d917d78","to_name":"Tair-3 300 mm f/ 4.5"}
-{"from_id":"f41c73978fe976d5","from_name":"Zenitar 16mm f/2.8","gearbook_kind":"lens","to_id":"0751b28976a95345","to_name":"MC Zenitar 16 mm f/ 2.8 Fish-Eye"}
-{"from_id":"c87b9cc9e9d258c5","from_name":"Kaleinar-5N","gearbook_kind":"lens","to_id":"865a46677810dbc1","to_name":"MC Kaleinar-5N 100 mm f/ 2.8"}
-{"from_id":"b3ea98534e74bdc8","from_name":"ARSAT-Н 100 mm f/ 2.8","gearbook_kind":"lens","to_id":"865a46677810dbc1","to_name":"MC Kaleinar-5N 100 mm f/ 2.8"}
-{"from_id":"9d9771b28761403a","from_name":"Zoom Arsat M 80-200 mm f/ 4.5","gearbook_kind":"lens","to_id":"ab23e23248a8654d","to_name":"Granit-11 80-200 mm f/ 4.5"}
-{"from_id":"614db55b3612b63e","from_name":"Granit","gearbook_kind":"lens","to_id":"ab23e23248a8654d","to_name":"Granit-11 80-200 mm f/ 4.5"}
-{"from_id":"6d3ff6e07a2187b1","from_name":"Belomo 17 mm f/ 2.8 МС","gearbook_kind":"lens","to_id":"b5007a0fc8e77a7b","to_name":"MC Peleng 17 mm f/ 2.8 A"}
+{"from_id":"04d2c10bf4f97b52","from_name":"Tair-3 300mm 1:4.5","gearbook_kind":"lens","to_id":"3bc0a2056d917d78","to_name":"Tair-3 300mm f/4.5"}
+{"from_id":"f41c73978fe976d5","from_name":"Zenitar 16mm f/2.8","gearbook_kind":"lens","to_id":"0751b28976a95345","to_name":"MC Zenitar 16mm f/2.8 Fish-Eye"}
+{"from_id":"c87b9cc9e9d258c5","from_name":"Kaleinar-5N","gearbook_kind":"lens","to_id":"865a46677810dbc1","to_name":"MC Kaleinar-5N 100mm f/2.8"}
+{"from_id":"b3ea98534e74bdc8","from_name":"ARSAT-Н 100 mm f/ 2.8","gearbook_kind":"lens","to_id":"865a46677810dbc1","to_name":"MC Kaleinar-5N 100mm f/2.8"}
+{"from_id":"9d9771b28761403a","from_name":"Zoom Arsat M 80-200 mm f/ 4.5","gearbook_kind":"lens","to_id":"ab23e23248a8654d","to_name":"Granit-11 80-200mm f/4.5"}
+{"from_id":"614db55b3612b63e","from_name":"Granit","gearbook_kind":"lens","to_id":"ab23e23248a8654d","to_name":"Granit-11 80-200mm f/4.5"}
+{"from_id":"6d3ff6e07a2187b1","from_name":"Belomo 17 mm f/ 2.8 МС","gearbook_kind":"lens","to_id":"b5007a0fc8e77a7b","to_name":"MC Peleng 17mm f/2.8 A"}
 {"from_id":"af7a08feecab3611","from_name":"Carl Zeiss Distagon T* 25 mm f/ 1.4","gearbook_kind":"lens","to_id":"edbd462952a1894f","to_name":"Zeiss Milvus 25mm f/1.4"}
-{"from_id":"1e4a97f05e32d755","from_name":"Nikon AF-S Nikkor 8-15 mm f/ 3.5-4.6 E ED Fisheye","gearbook_kind":"lens","to_id":"b43a8ee0791e53c4","to_name":"Nikon AF-S Fisheye Nikkor 8-15 mm f/ 3.5-4.5 E ED"}
-{"from_id":"2bc1b19d0458745d","from_name":"Carl Zeiss Distagon T* 18 mm f/ 2.8","gearbook_kind":"lens","to_id":"3d518536fc00caa7","to_name":"Carl Zeiss Milvus 18 mm f/ 2.8 Distagon T*"}
-{"from_id":"ca3702fe8bf839f4","from_name":"Nikon Nikkor-N.C 24 mm f/ 2.8 non-Ai","gearbook_kind":"lens","to_id":"6acb2a91a6d79065","to_name":"Nikon Nikkor-N 24 mm f/ 2.8 non-Ai"}
-{"from_id":"d1ff250d38bf608c","from_name":"Nikon Nikkor 28 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"1e1e3ecab16adcfe","to_name":"Nikon Nikkor-H 28 mm f/ 3.5 non-Ai"}
-{"from_id":"cf07ce50e53794f1","from_name":"Carl Zeiss Jena II 28 mm f/ 2.8 MC Macro","gearbook_kind":"lens","to_id":"8ecd87c41606f825","to_name":"Carl Zeiss Jena 28 mm f/ 2.8 MC"}
-{"from_id":"d099d36dbb51ade9","from_name":"Nikon AF Nikkor 28-80mm F3.3-5.6G","gearbook_kind":"lens","to_id":"5b2cad6cca4c3db5","to_name":"Nikon AF Nikkor 28-80 mm f/ 3.3-5.6 G"}
-{"from_id":"bfec696abf63c4b0","from_name":"Nikon Nikkor-S.C 50 mm f/ 1.4 non-Ai","gearbook_kind":"lens","to_id":"47b22b374b4e560d","to_name":"Nikon Nikkor-S 50 mm f/ 1.4 non-Ai"}
-{"from_id":"65cc670a87a2f2b5","from_name":"Nikon Nikkor 55 mm f/ 1.2 non-Ai","gearbook_kind":"lens","to_id":"881de96e96c1530c","to_name":"Nikon Nikkor-S 55 mm f/ 1.2 non-Ai"}
-{"from_id":"0915a999d89b8c57","from_name":"Zeiss Otus 1.4/55 ZF.2","gearbook_kind":"lens","to_id":"0fdbd1d6bc059fd1","to_name":"Zeiss Otus 55 mm f/ 1.4 Apo Distagon T* ZE/ZF.2"}
-{"from_id":"a50d9fd3dcff8171","from_name":"Nikon AF Nikkor 70-300 mm f/ 4.5-5.6 G","gearbook_kind":"lens","to_id":"debf5b99b953006c","to_name":"Nikon AF Nikkor 70-300 mm f/ 4-5.6 G"}
-{"from_id":"ab44923a149a395e","from_name":"Nikon Zoom-Nikkor 70-210 mm f/4.5-5.6 Ai-S","gearbook_kind":"lens","to_id":"2bcf39043e340bb5","to_name":"Nikon Nikkor 70-210 mm f/ 4.5-5.6 Ai-S"}
-{"from_id":"59ab2867d0386723","from_name":"Carl Zeiss Jens MC Flektogon 20 mm f/ 2.8","gearbook_kind":"lens","to_id":"2ac3c16738ead9bb","to_name":"Carl Zeiss Jena Flektogon 20 mm f/ 2.8"}
-{"from_id":"8ab8d2e8b2b7bfb0","from_name":"Carl Zeiss Jena Q1 Flektogon 25 mm f/ 4","gearbook_kind":"lens","to_id":"16f0af29f9c77f3d","to_name":"Carl Zeiss Jena Flektogon 25 mm f/ 4"}
-{"from_id":"6da286a34f1fd474","from_name":"Carl Zeiss Jena DDR Flektogon MC 35/2.4","gearbook_kind":"lens","to_id":"17e8226d2038edfd","to_name":"Carl Zeiss Jena Flektogon 35 mm f/ 2.4"}
-{"from_id":"02cadad5c5d3f0ba","from_name":"MC Carl Zeiss Jena Pancolar 50 mm f/ 1.8","gearbook_kind":"lens","to_id":"5012e5dd87f192d6","to_name":"Carl Zeiss Jena Pancolar 50 mm f/ 1.8"}
-{"from_id":"eaa1ffeda235a6ac","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 3.5","gearbook_kind":"lens","to_id":"dc17a9fd1af459ea","to_name":"Carl Zeiss Jena Tessar 50 mm f/ 3.5"}
-{"from_id":"e648220937aa4d23","from_name":"Carl Zeiss Jena Pancolar (Prakticar) 80 mm f/ 1.8 MC","gearbook_kind":"lens","to_id":"ca27d4009d46c8b5","to_name":"Carl Zeiss Jena Pancolar 80 mm f/ 1.8"}
-{"from_id":"f3a0a0b054545167","from_name":"Carl Zeiss Jena Tessar 80 mm f/ 2.8 T","gearbook_kind":"lens","to_id":"0af44e658c2dba4a","to_name":"Carl Zeiss Jena Tessar 80 mm f/ 2.8"}
-{"from_id":"d55a561b709df507","from_name":"aus Jena 135 mm f/ 3.5","gearbook_kind":"lens","to_id":"4b095ec9994b684d","to_name":"Carl Zeiss Jena Sonnar 135 mm f/ 3.5"}
-{"from_id":"77dc53f8edc2fb0c","from_name":"ЗM-6A 500 mm f/ 6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500 mm f/ 6.3"}
-{"from_id":"45372fdedde8db1d","from_name":"ZM-6A 500mm f/6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500 mm f/ 6.3"}
-{"from_id":"dd3b99b1eb20816b","from_name":"Pentax-A 24-50 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"64017ce857e7d005","to_name":"SMC Pentax-A 24-50 mm f/ 4"}
-{"from_id":"76b672b84e8b9cd5","from_name":"Pentax-A 28-80 mm f/ 3.5-4.5","gearbook_kind":"lens","to_id":"90cf8239a13e9d68","to_name":"SMC Pentax-A 28-80 mm f/ 3.5-4.5"}
-{"from_id":"1ca9db3ed5bc4c3d","from_name":"Pentax-A 28-135 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"44a0125c090b5672","to_name":"SMC Pentax-A 28-135 mm f/ 4"}
-{"from_id":"dd8ad1ff5b555f9d","from_name":"Pentax-A Zoom 35-70 mm f/ 4.0 SMC","gearbook_kind":"lens","to_id":"bb6689fa3cacaa4b","to_name":"SMC Pentax-A 35-70 mm f/ 4"}
-{"from_id":"96ca5c5e4eb14bf2","from_name":"Carl Zeiss Jena MF 35-70 mm f/ 3.5-4.5 MC Macro Jenazoom","gearbook_kind":"lens","to_id":"b74511eb0701ea2a","to_name":"Carl Zeiss Jena Jenazoom 35-70 mm f/ 3.5-4.5"}
-{"from_id":"3dce05cb4af26914","from_name":"Pentax-A Zoom 70-200 mm f/ 4","gearbook_kind":"lens","to_id":"dda8706cca7e003b","to_name":"SMC Pentax-A 70-200 mm f/ 4"}
-{"from_id":"cfd764621c1204e4","from_name":"Pentax-A* 85 mm f/ 1.4","gearbook_kind":"lens","to_id":"2bb77ae9672926f2","to_name":"SMC Pentax-A* 85 mm f/ 1.4"}
-{"from_id":"407841cf55a3d712","from_name":"Carl Zeiss Distagon-F Fisheye T* 16 mm f/ 2.8 C/Y","gearbook_kind":"lens","to_id":"94e4830b66ba5fb3","to_name":"Carl Zeiss F-Distagon 16 mm f/ 2.8 C/Y"}
-{"from_id":"a109affc924a98d7","from_name":"Carl Zeiss Jena 28-200 mm f/ 3.8 MC Macro Jenazoom II","gearbook_kind":"lens","to_id":"5548de8d0baceab3","to_name":"Carl Zeiss Jena Jenazoom II 28-200 mm f/ 3.8-5.6"}
-{"from_id":"57b5d69af9456e60","from_name":"Carl Zeiss S-Planar 60 mm f/ 2.8 C/Y","gearbook_kind":"lens","to_id":"7929b5f039b1007f","to_name":"Carl Zeiss Makro-Planar 60 mm f/ 2.8 C/Y"}
-{"from_id":"86f6fa9b84fd7fd0","from_name":"CARL ZEISS JENA 70-210 F2.8-4 MC MACRO JENAZOOM II","gearbook_kind":"lens","to_id":"a90fb8860bc12142","to_name":"Carl Zeiss Jena Jenazoom II 70-210 mm f/ 2.8-4"}
-{"from_id":"13e6c0e4c29606b1","from_name":"Canon Zoom Lens FD 35-70mm 1:4 AF","gearbook_kind":"lens","to_id":"e9dec673ee88fb00","to_name":"Canon AF Zoom FD 35-70 mm f/ 4"}
-{"from_id":"6bb5154a6b2798f6","from_name":"Canon FD 70-210 mm f/ 4","gearbook_kind":"lens","to_id":"28937712feba1e4f","to_name":"Canon FDn 70-210 mm f/ 4"}
-{"from_id":"93cb7a52fa787f0a","from_name":"Canon FD 85 mm f/ 1.2 SSC Aspherical","gearbook_kind":"lens","to_id":"6b6218c64d176a97","to_name":"Canon FD 85 mm f/ 1.2 S.S.C. Aspherical"}
-{"from_id":"db3c1206a20288d9","from_name":"Canon FL M 50 mm f/ 3.5","gearbook_kind":"lens","to_id":"7e62bec4a4b10adb","to_name":"Canon FL 50 mm f/ 3.5 Macro"}
-{"from_id":"bedf03acc7f9ee24","from_name":"Olympus OM-System H-Zuiko Auto-W 24 mm f/ 2.8","gearbook_kind":"lens","to_id":"1f45ec0b1cdd95df","to_name":"Olympus OM-System Zuiko MC Auto-W 24 mm f/ 2.8"}
-{"from_id":"27d327f178a23e49","from_name":"OM-System Zuiko 50mm f/1.8 Auto-S","gearbook_kind":"lens","to_id":"8e14f9a6840a16a5","to_name":"Olympus OM-System Zuiko Auto-S 50 mm f/ 1.8"}
-{"from_id":"5fe895ed7372cc61","from_name":"Olympus G.Zuiko 50 mm f/ 1.4 Auto-S","gearbook_kind":"lens","to_id":"0adf990e98569182","to_name":"Olympus OM-System Zuiko Auto-S 50 mm f/ 1.4"}
-{"from_id":"e9fd786a6e107ddc","from_name":"Carl Zeiss Jena DDR Tessar 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8"}
-{"from_id":"d2142d38b8476ecc","from_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8 semi-auto","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8"}
-{"from_id":"cc92d294cb4a57e4","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8"}
-{"from_id":"63ee1f51858d0658","from_name":"Carl Zeiss Jena T 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8"}
-{"from_id":"06feb9f0db0aaac4","from_name":"Prakticar 135 mm f/ 2.8 MC Pentacon","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135 mm f/ 2.8 MC"}
-{"from_id":"1e64f10754d9341e","from_name":"Prakticar 135 f2,8 MC","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135 mm f/ 2.8 MC"}
-{"from_id":"ea46e77ab7afd7e4","from_name":"Carl Zeiss Jena 135 mm f/ 2.8","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135 mm f/ 2.8 MC"}
+{"from_id":"1e4a97f05e32d755","from_name":"Nikon AF-S Nikkor 8-15 mm f/ 3.5-4.6 E ED Fisheye","gearbook_kind":"lens","to_id":"b43a8ee0791e53c4","to_name":"Nikon AF-S Fisheye Nikkor 8-15mm f/3.5-4.5 E ED"}
+{"from_id":"2bc1b19d0458745d","from_name":"Carl Zeiss Distagon T* 18 mm f/ 2.8","gearbook_kind":"lens","to_id":"3d518536fc00caa7","to_name":"Carl Zeiss Milvus 18mm f/2.8 Distagon T*"}
+{"from_id":"ca3702fe8bf839f4","from_name":"Nikon Nikkor-N.C 24 mm f/ 2.8 non-Ai","gearbook_kind":"lens","to_id":"6acb2a91a6d79065","to_name":"Nikon Nikkor-N 24mm f/2.8 non-Ai"}
+{"from_id":"d1ff250d38bf608c","from_name":"Nikon Nikkor 28 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"1e1e3ecab16adcfe","to_name":"Nikon Nikkor-H 28mm f/3.5 non-Ai"}
+{"from_id":"cf07ce50e53794f1","from_name":"Carl Zeiss Jena II 28 mm f/ 2.8 MC Macro","gearbook_kind":"lens","to_id":"8ecd87c41606f825","to_name":"Carl Zeiss Jena 28mm f/2.8 MC"}
+{"from_id":"d099d36dbb51ade9","from_name":"Nikon AF Nikkor 28-80mm F3.3-5.6G","gearbook_kind":"lens","to_id":"5b2cad6cca4c3db5","to_name":"Nikon AF Nikkor 28-80mm f/3.3-5.6 G"}
+{"from_id":"bfec696abf63c4b0","from_name":"Nikon Nikkor-S.C 50 mm f/ 1.4 non-Ai","gearbook_kind":"lens","to_id":"47b22b374b4e560d","to_name":"Nikon Nikkor-S 50mm f/1.4 non-Ai"}
+{"from_id":"65cc670a87a2f2b5","from_name":"Nikon Nikkor 55 mm f/ 1.2 non-Ai","gearbook_kind":"lens","to_id":"881de96e96c1530c","to_name":"Nikon Nikkor-S 55mm f/1.2 non-Ai"}
+{"from_id":"0915a999d89b8c57","from_name":"Zeiss Otus 1.4/55 ZF.2","gearbook_kind":"lens","to_id":"0fdbd1d6bc059fd1","to_name":"Zeiss Otus 55mm f/1.4 Apo Distagon T* ZE/ZF.2"}
+{"from_id":"a50d9fd3dcff8171","from_name":"Nikon AF Nikkor 70-300 mm f/ 4.5-5.6 G","gearbook_kind":"lens","to_id":"debf5b99b953006c","to_name":"Nikon AF Nikkor 70-300mm f/4-5.6 G"}
+{"from_id":"ab44923a149a395e","from_name":"Nikon Zoom-Nikkor 70-210 mm f/4.5-5.6 Ai-S","gearbook_kind":"lens","to_id":"2bcf39043e340bb5","to_name":"Nikon Nikkor 70-210mm f/4.5-5.6 Ai-S"}
+{"from_id":"59ab2867d0386723","from_name":"Carl Zeiss Jens MC Flektogon 20 mm f/ 2.8","gearbook_kind":"lens","to_id":"2ac3c16738ead9bb","to_name":"Carl Zeiss Jena Flektogon 20mm f/2.8"}
+{"from_id":"8ab8d2e8b2b7bfb0","from_name":"Carl Zeiss Jena Q1 Flektogon 25 mm f/ 4","gearbook_kind":"lens","to_id":"16f0af29f9c77f3d","to_name":"Carl Zeiss Jena Flektogon 25mm f/4"}
+{"from_id":"6da286a34f1fd474","from_name":"Carl Zeiss Jena DDR Flektogon MC 35/2.4","gearbook_kind":"lens","to_id":"17e8226d2038edfd","to_name":"Carl Zeiss Jena Flektogon 35mm f/2.4"}
+{"from_id":"02cadad5c5d3f0ba","from_name":"MC Carl Zeiss Jena Pancolar 50 mm f/ 1.8","gearbook_kind":"lens","to_id":"5012e5dd87f192d6","to_name":"Carl Zeiss Jena Pancolar 50mm f/1.8"}
+{"from_id":"eaa1ffeda235a6ac","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 3.5","gearbook_kind":"lens","to_id":"dc17a9fd1af459ea","to_name":"Carl Zeiss Jena Tessar 50mm f/3.5"}
+{"from_id":"e648220937aa4d23","from_name":"Carl Zeiss Jena Pancolar (Prakticar) 80 mm f/ 1.8 MC","gearbook_kind":"lens","to_id":"ca27d4009d46c8b5","to_name":"Carl Zeiss Jena Pancolar 80mm f/1.8"}
+{"from_id":"f3a0a0b054545167","from_name":"Carl Zeiss Jena Tessar 80 mm f/ 2.8 T","gearbook_kind":"lens","to_id":"0af44e658c2dba4a","to_name":"Carl Zeiss Jena Tessar 80mm f/2.8"}
+{"from_id":"d55a561b709df507","from_name":"aus Jena 135 mm f/ 3.5","gearbook_kind":"lens","to_id":"4b095ec9994b684d","to_name":"Carl Zeiss Jena Sonnar 135mm f/3.5"}
+{"from_id":"77dc53f8edc2fb0c","from_name":"ЗM-6A 500 mm f/ 6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500mm f/6.3"}
+{"from_id":"45372fdedde8db1d","from_name":"ZM-6A 500mm f/6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500mm f/6.3"}
+{"from_id":"dd3b99b1eb20816b","from_name":"Pentax-A 24-50 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"64017ce857e7d005","to_name":"SMC Pentax-A 24-50mm f/4"}
+{"from_id":"76b672b84e8b9cd5","from_name":"Pentax-A 28-80 mm f/ 3.5-4.5","gearbook_kind":"lens","to_id":"90cf8239a13e9d68","to_name":"SMC Pentax-A 28-80mm f/3.5-4.5"}
+{"from_id":"1ca9db3ed5bc4c3d","from_name":"Pentax-A 28-135 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"44a0125c090b5672","to_name":"SMC Pentax-A 28-135mm f/4"}
+{"from_id":"dd8ad1ff5b555f9d","from_name":"Pentax-A Zoom 35-70 mm f/ 4.0 SMC","gearbook_kind":"lens","to_id":"bb6689fa3cacaa4b","to_name":"SMC Pentax-A 35-70mm f/4"}
+{"from_id":"96ca5c5e4eb14bf2","from_name":"Carl Zeiss Jena MF 35-70 mm f/ 3.5-4.5 MC Macro Jenazoom","gearbook_kind":"lens","to_id":"b74511eb0701ea2a","to_name":"Carl Zeiss Jena Jenazoom 35-70mm f/3.5-4.5"}
+{"from_id":"3dce05cb4af26914","from_name":"Pentax-A Zoom 70-200 mm f/ 4","gearbook_kind":"lens","to_id":"dda8706cca7e003b","to_name":"SMC Pentax-A 70-200mm f/4"}
+{"from_id":"cfd764621c1204e4","from_name":"Pentax-A* 85 mm f/ 1.4","gearbook_kind":"lens","to_id":"2bb77ae9672926f2","to_name":"SMC Pentax-A* 85mm f/1.4"}
+{"from_id":"407841cf55a3d712","from_name":"Carl Zeiss Distagon-F Fisheye T* 16 mm f/ 2.8 C/Y","gearbook_kind":"lens","to_id":"94e4830b66ba5fb3","to_name":"Carl Zeiss F-Distagon 16mm f/2.8 C/Y"}
+{"from_id":"a109affc924a98d7","from_name":"Carl Zeiss Jena 28-200 mm f/ 3.8 MC Macro Jenazoom II","gearbook_kind":"lens","to_id":"5548de8d0baceab3","to_name":"Carl Zeiss Jena Jenazoom II 28-200mm f/3.8-5.6"}
+{"from_id":"57b5d69af9456e60","from_name":"Carl Zeiss S-Planar 60 mm f/ 2.8 C/Y","gearbook_kind":"lens","to_id":"7929b5f039b1007f","to_name":"Carl Zeiss Makro-Planar 60mm f/2.8 C/Y"}
+{"from_id":"86f6fa9b84fd7fd0","from_name":"CARL ZEISS JENA 70-210 F2.8-4 MC MACRO JENAZOOM II","gearbook_kind":"lens","to_id":"a90fb8860bc12142","to_name":"Carl Zeiss Jena Jenazoom II 70-210mm f/2.8-4"}
+{"from_id":"13e6c0e4c29606b1","from_name":"Canon Zoom Lens FD 35-70mm 1:4 AF","gearbook_kind":"lens","to_id":"e9dec673ee88fb00","to_name":"Canon AF Zoom FD 35-70mm f/4"}
+{"from_id":"6bb5154a6b2798f6","from_name":"Canon FD 70-210 mm f/ 4","gearbook_kind":"lens","to_id":"28937712feba1e4f","to_name":"Canon FDn 70-210mm f/4"}
+{"from_id":"93cb7a52fa787f0a","from_name":"Canon FD 85 mm f/ 1.2 SSC Aspherical","gearbook_kind":"lens","to_id":"6b6218c64d176a97","to_name":"Canon FD 85mm f/1.2 S.S.C. Aspherical"}
+{"from_id":"db3c1206a20288d9","from_name":"Canon FL M 50 mm f/ 3.5","gearbook_kind":"lens","to_id":"7e62bec4a4b10adb","to_name":"Canon FL 50mm f/3.5 Macro"}
+{"from_id":"bedf03acc7f9ee24","from_name":"Olympus OM-System H-Zuiko Auto-W 24 mm f/ 2.8","gearbook_kind":"lens","to_id":"1f45ec0b1cdd95df","to_name":"Olympus OM-System Zuiko MC Auto-W 24mm f/2.8"}
+{"from_id":"27d327f178a23e49","from_name":"OM-System Zuiko 50mm f/1.8 Auto-S","gearbook_kind":"lens","to_id":"8e14f9a6840a16a5","to_name":"Olympus OM-System Zuiko Auto-S 50mm f/1.8"}
+{"from_id":"5fe895ed7372cc61","from_name":"Olympus G.Zuiko 50 mm f/ 1.4 Auto-S","gearbook_kind":"lens","to_id":"0adf990e98569182","to_name":"Olympus OM-System Zuiko Auto-S 50mm f/1.4"}
+{"from_id":"e9fd786a6e107ddc","from_name":"Carl Zeiss Jena DDR Tessar 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
+{"from_id":"d2142d38b8476ecc","from_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8 semi-auto","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
+{"from_id":"cc92d294cb4a57e4","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
+{"from_id":"63ee1f51858d0658","from_name":"Carl Zeiss Jena T 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
+{"from_id":"06feb9f0db0aaac4","from_name":"Prakticar 135 mm f/ 2.8 MC Pentacon","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135mm f/2.8 MC"}
+{"from_id":"1e64f10754d9341e","from_name":"Prakticar 135 f2,8 MC","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135mm f/2.8 MC"}
+{"from_id":"ea46e77ab7afd7e4","from_name":"Carl Zeiss Jena 135 mm f/ 2.8","gearbook_kind":"lens","to_id":"e87d5494ed27c0a4","to_name":"Prakticar 135mm f/2.8 MC"}
 {"from_id":"dffe08296cb77bd7","from_name":"Carl Zeiss-Ikon Sonnar 57 mm f/ 2.0","gearbook_kind":"lens","to_id":"932e558645794fa4","to_name":"Carl Zeiss Jena Sonnar 50mm f/2"}
-{"from_id":"0879c09282d7510a","from_name":"Sonnar 50mm","gearbook_kind":"lens","to_id":"99c4cd3656589fc4","to_name":"Carl Zeiss Jena Sonnar 50 mm f/ 1.5"}
-{"from_id":"7568602d6ad8ab51","from_name":"Carl Zeiss Jena Sonnar T 50 mm f/ 1.5","gearbook_kind":"lens","to_id":"99c4cd3656589fc4","to_name":"Carl Zeiss Jena Sonnar 50 mm f/ 1.5"}
-{"from_id":"fb2458b16d37ce0a","from_name":"75-300 f4.5-5.6 Macro Jenazoom Super","gearbook_kind":"lens","to_id":"b1b08bc5072bb2de","to_name":"Carl Zeiss Jena Jenazoom Super 75-300 mm f/ 4.5-5.6"}
-{"from_id":"cb965559038f3cb5","from_name":"Carl Zeiss Jena Biometar 80 mm f/ 2.8 T 1Q","gearbook_kind":"lens","to_id":"205d815fab6cd07d","to_name":"Carl Zeiss Jena Biometar 80 mm f/ 2.8"}
-{"from_id":"b7ac91c5d0e59e3d","from_name":"Carl Zeiss Jena MC Sonnar 180 mm f/ 2.8","gearbook_kind":"lens","to_id":"895ab45421f82e5e","to_name":"Carl Zeiss Jena Sonnar 180 mm f/ 2.8"}
+{"from_id":"0879c09282d7510a","from_name":"Sonnar 50mm","gearbook_kind":"lens","to_id":"99c4cd3656589fc4","to_name":"Carl Zeiss Jena Sonnar 50mm f/1.5"}
+{"from_id":"7568602d6ad8ab51","from_name":"Carl Zeiss Jena Sonnar T 50 mm f/ 1.5","gearbook_kind":"lens","to_id":"99c4cd3656589fc4","to_name":"Carl Zeiss Jena Sonnar 50mm f/1.5"}
+{"from_id":"fb2458b16d37ce0a","from_name":"75-300 f4.5-5.6 Macro Jenazoom Super","gearbook_kind":"lens","to_id":"b1b08bc5072bb2de","to_name":"Carl Zeiss Jena Jenazoom Super 75-300mm f/4.5-5.6"}
+{"from_id":"cb965559038f3cb5","from_name":"Carl Zeiss Jena Biometar 80 mm f/ 2.8 T 1Q","gearbook_kind":"lens","to_id":"205d815fab6cd07d","to_name":"Carl Zeiss Jena Biometar 80mm f/2.8"}
+{"from_id":"b7ac91c5d0e59e3d","from_name":"Carl Zeiss Jena MC Sonnar 180 mm f/ 2.8","gearbook_kind":"lens","to_id":"895ab45421f82e5e","to_name":"Carl Zeiss Jena Sonnar 180mm f/2.8"}
 {"from_id":"562589bab2758559","from_name":"Сanon EF 28-70 mm f/ 3.5-4.5 II","gearbook_kind":"lens","to_id":"ea6babb3a7341af8","to_name":"Canon EF 28-70mm f/3.5-4.5 II"}

@@ -1,0 +1,17 @@
+{"name":"Hasselblad 1600 F","kind":"camera","set":{"lens_mount":"Hasselblad 1600F screw"},"note":"TASK 1: Hasselblad 1600F screw mount. This body and the 1000F take the Hasselblad 1600F mount, not the later V mount."}
+{"name":"Hasselblad 1000 F","kind":"camera","set":{"lens_mount":"Hasselblad 1600F screw"},"note":"TASK 1: Hasselblad 1600F screw mount. Early Hasselblad body on screw mount."}
+{"name":"Konica F","kind":"camera","set":{"lens_mount":"Konica F"},"note":"TASK 1: Konica F pre-AR bayonet mount. Original Konica F body (1960)."}
+{"name":"Konica FM","kind":"camera","set":{"lens_mount":"Konica F"},"note":"TASK 1: Konica F pre-AR bayonet mount. Earlier FM variant."}
+{"name":"Konica FP","kind":"camera","set":{"lens_mount":"Konica F"},"note":"TASK 1: Konica F pre-AR bayonet mount. Pre-1965 Konica FP body."}
+{"name":"Konica FS","kind":"camera","set":{"lens_mount":"Konica F"},"note":"TASK 1: Konica F pre-AR bayonet mount. Original FS model (1962) predates AR mount introduction."}
+{"name":"Kiev 10","kind":"camera","set":{"lens_mount":"Kiev-10/15 bayonet"},"note":"TASK 1: Kiev-10/15 bayonet mount. This body takes Kiev-10/15 bayonet lenses."}
+{"name":"Kiev 15","kind":"camera","set":{"lens_mount":"Kiev-10/15 bayonet"},"note":"TASK 1: Kiev-10/15 bayonet mount. This body takes Kiev-10/15 bayonet lenses."}
+{"name":"Kiev 15 TEE","kind":"camera","set":{"lens_mount":"Kiev-10/15 bayonet"},"note":"TASK 1: Kiev-10/15 bayonet mount. Kiev-15 variant on the same bayonet mount."}
+{"name":"Tamron SP 90mm f/2.5 Macro","kind":"lens","set":{"mount":"Adaptall-2"},"note":"TASK 1: Adaptall-2 mount (removed parenthetical). This Tamron lens takes interchangeable Adaptall-2 adapters, normalized mount name."}
+{"name":"Tamron SP 70-210mm f/3.5","kind":"lens","set":{"mount":"Adaptall-2"},"note":"TASK 1: Adaptall-2 mount (removed parenthetical). This Tamron zoom lens takes interchangeable Adaptall-2 adapters, normalized mount name."}
+{"name":"Industar-61","kind":"lens","set":{"focal_min_mm":52,"focal_max_mm":52,"focal_length":"52mm","lens_type":"prime"},"note":"TASK 2: Industar-61 is a prime lens. This catalog entry mistakenly had range 52-55mm; the Industar-61 is a fixed 52mm prime (other variants exist as 50mm and 53mm, but this entry is 52mm)."}
+{"name":"Collinear","kind":"lens","set":{"entity_kind":"series"},"note":"TASK 2: Collinear is a lens series, not a single lens. Voigtländer Collinear name covers multiple focal lengths across decades. Dropping from catalog."}
+{"name":"Vivitar Series 1 50th Anniversary Lens Set","kind":"lens","set":{"entity_kind":"stub"},"note":"TASK 2: Vivitar series 1 50th Anniversary set is a boxed kit, not a lens. Dropping from catalog."}
+{"name":"Chinon AF 70-210mm f/4.5 Zoom lens","kind":"lens","set":{"focal_min_mm":70,"focal_max_mm":210,"focal_length":"70-210mm"},"note":"TASK 2: Chinon AF 70-210mm zoom focal range extracted from product name. Was missing focal_min_mm, focal_max_mm, and focal_length."}
+{"name":"Helios 103 1.8/53","kind":"lens","set":{"lens_type":"prime"},"note":"TASK 2: Helios 103 1.8/53 is a 53mm prime, not zoom. Notation 1.8/53 = f/1.8 at 53mm. Lens type corrected."}
+{"name":"Viabrillant 28-80mm f/3.5-4.5 Auto","kind":"lens","set":{"focal_min_mm":28,"focal_max_mm":80,"focal_length":"28-80mm"},"note":"TASK 2: Viabrillant 28-80mm zoom focal range extracted from product name. Was missing focal_min_mm, focal_max_mm, and focal_length."}

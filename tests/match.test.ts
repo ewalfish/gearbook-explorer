@@ -30,9 +30,14 @@ describe('auto-links (exact and variant-bridged)', () => {
     ['Canon G-III QL17', 'camera', 'Canon Canonet G-III QL17'],
     ['Yashica Mat-124G', 'camera', 'Yashica Yashica-Mat 124 G'],
     ['Zeiss Ikon Super Ikonta 532/16', 'camera', 'Super Ikonta 532/16'],
-    ['Helios 44-M 58mm f/2', 'lens', 'Helios-44M 58 mm f/ 2'],
-    ['Asahi Super-Takumar 50mm f/1.4', 'lens', 'Asahi Super-Takumar 50 mm f/ 1.4'],
-    ['Canon FD 50mm f/1.4 S.S.C.', 'lens', 'Canon FD 50 mm f/ 1.4 S.S.C.'],
+    // Lens titles ship TIGHT ("50mm f/1.4") as of v4.2.0: the forge's
+    // normNameSpacing folds the sources' loose "50 mm f/ 1.4" into standard
+    // photographic usage. These cases still earn their keep — the QUERY side is
+    // unchanged, so they prove a spaced-or-tight query still bridges to the
+    // tight title rather than losing the match to the respacing.
+    ['Helios 44-M 58mm f/2', 'lens', 'Helios-44M 58mm f/2'],
+    ['Asahi Super-Takumar 50mm f/1.4', 'lens', 'Asahi Super-Takumar 50mm f/1.4'],
+    ['Canon FD 50mm f/1.4 S.S.C.', 'lens', 'Canon FD 50mm f/1.4 S.S.C.'],
   ]
   for (const [query, kind, expected] of cases) {
     it(`${query} → ${expected}`, () => {
@@ -109,7 +114,7 @@ describe('lens family rule', () => {
   it('Nikon 50mm f/1.4 (no line name) → a Nikkor 50/1.4, auto', () => {
     const r = matchOne('Nikon 50mm f/1.4', catalog, 'lens')
     expect(r.decision).toBe('auto')
-    expect(r.best?.entry.title).toMatch(/Nikkor 50 mm f\/ 1\.4/)
+    expect(r.best?.entry.title).toMatch(/Nikkor 50mm f\/1\.4/)
   })
 })
 

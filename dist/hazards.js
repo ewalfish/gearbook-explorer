@@ -40,7 +40,16 @@ const DEAD_FILM = {
  * alkaline makes the meter read wrong across the range rather than uniformly,
  * so a substitute needs an adapter or recalibration.
  */
-const MERCURY = /\b(px\s?(?:1|13|14|21|23|27|400|625|640|675|825)|mr\s?9|mr\s?44|v625|hg\b|mercury)\b/i;
+// Designations are matched, not spellings-of-one-designation: the SAME cell is
+// catalogued as PX625, EPX625 (Eveready's prefix), PX-675 (hyphenated) and
+// V675PX (Varta's reversed order), so an upstream parser that faithfully keeps
+// the source's spelling would otherwise silently lose the hazard. Measured: 23
+// records carried a mercury cell this regex used to miss.
+// `450` was simply absent from the digit list.
+// Deliberately NOT here: PX28, PX76, PX30, PX32, EPX76, V76PX — silver-oxide
+// and alkaline cells whose names merely look alike. They are not banned and
+// they hold a nominal 1.5V, so the meter-recalibration warning would be false.
+const MERCURY = /\b(e?px[\s-]?(?:1|13|14|21|23|27|400|450|625|640|675|825)|v(?:625|675)px|mr[\s-]?9|mr[\s-]?44|v625|hg\b|mercury)\b/i;
 /** Every hazard implied by a record's own facts. Empty for most cameras. */
 export function hazards(data) {
     const out = [];

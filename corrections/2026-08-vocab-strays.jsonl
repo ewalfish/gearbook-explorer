@@ -1,0 +1,205 @@
+{"name":"35mm Focus Free","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical' — no specific mechanism identified"}
+{"name":"Acro Model R","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type, not representable in sensor-type field"}
+{"name":"Agimatic & Agima","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Alpa 11 series","kind":"camera","set":{"meter_type":"CdS"},"note":"was 'CdS|silicon' — CdS listed first as primary"}
+{"name":"Alsaflex","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'sector' — sector is a leaf-shutter mechanism"}
+{"name":"Argus A2B","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Argus A2F","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Argus A3","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"B Pearlette","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset' — everset is a leaf-shutter mechanism"}
+{"name":"Baby Balnet","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Baby Clover","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Baby Colon","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Baby Flex","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Baby Reflex","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mirror' — mirror is not a shutter mechanism"}
+{"name":"Baby-Max","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Baby","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Braun Paxina","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Canon Super Sure Shot","kind":"camera","set":{"meter_type":null},"note":"was 'CCD' — CCD is sensor technology, not meter sensor type"}
+{"name":"Cenette","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Chinon 35F-EE","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical' — no specific mechanism identified"}
+{"name":"Chinon Auto GLX Tele Date","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Chinon CE-3 Memotron","kind":"camera","set":{"meter_type":"CdS"},"note":"was 'TTL CdS' — CdS is the sensor type, TTL is metering mode"}
+{"name":"Chinon CM-3","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Chinon CP-6 Spot-twin program","kind":"camera","set":{"shutter_type":"other"},"note":"was 'electromagnetic' — no specific mechanism information"}
+{"name":"Cobra Crystal","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Contax 159 MM","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'Silicon Photo Diode' — silicon photodiode sensor"}
+{"name":"Croma Color 16","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Cyclocamera","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'sector'"}
+{"name":"Digital Classic Camera Leica M3","kind":"camera","set":{"meter_type":null},"note":"was 'auto' — automatic exposure mode, not a meter sensor type"}
+{"name":"Durst 66","kind":"camera","set":{"shutter_type":"other"},"note":"was 'pneumatic' — no specific mechanism information"}
+{"name":"Exakta 66","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'cloth focal-plane' — cloth indicates focal-plane mechanism"}
+{"name":"Exakta 6x6","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'cloth focal-plane'"}
+{"name":"Favorit V","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'behind-lens' — behind-lens shutters are leaf shutters"}
+{"name":"Firstflex 35","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'leaf (early); focal-plane (later)' — article leads with leaf shutter"}
+{"name":"Flexaret III","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Compur rapid' — Compur is a leaf-shutter maker"}
+{"name":"Flexaret VII","kind":"camera","set":{"shutter_type":"rotary"},"note":"was 'Pentacon Prestor' — Pentacon Prestor is a rotary focal-plane shutter"}
+{"name":"Flexora III","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Prontor-S' — Prontor is a leaf-shutter maker"}
+{"name":"Flexora II","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Prontor-S'"}
+{"name":"Flexora","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Prontor-S'"}
+{"name":"Flexo","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Prontor-S'"}
+{"name":"Flika","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Flora Six","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'K.O.K.' — K.O.K. is a leaf-shutter maker"}
+{"name":"Frena","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'sector'"}
+{"name":"Fuji DL-50","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Fujica HD-1","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Fujica M1","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Fujifilm FinePix S9600","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'electronic focal-plane' — electronic is the control method, focal-plane is the mechanism"}
+{"name":"GOMZ Reporter","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'cloth' — cloth indicates cloth focal-plane shutter"}
+{"name":"GaMi 16","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Gelto Six","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Gundlach Korona II","kind":"camera","set":{"country":"USA"},"note":"was 'United States' — standardized spelling"}
+{"name":"Halina Flash 350","kind":"camera","set":{"shutter_type":"other"},"note":"was 'manual' — manual release, not a mechanism"}
+{"name":"Hallow","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Hit","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Homer No.1","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Honey","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Honor S1","kind":"camera","set":{"meter_type":null},"note":"was 'rangefinder' — rangefinder focus mechanism, not a meter sensor type"}
+{"name":"Honor SL","kind":"camera","set":{"meter_type":null},"note":"was 'rangefinder'"}
+{"name":"Jazz 207","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Julius Neubronner","kind":"camera","set":{"shutter_type":"other"},"note":"was 'delayed-action' — delayed trigger, not a mechanism"}
+{"name":"Kadera","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Kenngott Matador","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Kershaw Raven","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Kestenor","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'sector'"}
+{"name":"Kibitz","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Compound' — Compound is a leaf-shutter maker"}
+{"name":"Kobell","kind":"camera","set":{"meter_type":null},"note":"was 'rangefinder'"}
+{"name":"Kodak KB32","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic' — electronic is control method, not sensor type"}
+{"name":"Kodak Pony 828","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Kodak Six-20 Brownie Minor","kind":"camera","set":{"shutter_type":"other"},"note":"was 'simple' — no specific mechanism information"}
+{"name":"Kodak Vest Pocket Autographic","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Kolt","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Konan-16 Automat","kind":"camera","set":{"shutter_type":"other"},"note":"was 'slider' — slider release, not a mechanism"}
+{"name":"Konica Digital Revio KD-300Z","kind":"camera","set":{"meter_type":null},"note":"was 'CCD' — CCD is sensor technology, not meter type"}
+{"name":"Konica Manbow Woo","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Konica Manbow","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Kosmo-Clack","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'compound' — compound/Compound is a leaf-shutter maker"}
+{"name":"Leica Mini-Zoom","kind":"camera","set":{"meter_type":null},"note":"was 'program' — program exposure mode, not a meter sensor type"}
+{"name":"Lomo'Instant Automat Glass","kind":"camera","set":{"meter_type":null},"note":"was 'auto' — automatic exposure mode, not a meter sensor type"}
+{"name":"Lomo'Instant Automat","kind":"camera","set":{"meter_type":null},"note":"was 'auto'"}
+{"name":"Lomo'Instant Square Glass","kind":"camera","set":{"meter_type":null},"note":"was 'auto'"}
+{"name":"Makina 67","kind":"camera","set":{"meter_type":null},"note":"was 'manual' — manual exposure mode, not a meter sensor type"}
+{"name":"Maruso 35","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Maruso Patent Box","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Matonox","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Merlin","kind":"camera","set":{"shutter_type":"other"},"note":"was 'single-speed' — no specific mechanism information"}
+{"name":"Meteor, Vestkam, Epochs and Beauty 14","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Minolta Autopak 800","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minolta F25","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic' — electronic is control method, not sensor type"}
+{"name":"Minolta Pocket Autopak 200","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 250","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 270","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 430Ex","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 450E","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 450E","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minolta Pocket Autopak 460T","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Minolta Pocket Autopak 460T","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minolta Vectis 300L","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted' — metering pattern, not sensor type"}
+{"name":"Minolta Vectis S-100","kind":"camera","set":{"meter_type":"TTL"},"note":"was 'two-zone TTL' — TTL is the sensor type, zone is metering pattern"}
+{"name":"Minolta Vectis UC","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted'"}
+{"name":"Minox IIIS","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minox III","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minox MX","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Minox Riga","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Miranda MS-1 Super","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Miranda Sensoret","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic'"}
+{"name":"Mondial and Mondain","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Motoca 35","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'sector'"}
+{"name":"Nikette","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Nikon FE2","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'silicon photodiode'"}
+{"name":"Nikon FM2n","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Nikon FM2","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'GaAs' — Gallium Arsenide Phosphide is a type of silicon photodiode"}
+{"name":"Nikon FM2","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Nikon FM","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'GaAs'"}
+{"name":"Oehler Infra","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Olympus 35 LC","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Copal-X' — Copal is a leaf-shutter maker"}
+{"name":"Olympus 35 SP","kind":"camera","set":{"meter_type":"other"},"note":"was 'dual metering (spot and center-weighted)' — metering pattern, not sensor type"}
+{"name":"Olympus AZ-330 Super Zoom","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted average or spot' — metering pattern"}
+{"name":"Olympus Auto","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Seikosha-SLV' — Seikosha is a leaf-shutter maker"}
+{"name":"Olympus Mju Zoom 140","kind":"camera","set":{"meter_type":"other"},"note":"was 'multi-segment' — metering pattern, not sensor type"}
+{"name":"Olympus OM-3","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Olympus OM2000","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'silicon photodiode'"}
+{"name":"Olympus SP-565UZ","kind":"camera","set":{"meter_type":"other"},"note":"was 'ESP' — ESP is a metering pattern name, not a sensor type"}
+{"name":"Olympus Stylus 410","kind":"camera","set":{"meter_type":"other"},"note":"was 'ESP'"}
+{"name":"Olympus Trip Junior","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Olympus iS-1000","kind":"camera","set":{"meter_type":null},"note":"was 'CCD' — CCD is sensor technology, not meter type"}
+{"name":"Panasonic Lumix DMC-GH3","kind":"camera","set":{"meter_type":"other"},"note":"was 'multi-area, center-weighted, spot' — metering pattern, not sensor type"}
+{"name":"Panasonic Lumix DMC-LZ1","kind":"camera","set":{"meter_type":"other"},"note":"was 'multi-area' — metering pattern"}
+{"name":"Passport camera","kind":"camera","set":{"medium":"film"},"note":"was 'film or instant' — primary medium is film for passport photos"}
+{"name":"Paxette","kind":"camera","set":{"meter_type":"selenium"},"note":"was 'selenium or extinction' — selenium listed first as primary"}
+{"name":"Peace Baby Flex","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Peace","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Peacock I","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Pentax P30n/P3n/P30t","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted' — metering pattern, not sensor type"}
+{"name":"Pentax PC-330","kind":"camera","set":{"shutter_type":"other"},"note":"was 'fixed' — fixed shutter speed, not a mechanism"}
+{"name":"Pentax Spotmatic","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Perfex Forty-Four","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Perle","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'leaf|focal-plane' — article leads with leaf shutter"}
+{"name":"Petal","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Petty","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Pet","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Phase One P30","kind":"camera","set":{"sensor_tech":"other"},"note":"was 'Opticolor' — proprietary sensor technology name"}
+{"name":"Pinhole camera","kind":"camera","set":{"shutter_type":"other"},"note":"was 'pinhole' — pinhole is an aperture method, not a shutter mechanism"}
+{"name":"Plaubel Makina 67","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'GaAs'"}
+{"name":"Polaroid Pronto !","kind":"camera","set":{"meter_type":"other"},"note":"was 'photocell' — photocell is not a specific sensor type"}
+{"name":"Polaroid The reporter","kind":"camera","set":{"meter_type":"other"},"note":"was 'photocell'"}
+{"name":"Porst Reflex C-TL Super","kind":"camera","set":{"meter_type":"other"},"note":"was 'spot' — metering pattern, not sensor type"}
+{"name":"Praktica B 200","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'GAP' — Gallium Arsenide Phosphide is a type of silicon photodiode"}
+{"name":"Praktica BC 3","kind":"camera","set":{"meter_type":"other"},"note":"was 'electronic' — electronic is control method, not sensor type"}
+{"name":"Press Van-120","kind":"camera","set":{"meter_type":null},"note":"was 'rangefinder' — rangefinder focus mechanism, not a meter sensor type"}
+{"name":"Promaster 2000PK Super","kind":"camera","set":{"meter_type":null},"note":"was 'LED' — LED is display type, not a meter sensor type"}
+{"name":"Promaster 2500PK Super","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'silicon photo diode, center-weighted, TTL' — silicon is the sensor type, others are metering pattern/mode"}
+{"name":"Prominent (35mm)","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Revueflex 3000 SM","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh 500 G","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh 500 ST","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh Caplio RR120","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh KR-5 Super II","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh KR-5 Super","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh LX-22","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-2E","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-2","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-4200","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-4300","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-5000","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricoh RDC-5300","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Ricohmatic 110X Pocket Deluxe","kind":"camera","set":{"meter_type":"CdS"},"note":"was 'CDS' — standardized spelling"}
+{"name":"Rochester Optical Tele-photo Poco","kind":"camera","set":{"country":"USA"},"note":"was 'United States' — standardized spelling"}
+{"name":"Rokinon SK-102","kind":"camera","set":{"meter_type":"CdS"},"note":"was 'CdS or SPD' — CdS listed first as primary"}
+{"name":"Sanderson Hand Camera","kind":"camera","set":{"country":"UK"},"note":"was 'United Kingdom' — standardized spelling"}
+{"name":"Shackman multishot 102","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Sony DSC-RX1","kind":"camera","set":{"meter_type":"other"},"note":"was 'spot' — metering pattern, not sensor type"}
+{"name":"Suevia","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Sun 16","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Sun B","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"TDC Stereo Vivid","kind":"camera","set":{"meter_type":null},"note":"was 'coupled rangefinder' — rangefinder coupling, not a meter sensor type"}
+{"name":"Takka and Tacker","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Taxo","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'dial-set' — dial-set is a leaf-shutter mechanism"}
+{"name":"Telka X","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Thornton Pickard Ruby","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'roller-blind' — roller-blind is a focal-plane mechanism"}
+{"name":"Thornton-Pickard Imperial","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'roller-blind'"}
+{"name":"Topcon Multiformat Horseman 985","kind":"camera","set":{"meter_type":null},"note":"was 'rangefinder' — rangefinder focus mechanism, not a meter sensor type"}
+{"name":"Town","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Toyoca 16","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Toyoca Ace","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Travelwide","kind":"camera","set":{"medium":"film"},"note":"was 'sheet' — sheet film format, so medium is film"}
+{"name":"Tsubasa Arawashi","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Turf","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
+{"name":"Universal Meteor","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Univex Corsair","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
+{"name":"Vito C","kind":"camera","set":{"meter_type":"selenium"},"note":"was 'selenium or CdS' — selenium listed first as primary"}
+{"name":"Vivitar 420/SL","kind":"camera","set":{"meter_type":"other"},"note":"was 'stop-down' — stop-down metering is not a sensor type"}
+{"name":"Vivitar 650/SLX","kind":"camera","set":{"meter_type":"other"},"note":"was 'spot' — metering pattern, not sensor type"}
+{"name":"Vivitar TEC 155","kind":"camera","set":{"meter_type":null},"note":"was 'auto' — automatic exposure mode, not a meter sensor type"}
+{"name":"Voigtländer VSL 40","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Vought-Solar Aircraft Torpedo Camera Type 1","kind":"camera","set":{"shutter_type":"other"},"note":"was 'louvre' — louvre is a mechanical aperture/shutter type, not a recognized shutter mechanism"}
+{"name":"Vélocigraphe","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'behind-the-lens' — behind-the-lens shutters are leaf shutters"}
+{"name":"Wenka","kind":"camera","set":{"shutter_type":"focal-plane"},"note":"was 'metal-blade' — metal-blade indicates focal-plane mechanism"}
+{"name":"Yashica 230 AF","kind":"camera","set":{"meter_type":"other"},"note":"was 'spot' — metering pattern, not sensor type"}
+{"name":"Yashica AF-j","kind":"camera","set":{"meter_type":null},"note":"was 'auto' — automatic exposure mode, not a meter sensor type"}
+{"name":"Yashica Acclaim/Ultima 100","kind":"camera","set":{"meter_type":null},"note":"was 'auto'"}
+{"name":"Yashica Acclaim/Ultima 100","kind":"camera","set":{"shutter_type":"other"},"note":"was 'automatic' — automatic exposure, not a shutter mechanism"}
+{"name":"Yashica Electro 35 GL","kind":"camera","set":{"meter_type":"silicon"},"note":"was 'SBC' — Silicon-Based PhotoCell, a type of silicon photodiode"}
+{"name":"Yashica MF-3","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Yashica Minister II","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
+{"name":"Yashica Partner","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}

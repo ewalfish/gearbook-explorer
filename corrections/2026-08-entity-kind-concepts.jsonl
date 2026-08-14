@@ -1,0 +1,30 @@
+{"name":"Aerial camera","kind":"camera","set":{"entity_kind":"category"},"note":"aircraft photography type, glossary/informational article"}
+{"name":"Bridge camera","kind":"camera","set":{"entity_kind":"category"},"note":"camera class glossary article"}
+{"name":"Digital back","kind":"camera","set":{"entity_kind":"technology"},"note":"component/accessory technology class"}
+{"name":"Folding bed camera","kind":"camera","set":{"entity_kind":"category"},"note":"camera type glossary article"}
+{"name":"Homemade pinhole camera","kind":"camera","set":{"entity_kind":"category"},"note":"DIY photography type, instructional"}
+{"name":"Magazine camera","kind":"camera","set":{"entity_kind":"category"},"note":"historical camera type glossary article"}
+{"name":"Monorail camera","kind":"camera","set":{"entity_kind":"category"},"note":"view camera type glossary article"}
+{"name":"Passport camera","kind":"camera","set":{"entity_kind":"category"},"note":"camera class/service type glossary article"}
+{"name":"Pinhole camera","kind":"camera","set":{"entity_kind":"technology"},"note":"photography technique/technology type"}
+{"name":"Sliding box camera","kind":"camera","set":{"entity_kind":"category"},"note":"historical camera type"}
+{"name":"Viewfinder camera","kind":"camera","set":{"entity_kind":"category"},"note":"camera type glossary article"}
+{"name":"\"Stereo Block Notes\" stereoscopic camera - CnAM 16941","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"\"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"Daguerreotype camera - CnAM 9553-7","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"camera (inv 9500)","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (inventory number)"}
+{"name":"Logitech FotoMan Pixtura-Musée Bolo","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen record (Musée Bolo)"}
+{"name":"Logitech FotoMan-Musée Bolo","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen record (Musée Bolo)"}
+{"name":"Logitech Pocket Digital-Musée Bolo","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen record (Musée Bolo)"}
+{"name":"Escopette camera-CNAM 16484","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CNAM accession number)"}
+{"name":"Photo-revolver-CNAM 16477","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CNAM accession number)"}
+{"name":"Chronophotographic gun-CnAM 16955","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"Aiglon-CnAM 43095","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"Beaulieu 2008S-CnAM 43134","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"Photographic hat-CNAM 43936","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CNAM accession number)"}
+{"name":"Photo album camera-CNAM 16483","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CNAM accession number)"}
+{"name":"Beaulieu 5008S-CnAM 43173","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"Super Eljy-CnAM 40831","kind":"camera","set":{"entity_kind":"stub"},"note":"museum specimen (CnAM accession number)"}
+{"name":"19-35mm wide angle lens","kind":"lens","set":{"entity_kind":"category"},"note":"lens focal length category, describes class of lenses not specific product"}
+{"name":"Mirror lens","kind":"lens","set":{"entity_kind":"technology"},"note":"lens technology/design type"}
+{"name":"Zoom lens","kind":"lens","set":{"entity_kind":"technology"},"note":"lens technology type"}
