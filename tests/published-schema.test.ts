@@ -117,7 +117,14 @@ describe('the committed schema document is the one the generator produces', () =
     // then failed the forge gate 4,086 times on a correct asset: a generated
     // artifact is committed, and nothing compares it to its own source. Run
     // `npm run build:schema`.
-    expect(readFileSync(SCHEMA_PATH, 'utf8')).toBe(serializeAssetSchema())
+    //
+    // Line endings are normalized before comparing. .gitattributes pins this
+    // file to LF so the PUBLISHED bytes are the same on every platform, but a
+    // contributor whose git predates that (or who sets core.autocrlf by hand)
+    // would otherwise see this fail on a checkout that is entirely correct —
+    // which is a false alarm on the one test whose whole job is to be believed.
+    const lf = (s: string) => s.replace(/\r\n/g, '\n')
+    expect(lf(readFileSync(SCHEMA_PATH, 'utf8'))).toBe(lf(serializeAssetSchema()))
   })
 
   it('uses no keyword the checker in this file cannot enforce', () => {

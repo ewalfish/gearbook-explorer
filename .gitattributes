@@ -1,0 +1,17 @@
+# The PUBLISHED artifacts must be byte-identical on every platform.
+#
+# `core.autocrlf=true` is the Windows default, and it rewrites checked-out text
+# files to CRLF. For an ordinary source file that is invisible. For these it is
+# not: the schema document is served at its own $id on GitHub Pages and shipped
+# in the npm package, so a consumer checksumming it would get a different answer
+# depending on which OS produced the checkout — and the generator only ever
+# emits LF, so the staleness test compared LF against CRLF and failed on a fresh
+# Windows clone of a perfectly correct file.
+#
+# Pinning eol=lf makes the working copy match both the generator and the blob.
+schema/gearbook-asset.schema.json text eol=lf
+
+# The asset itself, for the same reason: it is the product, ids are hashes, and
+# a diff of two builds should show facts changing rather than line endings.
+data/gearbook/*.jsonl text eol=lf
+corrections/*.jsonl text eol=lf
