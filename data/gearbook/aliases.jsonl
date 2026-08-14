@@ -45152,29 +45152,34 @@
 {"alias":"Zeiss-Opton Distagon 60mm f/5.6","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"name"}
 {"alias":"Hasselblad Distagon 60mm f/5.6 1000F","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"correction"}
 {"alias":"Zeiss-Opton Distagon 60mm f/5.6 Hasselblad 1000F","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"correction"}
-{"alias":"Distagon 60mm f/5.6","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Distagon 60mm f/5.6","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"maker"}
+{"alias":"Carl Zeiss-Opton Distagon 60mm f/5.6","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"maker"}
 {"alias":"ZeissOpton Distagon 60mm f/56","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"punctuation"}
 {"alias":"Zeiss Opton Distagon 60mm f/5 6","gearbook_kind":"lens","gearbook_id":"1f003cec8adf4c06","via":"punctuation"}
 {"alias":"Zeiss-Opton Tessar 80mm f/2.8","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"name"}
 {"alias":"Hasselblad Tessar 80mm f/2.8 1000F","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"correction"}
 {"alias":"Zeiss-Opton Tessar 80mm f/2.8 Hasselblad 1000F","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"correction"}
-{"alias":"Tessar 80mm f/2.8","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Tessar 80mm f/2.8","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"maker"}
+{"alias":"Carl Zeiss-Opton Tessar 80mm f/2.8","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"maker"}
 {"alias":"ZeissOpton Tessar 80mm f/28","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"punctuation"}
 {"alias":"Zeiss Opton Tessar 80mm f/2 8","gearbook_kind":"lens","gearbook_id":"e09c6c0a6dd8ac97","via":"punctuation"}
 {"alias":"Zeiss-Opton Sonnar 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"name"}
 {"alias":"Hasselblad Sonnar 135mm f/3.5 1000F","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"correction"}
 {"alias":"Zeiss-Opton Sonnar 135mm f/3.5 Hasselblad 1000F","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"correction"}
-{"alias":"Sonnar 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Sonnar 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"maker"}
+{"alias":"Carl Zeiss-Opton Sonnar 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"maker"}
 {"alias":"ZeissOpton Sonnar 135mm f/35","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"punctuation"}
 {"alias":"Zeiss Opton Sonnar 135mm f/3 5","gearbook_kind":"lens","gearbook_id":"714dd38765678b17","via":"punctuation"}
 {"alias":"Zeiss-Opton Sonnar 250mm f/4","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"name"}
 {"alias":"Hasselblad Sonnar 250mm f/4 1000F","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"correction"}
 {"alias":"Zeiss-Opton Sonnar 250mm f/4 Hasselblad","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"correction"}
-{"alias":"Sonnar 250mm f/4","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Sonnar 250mm f/4","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"maker"}
+{"alias":"Carl Zeiss-Opton Sonnar 250mm f/4","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"maker"}
 {"alias":"ZeissOpton Sonnar 250mm f/4","gearbook_kind":"lens","gearbook_id":"b83d8f41d050fb11","via":"punctuation"}
 {"alias":"Zeiss-Opton Sonnar 250mm f/5.6","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"name"}
 {"alias":"Zeiss-Opton Sonnar 250mm f/5.6 Hasselblad 1000F","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"correction"}
-{"alias":"Sonnar 250mm f/5.6","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Sonnar 250mm f/5.6","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"maker"}
+{"alias":"Carl Zeiss-Opton Sonnar 250mm f/5.6","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"maker"}
 {"alias":"ZeissOpton Sonnar 250mm f/56","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"punctuation"}
 {"alias":"Zeiss Opton Sonnar 250mm f/5 6","gearbook_kind":"lens","gearbook_id":"2018e2b8cd76efb7","via":"punctuation"}
 {"alias":"Dallmeyer-Dallon Tele-Anastigmat 508mm f/5.6","gearbook_kind":"lens","gearbook_id":"c05a3d9f83be5038","via":"name"}
@@ -52654,7 +52659,8 @@
 {"alias":"Milvus Distagon 15mm f/2.8","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"correction"}
 {"alias":"Milvus 15mm f/2.8 ZE","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"correction"}
 {"alias":"Milvus 15mm f/2.8 ZF.2","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"correction"}
-{"alias":"Milvus 15mm f/2.8","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus 15mm f/2.8","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"maker"}
+{"alias":"Carl Zeiss Milvus 15mm f/2.8","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"maker"}
 {"alias":"Zeiss Milvus 15mm f/28","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"punctuation"}
 {"alias":"Zeiss Milvus 15mm f/2 8","gearbook_kind":"lens","gearbook_id":"8f84935324a89cd2","via":"punctuation"}
 {"alias":"Zeiss Milvus 25mm f/1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"name"}
@@ -52663,7 +52669,9 @@
 {"alias":"Milvus 25mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"correction"}
 {"alias":"Milvus 25mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"correction"}
 {"alias":"Carl Zeiss Distagon T* 25 mm f/ 1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"superseded"}
-{"alias":"Milvus 25mm f/1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"shorthand"}
+{"alias":"Distagon T* 25 mm f/ 1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus 25mm f/1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"maker"}
+{"alias":"Carl Zeiss Milvus 25mm f/1.4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"maker"}
 {"alias":"Zeiss Milvus 25mm f/14","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"punctuation"}
 {"alias":"Zeiss Milvus 25mm f/1 4","gearbook_kind":"lens","gearbook_id":"edbd462952a1894f","via":"punctuation"}
 {"alias":"Zeiss Milvus 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"name"}
@@ -52671,7 +52679,8 @@
 {"alias":"Milvus Distagon 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"correction"}
 {"alias":"Milvus 35mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"correction"}
 {"alias":"Milvus 35mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"correction"}
-{"alias":"Milvus 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"maker"}
+{"alias":"Carl Zeiss Milvus 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"maker"}
 {"alias":"Zeiss Milvus 35mm f/14","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"punctuation"}
 {"alias":"Zeiss Milvus 35mm f/1 4","gearbook_kind":"lens","gearbook_id":"c37ca046d5afb4b3","via":"punctuation"}
 {"alias":"Zeiss Milvus 100mm f/2 Makro","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"name"}
@@ -52680,109 +52689,128 @@
 {"alias":"Milvus 100mm f/2M ZE","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"correction"}
 {"alias":"Milvus 100mm f/2M ZF.2","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"correction"}
 {"alias":"Milvus 100mm f/2 Macro","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"correction"}
-{"alias":"Milvus 100mm f/2 Makro","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus 100mm f/2 Makro","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"maker"}
+{"alias":"Carl Zeiss Milvus 100mm f/2 Makro","gearbook_kind":"lens","gearbook_id":"bcca6c842823594a","via":"maker"}
 {"alias":"Zeiss Milvus 135mm f/2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"name"}
 {"alias":"Milvus 2/135","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"correction"}
 {"alias":"Milvus APO Sonnar 135mm f/2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"correction"}
 {"alias":"Milvus 135mm f/2 ZE","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"correction"}
 {"alias":"Milvus 135mm f/2 ZF.2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"correction"}
-{"alias":"Milvus 135mm f/2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus 135mm f/2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"maker"}
+{"alias":"Carl Zeiss Milvus 135mm f/2","gearbook_kind":"lens","gearbook_id":"c5778c520f61dee2","via":"maker"}
 {"alias":"Zeiss Otus 100mm f/1.4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"name"}
 {"alias":"Otus 1.4/100","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"correction"}
 {"alias":"Otus APO Sonnar 100mm f/1.4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"correction"}
 {"alias":"Otus 100mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"correction"}
 {"alias":"Otus 100mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"correction"}
-{"alias":"Otus 100mm f/1.4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus 100mm f/1.4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"maker"}
+{"alias":"Carl Zeiss Otus 100mm f/1.4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"maker"}
 {"alias":"Zeiss Otus 100mm f/14","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"punctuation"}
 {"alias":"Zeiss Otus 100mm f/1 4","gearbook_kind":"lens","gearbook_id":"b1b9fa708fcf9ea2","via":"punctuation"}
 {"alias":"Zeiss Otus ML 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"name"}
 {"alias":"Otus ML 1.4/35","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"correction"}
-{"alias":"Otus ML 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus ML 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"maker"}
+{"alias":"Carl Zeiss Otus ML 35mm f/1.4","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"maker"}
 {"alias":"Zeiss Otus ML 35mm f/14","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"punctuation"}
 {"alias":"Zeiss Otus ML 35mm f/1 4","gearbook_kind":"lens","gearbook_id":"ee81d33c6dbfd739","via":"punctuation"}
 {"alias":"Zeiss Otus ML 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"name"}
 {"alias":"Otus ML 1.4/50","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"correction"}
 {"alias":"Otus ML Distagon 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"correction"}
-{"alias":"Otus ML 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus ML 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"maker"}
+{"alias":"Carl Zeiss Otus ML 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"maker"}
 {"alias":"Zeiss Otus ML 50mm f/14","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"punctuation"}
 {"alias":"Zeiss Otus ML 50mm f/1 4","gearbook_kind":"lens","gearbook_id":"fe2ae7ef86e91ca2","via":"punctuation"}
 {"alias":"Zeiss Otus ML 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"name"}
 {"alias":"Otus ML 1.4/85","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"correction"}
 {"alias":"Otus ML Sonnar 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"correction"}
 {"alias":"Otus ML Apo Sonnar 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"correction"}
-{"alias":"Otus ML 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus ML 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"maker"}
+{"alias":"Carl Zeiss Otus ML 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"maker"}
 {"alias":"Zeiss Otus ML 85mm f/14","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"punctuation"}
 {"alias":"Zeiss Otus ML 85mm f/1 4","gearbook_kind":"lens","gearbook_id":"cd51e597e3b1b93e","via":"punctuation"}
 {"alias":"Zeiss Batis 18mm f/2.8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"name"}
 {"alias":"Batis 2.8/18","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"correction"}
 {"alias":"Batis Distagon 18mm f/2.8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"correction"}
-{"alias":"Batis 18mm f/2.8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Batis 18mm f/2.8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"maker"}
+{"alias":"Carl Zeiss Batis 18mm f/2.8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"maker"}
 {"alias":"Zeiss Batis 18mm f/28","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"punctuation"}
 {"alias":"Zeiss Batis 18mm f/2 8","gearbook_kind":"lens","gearbook_id":"adce119bf4fe2090","via":"punctuation"}
 {"alias":"Zeiss Batis 25mm f/2","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"name"}
 {"alias":"Batis 2/25","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"correction"}
 {"alias":"Batis Distagon 25mm f/2","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"correction"}
-{"alias":"Batis 25mm f/2","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Batis 25mm f/2","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"maker"}
+{"alias":"Carl Zeiss Batis 25mm f/2","gearbook_kind":"lens","gearbook_id":"d7969a8aa7501517","via":"maker"}
 {"alias":"Zeiss Batis 40mm f/2 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"name"}
 {"alias":"Batis 2/40 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"correction"}
 {"alias":"Batis Distagon 40mm f/2 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"correction"}
 {"alias":"Batis 40mm f/2 Close Focus","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"correction"}
-{"alias":"Batis 40mm f/2 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Batis 40mm f/2 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"maker"}
+{"alias":"Carl Zeiss Batis 40mm f/2 CF","gearbook_kind":"lens","gearbook_id":"e93e77f22595cf52","via":"maker"}
 {"alias":"Zeiss Batis 85mm f/1.8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"name"}
 {"alias":"Batis 1.8/85","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"correction"}
 {"alias":"Batis Sonnar 85mm f/1.8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"correction"}
-{"alias":"Batis 85mm f/1.8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Batis 85mm f/1.8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"maker"}
+{"alias":"Carl Zeiss Batis 85mm f/1.8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"maker"}
 {"alias":"Zeiss Batis 85mm f/18","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"punctuation"}
 {"alias":"Zeiss Batis 85mm f/1 8","gearbook_kind":"lens","gearbook_id":"30b25ca988df7cbc","via":"punctuation"}
 {"alias":"Zeiss Batis 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"name"}
 {"alias":"Batis 2.8/135","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"correction"}
 {"alias":"Batis Apo Sonnar 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"correction"}
-{"alias":"Batis 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Batis 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"maker"}
+{"alias":"Carl Zeiss Batis 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"maker"}
 {"alias":"Zeiss Batis 135mm f/28","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"punctuation"}
 {"alias":"Zeiss Batis 135mm f/2 8","gearbook_kind":"lens","gearbook_id":"b9bf552470ee62f7","via":"punctuation"}
 {"alias":"Zeiss Loxia 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"name"}
 {"alias":"Loxia 2.8/21","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"correction"}
 {"alias":"Loxia Distagon 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"correction"}
-{"alias":"Loxia 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Loxia 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"maker"}
+{"alias":"Carl Zeiss Loxia 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"maker"}
 {"alias":"Zeiss Loxia 21mm f/28","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"punctuation"}
 {"alias":"Zeiss Loxia 21mm f/2 8","gearbook_kind":"lens","gearbook_id":"444b40ea79da81cc","via":"punctuation"}
 {"alias":"Zeiss Loxia 25mm f/2.4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"name"}
 {"alias":"Loxia 2.4/25","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"correction"}
 {"alias":"Loxia Distagon 25mm f/2.4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"correction"}
-{"alias":"Loxia 25mm f/2.4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Loxia 25mm f/2.4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"maker"}
+{"alias":"Carl Zeiss Loxia 25mm f/2.4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"maker"}
 {"alias":"Zeiss Loxia 25mm f/24","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"punctuation"}
 {"alias":"Zeiss Loxia 25mm f/2 4","gearbook_kind":"lens","gearbook_id":"7e557f081f3bc1d1","via":"punctuation"}
 {"alias":"Zeiss Loxia 35mm f/2","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"name"}
 {"alias":"Loxia 2/35","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"correction"}
 {"alias":"Loxia Biogon 35mm f/2","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"correction"}
-{"alias":"Loxia 35mm f/2","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Loxia 35mm f/2","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"maker"}
+{"alias":"Carl Zeiss Loxia 35mm f/2","gearbook_kind":"lens","gearbook_id":"04eb2f50769b466e","via":"maker"}
 {"alias":"Zeiss Loxia 50mm f/2","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"name"}
 {"alias":"Loxia 2/50","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"correction"}
 {"alias":"Loxia Planar 50mm f/2","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"correction"}
-{"alias":"Loxia 50mm f/2","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Loxia 50mm f/2","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"maker"}
+{"alias":"Carl Zeiss Loxia 50mm f/2","gearbook_kind":"lens","gearbook_id":"699a126e7ebc8c78","via":"maker"}
 {"alias":"Zeiss Loxia 85mm f/2.4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"name"}
 {"alias":"Loxia 2.4/85","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"correction"}
 {"alias":"Loxia Sonnar 85mm f/2.4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"correction"}
-{"alias":"Loxia 85mm f/2.4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Loxia 85mm f/2.4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"maker"}
+{"alias":"Carl Zeiss Loxia 85mm f/2.4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"maker"}
 {"alias":"Zeiss Loxia 85mm f/24","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"punctuation"}
 {"alias":"Zeiss Loxia 85mm f/2 4","gearbook_kind":"lens","gearbook_id":"4e95d4fc99fffda5","via":"punctuation"}
 {"alias":"Zeiss Touit 12mm f/2.8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"name"}
 {"alias":"Touit 2.8/12","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"correction"}
 {"alias":"Touit Distagon 12mm f/2.8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"correction"}
-{"alias":"Touit 12mm f/2.8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Touit 12mm f/2.8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"maker"}
+{"alias":"Carl Zeiss Touit 12mm f/2.8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"maker"}
 {"alias":"Zeiss Touit 12mm f/28","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"punctuation"}
 {"alias":"Zeiss Touit 12mm f/2 8","gearbook_kind":"lens","gearbook_id":"2cba70f3361621f5","via":"punctuation"}
 {"alias":"Zeiss Touit 32mm f/1.8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"name"}
 {"alias":"Touit 1.8/32","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"correction"}
 {"alias":"Touit Planar 32mm f/1.8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"correction"}
-{"alias":"Touit 32mm f/1.8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Touit 32mm f/1.8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"maker"}
+{"alias":"Carl Zeiss Touit 32mm f/1.8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"maker"}
 {"alias":"Zeiss Touit 32mm f/18","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"punctuation"}
 {"alias":"Zeiss Touit 32mm f/1 8","gearbook_kind":"lens","gearbook_id":"f4b15ebed79876eb","via":"punctuation"}
 {"alias":"Zeiss Touit 50mm f/2.8 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"name"}
 {"alias":"Touit 2.8/50M","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"correction"}
 {"alias":"Touit Makro-Planar 50mm f/2.8","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"correction"}
 {"alias":"Touit 50mm f/2.8 Macro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"correction"}
-{"alias":"Touit 50mm f/2.8 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Touit 50mm f/2.8 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"maker"}
+{"alias":"Carl Zeiss Touit 50mm f/2.8 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"maker"}
 {"alias":"Zeiss Touit 50mm f/28 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"punctuation"}
 {"alias":"Zeiss Touit 50mm f/2 8 Makro","gearbook_kind":"lens","gearbook_id":"7b6d420d763c1bc7","via":"punctuation"}
 {"alias":"Carl Zeiss Jena Tessar 28mm f/8","gearbook_kind":"lens","gearbook_id":"133bf863e7498f4b","via":"name"}
@@ -52849,7 +52877,8 @@
 {"alias":"Zeiss-Opton Biogon 35mm f/2.8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"name"}
 {"alias":"Carl Zeiss Biogon 35mm f/2.8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"correction"}
 {"alias":"Zeiss-Opton Biogon 3.5cm f/2.8 T","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"correction"}
-{"alias":"Biogon 35mm f/2.8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Biogon 35mm f/2.8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"maker"}
+{"alias":"Carl Zeiss-Opton Biogon 35mm f/2.8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"maker"}
 {"alias":"ZeissOpton Biogon 35mm f/28","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"punctuation"}
 {"alias":"Zeiss Opton Biogon 35mm f/2 8","gearbook_kind":"lens","gearbook_id":"a708f96ed8c9a193","via":"punctuation"}
 {"alias":"Carl Zeiss Biogon 21mm f/4.5","gearbook_kind":"lens","gearbook_id":"776b8147d4f491a8","via":"name"}
@@ -52869,17 +52898,20 @@
 {"alias":"Zeiss-Opton Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"name"}
 {"alias":"Carl Zeiss Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"correction"}
 {"alias":"Zeiss-Opton Sonnar 5cm f/2 T","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"correction"}
-{"alias":"Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"maker"}
+{"alias":"Carl Zeiss-Opton Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"maker"}
 {"alias":"ZeissOpton Sonnar 50mm f/2","gearbook_kind":"lens","gearbook_id":"6b6168404b4e1a32","via":"punctuation"}
 {"alias":"Zeiss-Opton Sonnar 85mm f/2","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"name"}
 {"alias":"Carl Zeiss Sonnar 85mm f/2 Contax RF","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"correction"}
 {"alias":"Zeiss-Opton Sonnar 8.5cm f/2 T","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"correction"}
-{"alias":"Sonnar 85mm f/2","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Sonnar 85mm f/2","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"maker"}
+{"alias":"Carl Zeiss-Opton Sonnar 85mm f/2","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"maker"}
 {"alias":"ZeissOpton Sonnar 85mm f/2","gearbook_kind":"lens","gearbook_id":"0e7d134e7eefe6cc","via":"punctuation"}
 {"alias":"Zeiss-Opton Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"name"}
 {"alias":"Carl Zeiss Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"correction"}
 {"alias":"Triotar 85mm f/4 T Opton","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"correction"}
-{"alias":"Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss-Opton Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"maker"}
+{"alias":"Carl Zeiss-Opton Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"maker"}
 {"alias":"ZeissOpton Triotar 85mm f/4","gearbook_kind":"lens","gearbook_id":"4bae6844ce917522","via":"punctuation"}
 {"alias":"Carl Zeiss Tessar 115mm f/3.5 (Panflex)","gearbook_kind":"lens","gearbook_id":"fed199e03450fb11","via":"name"}
 {"alias":"Panflex-Tessar 115mm f/3.5","gearbook_kind":"lens","gearbook_id":"fed199e03450fb11","via":"correction"}
@@ -54411,7 +54443,8 @@
 {"alias":"Milvus 2.8/21","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"correction"}
 {"alias":"Milvus 21mm f/2.8 ZE","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"correction"}
 {"alias":"Zeiss Milvus 21mm f/2.8","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"correction"}
-{"alias":"Milvus Distagon 21mm f/2.8 ZF.2","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus Distagon 21mm f/2.8 ZF.2","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"maker"}
+{"alias":"Carl Zeiss Milvus Distagon 21mm f/2.8 ZF.2","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"maker"}
 {"alias":"Zeiss Milvus Distagon 21mm f/28 ZF2","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"punctuation"}
 {"alias":"Zeiss Milvus Distagon 21mm f/2 8 ZF 2","gearbook_kind":"lens","gearbook_id":"ddf237c855b9674e","via":"punctuation"}
 {"alias":"Sigma 21-35mm f/3.5-4.2","gearbook_kind":"lens","gearbook_id":"0747e695f900a1f0","via":"name"}
@@ -54918,7 +54951,8 @@
 {"alias":"Otus Apo Distagon 28mm f/1.4","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"correction"}
 {"alias":"Otus 28mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"correction"}
 {"alias":"Otus 28mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"correction"}
-{"alias":"Otus Distagon 28mm f/1.4","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus Distagon 28mm f/1.4","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"maker"}
+{"alias":"Carl Zeiss Otus Distagon 28mm f/1.4","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"maker"}
 {"alias":"Zeiss Otus Distagon 28mm f/14","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"punctuation"}
 {"alias":"Zeiss Otus Distagon 28mm f/1 4","gearbook_kind":"lens","gearbook_id":"59d7804958f254a9","via":"punctuation"}
 {"alias":"Soligor 28mm f/2.5 Wide-Auto MC","gearbook_kind":"lens","gearbook_id":"72dcb72f9072177e","via":"name"}
@@ -55593,7 +55627,8 @@
 {"alias":"Milvus 2/35","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"correction"}
 {"alias":"Milvus 35mm f/2 ZE","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"correction"}
 {"alias":"Zeiss Milvus 35mm f/2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"correction"}
-{"alias":"Milvus Distagon 35mm f/2 ZF.2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus Distagon 35mm f/2 ZF.2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"maker"}
+{"alias":"Carl Zeiss Milvus Distagon 35mm f/2 ZF.2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"maker"}
 {"alias":"Zeiss Milvus Distagon 35mm f/2 ZF2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"punctuation"}
 {"alias":"Zeiss Milvus Distagon 35mm f/2 ZF 2","gearbook_kind":"lens","gearbook_id":"3784fe16eee6b042","via":"punctuation"}
 {"alias":"Tamron SP 35mm f/1.8 Di VC USD","gearbook_kind":"lens","gearbook_id":"c1c71870dc638db6","via":"name"}
@@ -56059,7 +56094,8 @@
 {"alias":"Milvus 1.4/50","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"correction"}
 {"alias":"Milvus 50mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"correction"}
 {"alias":"Zeiss Milvus 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"correction"}
-{"alias":"Milvus Distagon 50mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus Distagon 50mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"maker"}
+{"alias":"Carl Zeiss Milvus Distagon 50mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"maker"}
 {"alias":"Zeiss Milvus Distagon 50mm f/14 ZF2","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"punctuation"}
 {"alias":"Zeiss Milvus Distagon 50mm f/1 4 ZF 2","gearbook_kind":"lens","gearbook_id":"b730de7d2183a672","via":"punctuation"}
 {"alias":"Zeiss Milvus Distagon 50mm f/2 M ZF.2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"name"}
@@ -56067,7 +56103,8 @@
 {"alias":"Milvus Makro-Planar 50mm f/2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"correction"}
 {"alias":"Milvus 50mm f/2M ZE","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"correction"}
 {"alias":"Zeiss Milvus 50mm f/2 Makro","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"correction"}
-{"alias":"Milvus Distagon 50mm f/2 M ZF.2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus Distagon 50mm f/2 M ZF.2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"maker"}
+{"alias":"Carl Zeiss Milvus Distagon 50mm f/2 M ZF.2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"maker"}
 {"alias":"Zeiss Milvus Distagon 50mm f/2 M ZF2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"punctuation"}
 {"alias":"Zeiss Milvus Distagon 50mm f/2 M ZF 2","gearbook_kind":"lens","gearbook_id":"65ea86a11cb4484f","via":"punctuation"}
 {"alias":"Meyer-Optik Görlitz Trioplan 50mm f/2.9 (2016 reissue)","gearbook_kind":"lens","gearbook_id":"0a342e5844633cf2","via":"name"}
@@ -56182,8 +56219,8 @@
 {"alias":"Otus 55mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"correction"}
 {"alias":"Zeiss Otus 55mm f/1.4","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"correction"}
 {"alias":"Zeiss Otus 1.4/55 ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"superseded"}
-{"alias":"Otus 55mm f/1.4 Apo Distagon T* ZE/ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"shorthand"}
-{"alias":"Otus 1.4/55 ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus 55mm f/1.4 Apo Distagon T* ZE/ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"maker"}
+{"alias":"Carl Zeiss Otus 55mm f/1.4 Apo Distagon T* ZE/ZF.2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"maker"}
 {"alias":"Zeiss Otus 55mm f/14 Apo Distagon T* ZE/ZF2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"punctuation"}
 {"alias":"Zeiss Otus 55mm f/1 4 Apo Distagon T* ZE/ZF 2","gearbook_kind":"lens","gearbook_id":"0fdbd1d6bc059fd1","via":"punctuation"}
 {"alias":"Tamron AF 55-200mm f/4-5.6 Di II LD Macro","gearbook_kind":"lens","gearbook_id":"52a507a30b0c34f7","via":"name"}
@@ -57138,14 +57175,16 @@
 {"alias":"Otus Apo Planar 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"correction"}
 {"alias":"Otus 85mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"correction"}
 {"alias":"Otus 85mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"correction"}
-{"alias":"Otus 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Otus 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"maker"}
+{"alias":"Carl Zeiss Otus 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"maker"}
 {"alias":"Zeiss Otus 85mm f/14","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"punctuation"}
 {"alias":"Zeiss Otus 85mm f/1 4","gearbook_kind":"lens","gearbook_id":"4b3a971f047759d8","via":"punctuation"}
 {"alias":"Zeiss Milvus Planar 85mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"name"}
 {"alias":"Milvus 1.4/85","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"correction"}
 {"alias":"Milvus 85mm f/1.4 ZE","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"correction"}
 {"alias":"Zeiss Milvus 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"correction"}
-{"alias":"Milvus Planar 85mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"shorthand"}
+{"alias":"Carl Zeiss Zeiss Milvus Planar 85mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"maker"}
+{"alias":"Carl Zeiss Milvus Planar 85mm f/1.4 ZF.2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"maker"}
 {"alias":"Zeiss Milvus Planar 85mm f/14 ZF2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"punctuation"}
 {"alias":"Zeiss Milvus Planar 85mm f/1 4 ZF 2","gearbook_kind":"lens","gearbook_id":"54456dee2105213a","via":"punctuation"}
 {"alias":"Tamron SP 85mm f/1.8 Di VC USD","gearbook_kind":"lens","gearbook_id":"793adfd8ad9b1a2f","via":"name"}
@@ -64570,6 +64609,8 @@
 {"alias":"Zeiss Opton Sonnar 50mm f/1.5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"name"}
 {"alias":"Opton Sonnar 5cm f/1.5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"correction"}
 {"alias":"Carl Zeiss Sonnar 50mm f/1.5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"correction"}
+{"alias":"Carl Zeiss Zeiss Opton Sonnar 50mm f/1.5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"maker"}
+{"alias":"Carl Zeiss Opton Sonnar 50mm f/1.5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"maker"}
 {"alias":"Zeiss Opton Sonnar 50mm f/15","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"punctuation"}
 {"alias":"Zeiss Opton Sonnar 50mm f/1 5","gearbook_kind":"lens","gearbook_id":"9adaaf21cb375743","via":"punctuation"}
 {"alias":"Rekord-4 52mm f/0.9","gearbook_kind":"lens","gearbook_id":"156d2ddfb9ddcdc2","via":"name"}
