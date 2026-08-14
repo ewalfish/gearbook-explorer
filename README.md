@@ -2,8 +2,9 @@
 
 **`gearbook`** is an npm library and data asset: a fact-only spec index of
 vintage cameras and lenses, two matching engines over it, a derivation layer
-for the questions every consumer ends up asking, and a shipped, executable
-contract for the data itself.
+for the questions every consumer ends up asking, and a shipped contract for the
+data itself — executable as code, and published as
+[JSON Schema](#the-published-schema) for everything that is not JavaScript.
 
 This repo also hosts the **Explorer** — a static reference SPA over the same
 asset and search engine, live at
@@ -14,10 +15,10 @@ package is the product.
 
 ```bash
 # Pin an exact tag (deterministic):
-npm install github:ewalfish/gearbook-explorer#v3.28.0
+npm install github:ewalfish/gearbook-explorer#v5.3.0
 
 # …or float within the major (data refreshes arrive without a bump):
-npm install github:ewalfish/gearbook-explorer#semver:^3.0.0
+npm install github:ewalfish/gearbook-explorer#semver:^5.0.0
 ```
 
 Never track `main` — releases exist only as tags (see
@@ -35,7 +36,9 @@ compiles from source on your machine.
   prints the exact counts for the copy you installed.
 - **Two engines** — interactive typeahead and batch matching (below).
 - **Derivation helpers** — names, redirects, match explanations, buyer hazards.
-- **The contract** — schema and validator for the asset, shipped as code.
+- **The contract** — a validator for the asset shipped as code, plus a
+  versioned [JSON Schema](schema/README.md) at `gearbook/schema.json` for
+  everything that is not JavaScript.
 
 ## Two engines, one data asset
 
@@ -129,11 +132,92 @@ console.log(formatValidation(result, 'my copy'))
 The contract is **shipped**, not just documented, so one artifact serves three
 checkpoints: the upstream pipeline gates on it before publishing, this repo's
 tests assert the shipped asset satisfies it, and you can verify the dependency
-you actually installed. `ASSET_SCHEMA` is the JSON Schema for anything outside
-TypeScript; `validateAsset` is the executable version. A known set of
-out-of-vocabulary values inherited from the source corpora ships at contract
+you actually installed. `validateAsset` is the executable version. A known set
+of out-of-vocabulary values inherited from the source corpora ships at contract
 v1; the publisher's gate holds that set at a ceiling, failing the build if any
 count rises.
+
+## The published schema
+
+**Schema 1.0.0 · released 2026-08-14 · [changelog](schema/CHANGELOG.md) ·
+[integrator's guide](schema/README.md)**
+
+`validateAsset` is JavaScript, and half the point of publishing a spec index is
+that something which is *not* JavaScript can read it. So the same contract also
+ships as standard **[JSON Schema 2020-12](https://json-schema.org/draft/2020-12/schema)**
+— a Python importer, a Postgres loader or a partner's ETL job can consume the
+shape without importing this package.
+
+| | |
+|---|---|
+| **In the package** | `gearbook/schema.json` |
+| **On the web** | <https://ewalfish.github.io/gearbook-explorer/schema/1.0.0/gearbook-asset.schema.json> |
+
+```js
+import schema from 'gearbook/schema.json' with { type: 'json' }
+```
+```bash
+curl -O https://ewalfish.github.io/gearbook-explorer/schema/1.0.0/gearbook-asset.schema.json
+```
+
+### Validate a line, not a file
+
+The asset is JSONL — one object per line, no wrapping array — so there is no
+root schema. Parse a line, then validate it against the `$def` named for its
+file. The same map is in the document under `x-gearbook.files`.
+
+| File | `$ref` |
+|---|---|
+| `cameras.jsonl` | `#/$defs/camera` |
+| `lenses.jsonl` | `#/$defs/lens` |
+| `aliases.jsonl` | `#/$defs/alias` |
+| `redirects.jsonl` | `#/$defs/redirect` |
+
+```python
+import json, jsonschema
+schema = json.load(open("gearbook-asset.schema.json"))
+v = jsonschema.Draft202012Validator({"$ref": "#/$defs/camera", "$defs": schema["$defs"]})
+for n, line in enumerate(open("cameras.jsonl"), 1):
+    for e in v.iter_errors(json.loads(line)):
+        print(f"cameras.jsonl:{n} {e.json_path} {e.message}")
+```
+
+### What it carries that nothing else did
+
+- **The spec vocabularies** — 53 film formats, the sensor technologies, body
+  types, traits, exposure modes. Until 1.0.0 these lived only in the private
+  generation repo, so an integrator could see `format: "620"` with no way to
+  learn what else the field could hold, or whether the list was closed.
+- **Six cross-record invariants** (`x-gearbook.invariants`) that a per-line
+  schema cannot express — id/name uniqueness, alias resolution, market-name
+  reachability, redirects being a function, redirect liveness, and
+  `lens_mount` XOR `fixed_lens`.
+- **The traps**, documented in the [guide](schema/README.md): `folding`,
+  `metered` and `dx_coding` are `0`/`1` **integers, not booleans**; an absent
+  field means *unknown*, never `false`; `batteries: []` means *mechanical or
+  unknown* and must never render as "no battery required"; query `mounts`, not
+  the deprecated `mount`.
+
+### Schema versioning
+
+Versioned separately from the package, because the package version moves on
+every data refresh and a schema version that churned with the data would tell
+you nothing about whether your parser still works.
+
+| | Changes when | Your code |
+|---|---|---|
+| **MAJOR** | A field or value is removed or retyped, or a constraint tightens. Equals `ASSET_CONTRACT`. | May break |
+| **MINOR** | A field or vocabulary value is added, or a constraint relaxes | Keeps working |
+| **PATCH** | Descriptions and examples only | Nothing to do |
+
+**Pin the version you validate against.** `/schema/latest/` exists for browsing
+and changes without warning.
+
+The document is *generated* from `src/engine/schema.ts` — the same constants
+`validateAsset` uses — by `npm run build:schema`. `npm test` fails if the
+committed file is not what the generator produces, if the shipped asset
+violates anything the schema promises, or if the current version has no dated
+changelog entry.
 
 ## Versioning
 

@@ -211,95 +211,555 @@ export const TRAIT_LABELS = {
  * Cameras keep singular `lens_mount`: a body has one native mount.
  */
 export const MOUNTS_FIELD = 'mounts';
-/** Current contract version. Bumped only by a breaking asset change. */
+// ── the spec vocabularies ───────────────────────────────────────────────────
+// These describe the `data` object's enum-typed fields. They lived only in the
+// FORGE's private schema/ folder until schema v1.0.0, which meant the published
+// asset shipped values from a vocabulary no consumer could read: an integrator
+// could see `format: "620"` and had no way to learn what the other 52 values
+// were, whether the list was closed, or that `135` folds to `35mm`. Publishing
+// the data without its vocabulary is publishing half a fact.
+//
+// They live HERE, beside the validator, for the same reason everything else in
+// this file does — a rule written twice is a rule that disagrees with itself.
+// That has already happened once on exactly these fields: `semi-auto` was legal
+// in the forge's schema and absent from the library's, so the forge gate passed
+// an asset the shipped contract rejected (see contract.test.ts, "admits no
+// exposure mode outside the declared vocabulary"). The forge should import
+// these rather than restate them.
+/** What the image is captured ON. Selects which carrier/image pair is populated. */
+export const MEDIUMS = ['film', 'instant', 'digital', 'plate', 'other'];
+/**
+ * The RECORDING FORMAT — the carrier you load, not the image you expose on it.
+ * That distinction is the schema's central rule: one carrier hosts many frame
+ * sizes and one frame size appears on many carriers, so a 6×6 Hasselblad and a
+ * 6×17 Fuji GX617 are BOTH `format: "120"` and differ only in `frame_size`.
+ * Neither field is derivable from the other, which is why both ship.
+ *
+ * Single-valued and canonically spelled. `135` is the ISO name for the cassette
+ * this list calls `35mm` and folds to it; a body that takes more than one
+ * carrier states the extras in `also_takes`; a bare frame size ("6x9") is
+ * `frame_size`'s answer, not this field's.
+ *
+ * Not just film: it also carries the instant-film types and the literal value
+ * `digital`, which is why it is `format` and not `film_format`.
+ */
+export const FORMATS = [
+    // roll film in current or recent manufacture
+    '35mm', '120', '220', '620', '616', '116', '117', '127', '126', '110', '828',
+    'APS', 'disc',
+    // cine
+    '8mm', 'Super 8', '9.5mm', '11.5mm', '16mm', '17.5mm', '20mm', '70mm',
+    // the historic Kodak roll numbers, plus the odd cassettes. These are not
+    // variants of 120 — they are carriers the corpus STATES on 971 records that
+    // had no format at all before they were added.
+    'Bolta', '101', '103', '104', '105', '118', '122', '123', '124', '125', '129', '130',
+    'Rapid', 'Karat', 'Minox', 'Hit', 'Film Pack', 'Kodak Instant',
+    // sheet and plate
+    'sheet', 'plate', 'roll-other',
+    // instant
+    'Instax Mini', 'Instax Square', 'Instax Wide', 'Polaroid 600', 'Polaroid SX-70',
+    'Polaroid i-Type', 'Polaroid Spectra', 'Polaroid pack film (100)',
+    'Polaroid roll film (Type 40)', 'ZINK (Zero-Ink)',
+    // not film at all
+    'digital', 'other',
+];
+/** How the shutter is built. */
+export const SHUTTER_TYPES = ['focal-plane', 'leaf', 'electronic', 'rotary', 'guillotine', 'other'];
+/**
+ * The meter's CELL, or `TTL` for where it reads. A value here implies
+ * `metered: 1`; `metered` may be 1 with no meter_type when a source says
+ * "metered" without saying how.
+ */
+export const METER_TYPES = ['selenium', 'CdS', 'SPD', 'silicon', 'TTL', 'other'];
+/**
+ * Digital sensor CONSTRUCTION — orthogonal to size class. A full-frame sensor
+ * can be CCD or CMOS; a CCD can be full-frame or 1/2.3in.
+ *
+ * Fuji's generations ("Super CCD HR", "Super CCD SR") fold to one `Super CCD`:
+ * the suffix is a generation, not a technology, and shipping each spelling made
+ * one fact look like four.
+ */
+export const SENSOR_TECHS = ['CCD', 'CMOS', 'BSI-CMOS', 'Live-MOS', 'NMOS', 'Super CCD', 'LBCAST', 'Foveon', 'other'];
+/**
+ * Digital sensor SIZE CLASS — the digital analog of `format`. Not the
+ * dimensions (`sensor_size`) and not the technology (`sensor_tech`).
+ *
+ * Half closed list, half pattern, and the split is deliberate. The named
+ * classes below are stable. The video-tube designations are not: makers keep
+ * minting new ones (1/2.33in, 1/1.65in), so a closed list turned every new
+ * sensor into vocabulary debt. The PATTERN pins the part that actually went
+ * wrong, which was the spelling — this field once carried 45 distinct strings
+ * for about twelve sensors, with `1/2.3in`, `1/2.3"`, `1/2.3`, `1/2.3-inch` and
+ * `1/2.3 inch` all shipping at once, so a filter on any one of them found a
+ * fifth of the cameras it should have.
+ */
+export const SENSOR_FORMATS = [
+    'full-frame', 'APS-H', 'APS-C', 'Four-Thirds', '1-inch', 'medium-format-digital', 'other',
+];
+/** Canonical form of a video-tube sensor class: `N/Min`, no trailing zeros. */
+export const SENSOR_FORMAT_PATTERN = '^[0-9]+(\\.[0-9]+)?/[0-9]+(\\.[0-9]+)?in$';
+/** Canonical form of `sensor_size`: `W×H mm`, U+00D7, long edge first. */
+export const SENSOR_SIZE_PATTERN = '^[0-9]+(\\.[0-9]+)?×[0-9]+(\\.[0-9]+)? mm$';
+/**
+ * Exposure modes the body offers. Multi-valued, `[]` when none is stated.
+ *
+ * `semi-auto` is match-needle: a coupled meter tells you and YOU set both
+ * dials. It is not a priority mode (the camera sets nothing) and not bare
+ * `manual` (the meter is coupled) — Canon FTb, Yashica-Mat 124G, Praktica VLC.
+ * It is the value that proved these tables must live in one place: the forge
+ * allowed it, this library did not, and the gate passed an asset the contract
+ * rejected.
+ *
+ * Scene modes (`landscape`), drive modes (`burst`) and flash settings are NOT
+ * exposure modes and were filtered out of this field upstream.
+ */
+export const EXPOSURE_MODES = [
+    'manual', 'semi-auto', 'aperture-priority', 'shutter-priority', 'program', 'auto', 'bulb',
+];
+/** Prime, zoom, or neither. Applies to lens records AND to a camera's `fixed_lens`. */
+export const LENS_TYPES = ['prime', 'zoom', 'other'];
+/**
+ * DEPRECATED — derived from `body_type` + `traits` + `medium`, removed in
+ * contract v2. Published only so an integrator can decode a field the asset
+ * still carries; nothing new should read it.
+ *
+ * It asked four questions at once (viewing system, form factor, purpose, output
+ * medium) and therefore could not express "folding SLR" at all. Where the data
+ * tried, it contradicted itself: 171 records said folding AND something else,
+ * and 26 said `folder` with `folding: 0`.
+ */
+export const CAMERA_TYPES = [
+    'slr', 'dslr', 'tlr', 'pseudo-tlr', 'rangefinder', 'viewfinder', 'point-and-shoot',
+    'mirrorless', 'bridge', 'folder', 'box', 'view', 'press', 'pinhole', 'instant',
+    'stereo', 'subminiature', 'panoramic', 'movie', 'aerial', 'underwater', 'detective',
+    'toy', 'magazine', 'other',
+];
+// ── versioning ──────────────────────────────────────────────────────────────
+/**
+ * Current contract version — the BREAKING one. Bumped only when a consumer must
+ * change code to keep working. Equal to the published schema's major.
+ */
 export const ASSET_CONTRACT = 1;
-/** JSON Schema for the row shapes, for editors and external tooling. */
-export const ASSET_SCHEMA = {
-    $schema: 'https://json-schema.org/draft/2020-12/schema',
-    title: `Gearbook asset contract v${ASSET_CONTRACT}`,
-    $defs: {
-        record: {
-            type: 'object',
-            required: ['id', 'name', 'recommended_name', 'gearbook_version', 'confidence', 'data'],
-            properties: {
-                id: { type: 'string', pattern: '^[0-9a-f]{16}$' },
-                name: { type: 'string', minLength: 1 },
-                recommended_name: { type: 'string', minLength: 1 },
-                gearbook_version: { type: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}$' },
-                confidence: { enum: [...CONFIDENCE] },
-                data: {
-                    type: 'object',
+/**
+ * Version of the PUBLISHED JSON Schema (`schema/gearbook-asset.schema.json`).
+ *
+ *   MAJOR  === ASSET_CONTRACT. A field or vocabulary value REMOVED or
+ *              retyped, a constraint tightened — anything that can invalidate
+ *              a document that was valid before, or code that read it.
+ *   MINOR  A field or vocabulary value ADDED, a constraint relaxed. Old
+ *          documents stay valid and old consumers keep working: `data` is an
+ *          open object precisely so this needs no coordinated release.
+ *   PATCH  Descriptions, titles, examples. No shape change whatsoever.
+ *
+ * Tying MAJOR to ASSET_CONTRACT rather than to the npm version is deliberate.
+ * The package version moves on every data refresh — 5.2.2 is mostly asset
+ * regenerations — and a schema version that churned with the data would tell an
+ * integrator nothing about whether their parser still works.
+ *
+ * Every value this has ever held is listed, dated, in schema/CHANGELOG.md, and
+ * a test fails if this one is not.
+ */
+export const SCHEMA_VERSION = '1.0.0';
+/** Release date of SCHEMA_VERSION, ISO 8601. Must match its CHANGELOG entry. */
+export const SCHEMA_RELEASED = '2026-08-14';
+/** Where the published schema is served. The `$id` of the generated document. */
+export const SCHEMA_BASE_URL = 'https://ewalfish.github.io/gearbook-explorer/schema';
+// ── the published JSON Schema ────────────────────────────────────────────────
+// Standard JSON Schema 2020-12, generated from the vocabularies above and
+// written to schema/gearbook-asset.schema.json by `npm run build:schema`.
+//
+// It exists because `validateAsset` below — the executable contract — is
+// JavaScript, and half the point of publishing a spec index is that something
+// which is not JavaScript can read it. A Python importer, a Postgres loader or
+// a partner's ETL job cannot import this file; they can all consume a JSON
+// Schema document.
+//
+// GENERATED, not hand-written, and that is the whole design. The forge already
+// keeps a second copy of these rules in its private schema/ folder, and the two
+// have drifted twice — once on `semi-auto` (forge legal, library illegal, so
+// the gate passed an asset the contract rejected) and once on a stale committed
+// `dist/`, which failed 4,086 times on an asset that was completely correct. A
+// third hand-maintained copy, this one facing the public, would drift the same
+// way and be the most expensive one to be wrong. So: one set of constants, a
+// generator, and a test that fails if the committed document is not what the
+// generator produces today.
+const ID = { type: 'string', pattern: '^[0-9a-f]{16}$' };
+const NONEMPTY = { type: 'string', minLength: 1 };
+/** Nullable in the wire format: `fixed_lens` states its unknowns explicitly. */
+const nullable = (t, extra = {}) => ({ type: Array.isArray(t) ? [...t, 'null'] : [t, 'null'], ...extra });
+/**
+ * A 0/1 integer, not a boolean. `folding`, `metered` and `dx_coding` ship this
+ * way on all 17k records and always have; declaring them `boolean` — as the
+ * forge's private schema still does — would describe an asset that does not
+ * exist. Documented rather than "fixed": changing the wire type is a MAJOR, and
+ * the value is unambiguous.
+ */
+const FLAG = { type: 'integer', enum: [0, 1] };
+/** Every spec field a CAMERA record's `data` object may carry. */
+const cameraData = () => ({
+    type: 'object',
+    description: 'Facts about the camera. Every field is OPTIONAL: absent means no source stated it, ' +
+        'never "false" or "none". Null-valued fields are omitted rather than written as null.',
+    properties: {
+        name: { ...NONEMPTY, description: 'Repeats the record `name`. Present for historical reasons; prefer the envelope.' },
+        manufacturer: { ...NONEMPTY, description: 'The company, never a coating or series prefix ("SMC", "Carl") and never a placeholder.' },
+        country: { ...NONEMPTY, description: 'Where it was BUILT — not where it was sold. Both Minolta market twins are "Japan".' },
+        year_introduced: { type: 'integer', minimum: 1800, maximum: 2100 },
+        year_discontinued: { type: 'integer', minimum: 1800, maximum: 2100 },
+        weight_g: {
+            type: 'integer', minimum: 1,
+            description: 'Grams. Body only for an interchangeable-lens camera, the complete camera for a fixed-lens one. ' +
+                'Measured or absent, never estimated — a with-lens figure inflates a body by most of a lens.',
+        },
+        manual_url: {
+            type: 'string', format: 'uri', pattern: '^https?://',
+            description: 'The PAGE hosting an instruction manual, never a direct PDF hotlink. Deliberate politeness ' +
+                'toward the volunteer archives (butkus.org, archive.org) that host them.',
+        },
+        variants: { $ref: '#/$defs/variant_list' },
+        market_names: { $ref: '#/$defs/market_names' },
+        // ── the carrier/image pair ──
+        medium: { enum: [...MEDIUMS], description: 'What the image is captured ON. Selects which of the two field sets below is populated.' },
+        format: {
+            enum: [...FORMATS],
+            description: 'The carrier the camera LOADS — film type, instant type, or the literal "digital". ' +
+                'NOT the image size: a 6×6 and a 6×17 camera are both format "120". Single-valued; ' +
+                'extras go in `also_takes`. "135" is folded to "35mm".',
+        },
+        frame_size: {
+            ...NONEMPTY,
+            description: 'The EXPOSED IMAGE on film or plate, independent of `format`. 35mm and sheet carry an explicit ' +
+                'unit ("24×36 mm", "9×12 cm"); medium format carries the trade nominal ("6×6 cm", "6×4.5 cm"). ' +
+                'Uses U+00D7, not the letter x. Null for digital — see `sensor_size`.',
+            examples: ['24×36 mm', '6×6 cm', '18×24 mm', '9×12 cm'],
+        },
+        also_takes: { $ref: '#/$defs/also_takes' },
+        // ── the digital triple ──
+        sensor_format: {
+            description: 'Digital size CLASS — the digital analog of `format`. Named classes are a closed list; ' +
+                'video-tube designations match a pattern because makers keep minting new ones.',
+            anyOf: [{ enum: [...SENSOR_FORMATS] }, { type: 'string', pattern: SENSOR_FORMAT_PATTERN }],
+            examples: ['APS-C', 'full-frame', '1/2.3in'],
+        },
+        sensor_size: {
+            type: 'string', pattern: SENSOR_SIZE_PATTERN,
+            description: 'Digital PHYSICAL DIMENSIONS, "W×H mm", long edge first — the digital analog of `frame_size`. ' +
+                'Dimensions only: a size class belongs in `sensor_format` (it was duplicated here on 523 records) ' +
+                'and a bare "CMOS" in `sensor_tech` (96 more).',
+            examples: ['36×24 mm', '23.6×15.6 mm'],
+        },
+        sensor_tech: { enum: [...SENSOR_TECHS], description: 'Sensor CONSTRUCTION — orthogonal to size and to class.' },
+        sensor_resolution_mp: { type: 'number', exclusiveMinimum: 0, description: 'Effective megapixels.' },
+        // ── the two type axes ──
+        body_type: {
+            enum: [...BODY_TYPES],
+            description: 'The VIEWING/FOCUSING system — how the photographer sees and focuses. Single-valued. ' +
+                'Absent means NOT KNOWN; "other" means we looked and it is none of these, which is a different ' +
+                'fact that 357 records depend on. Form factor and purpose are `traits`, not this.',
+        },
+        traits: {
+            type: 'array', minItems: 1, uniqueItems: true, items: { enum: [...TRAITS] },
+            description: 'Orthogonal form-factor and purpose modifiers. Multi-valued, because a klapp stéréo is genuinely ' +
+                'both folding and stereo. SORTED on the wire, so a diff of two builds shows changes, not reordering.',
+        },
+        camera_type: {
+            enum: [...CAMERA_TYPES], deprecated: true,
+            description: 'DEPRECATED — derived from body_type + traits + medium. Removed in contract v2. Read the axes instead.',
+        },
+        folding: { ...FLAG, deprecated: true, description: 'DEPRECATED — the `folding` trait as a 0/1 flag. Removed in contract v2.' },
+        // ── lens ──
+        lens_mount: {
+            ...NONEMPTY,
+            description: 'The native mount of an interchangeable-lens body. Set XOR `fixed_lens`. Singular — a body has one mount.',
+            examples: ['Nikon F', 'M42 screw', 'Canon EF'],
+        },
+        fixed_lens: { $ref: '#/$defs/fixed_lens' },
+        // ── exposure ──
+        shutter_type: { enum: [...SHUTTER_TYPES] },
+        shutter_speeds: { ...NONEMPTY, description: 'The range as the source states it — free text, not parsed.', examples: ['8s-1/1000 + B', '1/50-1/600'] },
+        metered: { ...FLAG, description: 'Has a built-in light meter. Absent when no source makes it clear.' },
+        meter_type: { enum: [...METER_TYPES], description: 'The meter cell, or TTL for where it reads. Implies metered = 1.' },
+        exposure_modes: {
+            type: 'array', uniqueItems: true, items: { enum: [...EXPOSURE_MODES] },
+            description: 'Empty when none is stated. Scene, drive and flash modes are deliberately excluded — none of them is an exposure mode.',
+        },
+        iso_manual_range: { ...NONEMPTY, description: 'The film-speed range settable BY HAND on the dial. Free text.', examples: ['25-1600', 'ASA 12-3200'] },
+        dx_coding: { ...FLAG, description: 'Reads DX-coded canisters to set film speed automatically. Only possible from ~1983.' },
+        dx_range: { ...NONEMPTY, description: 'The ISO range the DX reader detects. Free text.', examples: ['25-5000'] },
+        batteries: {
+            type: 'array', items: NONEMPTY,
+            description: 'Normalized cell designations. EMPTY IS AMBIGUOUS — it means fully mechanical OR unknown, ' +
+                'so never render it as "no battery required". Some designations are long dead: a PX625 is a ' +
+                '1.35 V mercury cell, banned, and a 1.5 V alkaline in its place misreads the meter.',
+            examples: [['AA'], ['PX625'], ['2CR5']],
+        },
+    },
+});
+/** Every spec field a LENS record's `data` object may carry. */
+const lensData = () => ({
+    type: 'object',
+    description: 'Facts about the lens. Every field is OPTIONAL; absent means no source stated it.',
+    properties: {
+        name: { ...NONEMPTY, description: 'Repeats the record `name`. Prefer the envelope.' },
+        manufacturer: NONEMPTY,
+        year_introduced: { type: 'integer', minimum: 1800, maximum: 2100 },
+        year_discontinued: { type: 'integer', minimum: 1800, maximum: 2100 },
+        weight_g: { type: 'integer', minimum: 1, description: 'Grams, bare lens — no caps, hood or adapter.' },
+        variants: { $ref: '#/$defs/variant_list' },
+        mounts: {
+            type: 'array', minItems: 1, uniqueItems: true, items: NONEMPTY,
+            description: 'Every mount this lens was sold in. THE FIELD TO QUERY: a third-party zoom exists in eight ' +
+                'mounts, and while this was a comma-joined string, "what fits my camera?" could only be asked ' +
+                'by string equality — which hid 908 of the 1,320 lenses that fit a Nikon F. Test membership.',
+            examples: [['Nikon F'], ['Sony E', 'Fujifilm X', 'Nikon Z']],
+        },
+        mount: {
+            ...NONEMPTY, deprecated: true,
+            description: 'DEPRECATED — exactly `mounts.join(", ")`. Derived from the array so the two cannot disagree. Use `mounts`.',
+        },
+        focal_length: { ...NONEMPTY, description: 'Display string. Use focal_min_mm/focal_max_mm to compare or filter.', examples: ['50mm', '35-70mm'] },
+        focal_min_mm: { type: 'number', exclusiveMinimum: 0, description: 'Wide end in mm as a NUMBER. For a prime, equal to focal_max_mm.' },
+        focal_max_mm: { type: 'number', exclusiveMinimum: 0, description: 'Tele end in mm as a NUMBER. For a prime, equal to focal_min_mm.' },
+        lens_type: { enum: [...LENS_TYPES] },
+        max_aperture: { ...NONEMPTY, description: 'Widest aperture. A range on a variable-aperture zoom.', examples: ['f/1.4', 'f/3.5-4.5'] },
+        min_aperture: { ...NONEMPTY, examples: ['f/16', 'f/22'] },
+        filter_size: {
+            ...NONEMPTY,
+            description: 'Filter thread. Usually the bare millimetre number as a STRING; a bayonet or series designation where that is what fits.',
+            examples: ['52', '77', 'Bay I', 'Series VI'],
+        },
+        elements_groups: { ...NONEMPTY, description: 'Optical construction, "elements/groups".', examples: ['7/6', '11/8'] },
+        min_focus: { ...NONEMPTY, description: 'Closest focus, free text with its unit.', examples: ['0.45 m', '0.7 m'] },
+    },
+});
+/**
+ * Build the published JSON Schema document.
+ *
+ * Deterministic — same constants in, byte-identical document out. That is what
+ * lets a test compare the committed file against a fresh build and catch a
+ * stale artifact, which is the exact failure mode that shipped a wrong
+ * `dist/schema.js` for two releases.
+ */
+export function buildAssetSchema() {
+    return {
+        $schema: 'https://json-schema.org/draft/2020-12/schema',
+        $id: `${SCHEMA_BASE_URL}/${SCHEMA_VERSION}/gearbook-asset.schema.json`,
+        title: 'Gearbook asset',
+        description: 'The Gearbook is a fact-only spec index of vintage cameras and lenses, published as four ' +
+            'JSONL files. This document describes one LINE of each file — there is no root object, so ' +
+            'validate each parsed line against the $def named for its file (see x-gearbook.files). ' +
+            'Records are facts only: the asset carries no source names, no URLs beyond `manual_url`, ' +
+            'and no per-field provenance.',
+        // Everything a consumer needs to bind this document to actual files, and to
+        // decide whether the version it pinned still applies. Namespaced under
+        // x-gearbook because JSON Schema ignores unknown keywords and a validator
+        // must not trip over them.
+        'x-gearbook': {
+            schemaVersion: SCHEMA_VERSION,
+            released: SCHEMA_RELEASED,
+            assetContract: ASSET_CONTRACT,
+            changelog: 'https://github.com/ewalfish/gearbook-explorer/blob/main/schema/CHANGELOG.md',
+            versioning: 'MAJOR equals the asset contract and changes only when a consumer must change code. ' +
+                'MINOR adds a field or a vocabulary value. PATCH is documentation only.',
+            files: {
+                'cameras.jsonl': { $ref: '#/$defs/camera', description: 'One camera model per line.' },
+                'lenses.jsonl': { $ref: '#/$defs/lens', description: 'One lens model per line.' },
+                'aliases.jsonl': { $ref: '#/$defs/alias', description: 'Every string that should resolve to a record.' },
+                'redirects.jsonl': { $ref: '#/$defs/redirect', description: 'Merged-away ids, so a stored id never rots.' },
+            },
+            // Rules a per-line schema structurally cannot express, listed so an
+            // integrator knows they hold rather than discovering them by accident.
+            invariants: [
+                'id and name are both unique within a file; name is the import key.',
+                'Every alias.gearbook_id resolves to a record of that gearbook_kind.',
+                'Every market_names entry has a matching alias row, so every name it claims is findable.',
+                'redirects is a FUNCTION: one from_id has exactly one to_id.',
+                'Every redirect target is a live record, and no redirect source is one.',
+                'A camera sets lens_mount XOR fixed_lens.',
+            ],
+        },
+        $defs: {
+            // ── the record envelope, shared by cameras and lenses ──
+            // Open, not additionalProperties:false, and deliberately: a new envelope
+            // field must be able to arrive as a MINOR without invalidating documents
+            // that pinned an older schema.
+            camera: {
+                title: 'Camera record',
+                allOf: [{ $ref: '#/$defs/envelope' }],
+                properties: { data: { $ref: '#/$defs/camera_data' } },
+            },
+            lens: {
+                title: 'Lens record',
+                allOf: [{ $ref: '#/$defs/envelope' }],
+                properties: { data: { $ref: '#/$defs/lens_data' } },
+            },
+            envelope: {
+                type: 'object',
+                required: ['id', 'name', 'recommended_name', 'gearbook_version', 'confidence', 'data'],
+                properties: {
+                    id: {
+                        ...ID,
+                        description: 'Stable identity: the first 16 hex of sha1("kind:normalized-name"). Deterministic, so a ' +
+                            'republish does not churn ids and a stored link survives. If a record is merged away its ' +
+                            'id appears in redirects.jsonl rather than disappearing.',
+                    },
+                    name: {
+                        ...NONEMPTY,
+                        description: 'The canonical model name — identity, hashing and matching. UNIQUE within the file, which ' +
+                            'makes it a safe import key. Not what you show a person: see recommended_name.',
+                    },
+                    recommended_name: {
+                        ...NONEMPTY,
+                        description: 'What to DISPLAY. "Minolta Freedom/Riva Zoom 105i" where two markets named one camera ' +
+                            'differently, the plain name everywhere else. Present on every record so no consumer ever ' +
+                            'needs `recommended_name ?? name`.',
+                    },
+                    gearbook_version: {
+                        type: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}$',
+                        description: 'The date this asset was built. Identical on every row of one build; it dates the DATA, not this schema.',
+                    },
+                    confidence: {
+                        enum: [...CONFIDENCE],
+                        description: 'How COMPLETE the spec sheet is — how explicitly a source stated the specs. Not how ' +
+                            'trustworthy the record is, and never to be rendered to a buyer as a quality badge.',
+                    },
+                    data: { type: 'object' },
+                },
+            },
+            camera_data: cameraData(),
+            lens_data: lensData(),
+            // ── shared value objects ──
+            fixed_lens: {
+                type: 'object',
+                title: 'Permanently-attached lens',
+                description: 'The lens of a fixed-lens camera (Canonet, Rollei 35, most compacts, TLRs, folders), structured ' +
+                    'with the same fields as a catalog lens so it is equally queryable — "fixed-lens 35mm cameras ' +
+                    'faster than f/2" is answerable. Set XOR `lens_mount`. UNLIKE the rest of `data`, this object ' +
+                    'states its unknowns as explicit nulls rather than omitting the key.',
+                properties: {
+                    name: nullable('string', { description: 'As branded, e.g. "Color-Skopar 50mm f/2.8".' }),
+                    focal_length: nullable(['string', 'number']),
+                    focal_min_mm: nullable('number'),
+                    focal_max_mm: nullable('number'),
+                    max_aperture: nullable('string'),
+                    min_aperture: nullable('string'),
+                    lens_type: { anyOf: [{ enum: [...LENS_TYPES] }, { type: 'null' }] },
+                    filter_size: nullable(['string', 'number']),
+                    elements_groups: nullable('string'),
+                },
+            },
+            also_takes: {
+                type: 'array', minItems: 1,
+                title: 'Other film this body accepts',
+                description: '`format` stays the NATIVE carrier; this lists the rest and how the body reaches them. The ' +
+                    'Yashica 635 shoots 6×6 on 120 and 24×36 on 35mm with its adapter kit, and one `format` string ' +
+                    'can only say one of those. Most usefully it covers the 386 bodies whose native format is 620 — ' +
+                    'which is 120 emulsion on a thinner spool, so "620 is discontinued" need not end the sale.',
+                items: {
+                    type: 'object', required: ['format'], additionalProperties: false,
                     properties: {
-                        // Other film this body accepts, and what it takes to get there.
-                        // `format` stays the NATIVE one, so nothing downstream changes
-                        // meaning — this is strictly additional. `data` was already an open
-                        // object, so old consumers ignore the field and old assets still
-                        // validate: no contract bump, no coordinated release.
-                        //
-                        // The case that forced it: the Yashica 635 shoots 6×6 on 120 AND
-                        // 24×36 on 35mm with its adapter kit, and one `format` string can
-                        // only say one of those. It generalises — Bronica ETR/SQ 35mm and
-                        // Polaroid backs, Rolleikin kits, Hasselblad inserts, RB67/RZ67 645
-                        // backs — and most usefully to the 386 records whose native format
-                        // is 620, which is 120 film on a thinner spool.
-                        also_takes: {
-                            type: 'array', minItems: 1,
-                            items: {
-                                type: 'object', required: ['format'], additionalProperties: false,
-                                properties: {
-                                    format: { type: 'string', minLength: 1 },
-                                    frame_size: { type: 'string', minLength: 1 },
-                                    via: { enum: [...TAKES_VIA] },
-                                },
-                            },
-                        },
-                        // The two type axes that replace `camera_type` (cameras only).
-                        // Additive: `camera_type` and `folding` still ship, derived, until
-                        // the major that removes them — so old consumers keep working and
-                        // this arrives as a minor the app adopts without a coordinated
-                        // release. See BODY_TYPES / TRAITS.
-                        body_type: { enum: [...BODY_TYPES] },
-                        traits: { type: 'array', minItems: 1, uniqueItems: true, items: { enum: [...TRAITS] } },
-                        // Lenses only: every mount this lens was sold in. `mount` is the
-                        // same set joined, kept for the transition. See MOUNTS_FIELD.
-                        mounts: { type: 'array', minItems: 1, uniqueItems: true, items: { type: 'string', minLength: 1 } },
-                        market_names: {
-                            type: 'array', minItems: 2,
-                            items: {
-                                type: 'object', required: ['name', 'market'], additionalProperties: false,
-                                properties: { name: { type: 'string' }, market: { enum: [...MARKETS] }, primary: { const: true } },
-                            },
+                        format: { enum: [...FORMATS] },
+                        frame_size: NONEMPTY,
+                        via: {
+                            enum: [...TAKES_VIA],
+                            description: 'How it gets there: adapter (a purpose-made kit) · back (an interchangeable magazine) · ' +
+                                'insert (a different insert in the same magazine) · mask (changes the exposed area) · ' +
+                                'respool (no hardware at all — the same film on another spool).',
                         },
                     },
                 },
             },
-        },
-        alias: {
-            type: 'object',
-            required: ['alias', 'gearbook_kind', 'gearbook_id', 'via'],
-            additionalProperties: false,
-            properties: {
-                alias: { type: 'string', minLength: 1 },
-                gearbook_kind: { enum: ['camera', 'lens'] },
-                gearbook_id: { type: 'string', pattern: '^[0-9a-f]{16}$' },
-                via: { enum: [...ALIAS_VIA] },
-                market: { enum: [...MARKETS] },
+            market_names: {
+                type: 'array', minItems: 2,
+                title: 'The same product, named differently by market',
+                description: 'Present only where a merge happened; absent means one name everywhere. Exactly one entry is ' +
+                    'primary and its `name` equals the record `name`. Every entry here also has an alias row, so ' +
+                    'each name is findable. Distinct from `country`, which is where the camera was built.',
+                items: {
+                    type: 'object', required: ['name', 'market'], additionalProperties: false,
+                    properties: {
+                        name: NONEMPTY,
+                        market: { enum: [...MARKETS] },
+                        primary: { const: true, description: 'Present on exactly one entry — the one matching the record name.' },
+                    },
+                },
+            },
+            variant_list: {
+                type: 'array', minItems: 1,
+                title: 'Sub-variants of one model',
+                description: 'Matching stays family-level; these exist so an intake flow can ASK which one and a listing can ' +
+                    'carry the token. A listing must never claim a premium variant the seller has not confirmed.',
+                items: {
+                    type: 'object', required: ['name', 'tell'], additionalProperties: false,
+                    properties: {
+                        name: NONEMPTY,
+                        tell: { ...NONEMPTY, description: 'The observable difference — what to LOOK AT to tell them apart.' },
+                        premium: { type: 'boolean', description: 'This variant commands a materially higher price.' },
+                    },
+                },
+            },
+            // ── the side tables ──
+            // Closed, unlike the records: these are small fixed-shape rows, and an
+            // unexpected key in one is far likelier to be a producer bug than a
+            // feature.
+            alias: {
+                type: 'object',
+                title: 'Alias row',
+                description: 'Every string that should resolve to a record — the table to build a lookup index from. ' +
+                    'A record has many rows here, including one for its own name.',
+                required: ['alias', 'gearbook_kind', 'gearbook_id', 'via'],
+                additionalProperties: false,
+                properties: {
+                    alias: { ...NONEMPTY, description: 'The string a person might type or a listing might carry.' },
+                    gearbook_kind: { enum: ['camera', 'lens'] },
+                    gearbook_id: { ...ID, description: 'The record this resolves to. Always present in the matching file.' },
+                    via: {
+                        enum: [...ALIAS_VIA],
+                        description: 'WHY this alias exists, which decides whether it may be shown to a person. ' +
+                            'name (the record name) · market (a name it was genuinely sold under) · maker (the maker ' +
+                            'prepended — 15% of cameras are made by a company their name never mentions) · shorthand ' +
+                            '(a leading maker dropped) · superseded (a former name) · correction (hand-added) · ' +
+                            'punctuation (a spelling key like "MjuII" — a SEARCH key, never another name for the camera).',
+                    },
+                    market: {
+                        enum: [...MARKETS],
+                        description: 'Which market. Only ever set when via is "market".',
+                    },
+                },
+            },
+            redirect: {
+                type: 'object',
+                title: 'Redirect row',
+                description: 'A record merged into another. Follow these when resolving a stored id, or a link made before ' +
+                    'the merge lands on nothing. One from_id has exactly one to_id.',
+                required: ['from_id', 'from_name', 'gearbook_kind', 'to_id', 'to_name'],
+                additionalProperties: false,
+                properties: {
+                    from_id: { ...ID, description: 'The id that no longer exists as a record.' },
+                    from_name: NONEMPTY,
+                    gearbook_kind: { enum: ['camera', 'lens'] },
+                    to_id: { ...ID, description: 'The surviving record. Always live in the same asset.' },
+                    to_name: NONEMPTY,
+                },
             },
         },
-        redirect: {
-            type: 'object',
-            required: ['from_id', 'from_name', 'gearbook_kind', 'to_id', 'to_name'],
-            additionalProperties: false,
-            properties: {
-                from_id: { type: 'string', pattern: '^[0-9a-f]{16}$' },
-                from_name: { type: 'string', minLength: 1 },
-                gearbook_kind: { enum: ['camera', 'lens'] },
-                to_id: { type: 'string', pattern: '^[0-9a-f]{16}$' },
-                to_name: { type: 'string', minLength: 1 },
-            },
-        },
-    },
-};
+    };
+}
+/**
+ * The canonical serialization of the published schema — the exact bytes of
+ * schema/gearbook-asset.schema.json.
+ *
+ * It lives here rather than in the build script because both the writer and the
+ * staleness test need it, and two spellings of "how we serialize" differ by a
+ * trailing newline sooner or later — which would make the test compare the
+ * wrong thing while looking perfectly green.
+ */
+export const serializeAssetSchema = () => JSON.stringify(buildAssetSchema(), null, 2) + '\n';
+/**
+ * The published JSON Schema, as an object. Identical to
+ * schema/gearbook-asset.schema.json; a test asserts that it is.
+ */
+export const ASSET_SCHEMA = buildAssetSchema();
 const HEX16 = /^[0-9a-f]{16}$/;
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 /**

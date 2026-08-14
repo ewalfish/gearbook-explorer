@@ -34,9 +34,23 @@ export { queryVariants as marketNameVariants, lensVariants } from './variants.js
 // verify the dependency it actually installed. One artifact, three checkpoints.
 export {
   validateAsset, formatValidation, ASSET_SCHEMA, ASSET_CONTRACT, MARKETS, ALIAS_VIA, CONFIDENCE,
-  BODY_TYPES, TRAITS, MOUNTS_FIELD, BODY_TYPE_LABELS, TRAIT_LABELS,
+  BODY_TYPES, TRAITS, TAKES_VIA, MOUNTS_FIELD, BODY_TYPE_LABELS, TRAIT_LABELS,
 } from './schema.js'
-export type { Market, AliasVia, BodyType, Trait, ValidationResult, ValidationIssue, AssetInput } from './schema.js'
+export type { Market, AliasVia, BodyType, Trait, TakesVia, ValidationResult, ValidationIssue, AssetInput } from './schema.js'
+
+// The spec vocabularies, and the published JSON Schema generated from them.
+// Exported so a consumer can populate a filter menu from the same list the
+// asset was validated against, and so a non-JS system can be handed the very
+// document this package ships at `gearbook/schema.json`.
+export {
+  buildAssetSchema, serializeAssetSchema, SCHEMA_VERSION, SCHEMA_RELEASED, SCHEMA_BASE_URL,
+  MEDIUMS, FORMATS, SHUTTER_TYPES, METER_TYPES, SENSOR_TECHS, SENSOR_FORMATS,
+  SENSOR_FORMAT_PATTERN, SENSOR_SIZE_PATTERN, EXPOSURE_MODES, LENS_TYPES, CAMERA_TYPES,
+} from './schema.js'
+export type {
+  Medium, Format, ShutterType, MeterType, SensorTech, SensorFormat,
+  ExposureMode, LensType, CameraType,
+} from './schema.js'
 
 // ── Answers, not rows ───────────────────────────────────────────────────────
 // What is this also called · does this stale id still resolve · why did that
