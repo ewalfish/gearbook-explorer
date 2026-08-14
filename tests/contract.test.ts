@@ -703,10 +703,26 @@ describe('body_type + traits', () => {
     expect(codes({ body_type: 'point-and-shoot' })).toContain('body_type.enum')
   })
 
-  it('accepts compact as the finder-less body', () => {
-    // A Canon IXUS: composed on a screen, so there is no finder to name.
-    const r = check({ body_type: 'compact', traits: ['point-and-shoot'] })
+  it('accepts screen-only as the body composed on a screen', () => {
+    // A Canon IXUS: the rear screen IS the finder — a positive, checkable
+    // claim, which is what `compact` failed to be in this slot before v5.0.0.
+    const r = check({ body_type: 'screen-only', traits: ['compact', 'point-and-shoot'] })
     expect(r.ok, formatValidation(r, 'ixus')).toBe(true)
+  })
+
+  it('rejects compact as a body_type — it is a trait now, like point-and-shoot before it', () => {
+    // The second value to make this exact journey. `compact` meant "no finder
+    // to name", i.e. the ABSENCE of a claim about the finder wearing a
+    // form-factor name; it now rides the trait axis where it can coexist with
+    // a real finder value.
+    expect(codes({ body_type: 'compact' })).toContain('body_type.enum')
+  })
+
+  it('lets a body wear a finder AND the compact trait — the whole point of the split', () => {
+    // An Olympus Trip: a stated optical finder and unmistakably a compact.
+    // Under the old vocabulary these two facts competed for one slot and the
+    // finder usually lost.
+    expect(check({ body_type: 'viewfinder', traits: ['compact', 'point-and-shoot'] }).ok).toBe(true)
   })
 
   it('rejects the deprecated flag disagreeing with the trait', () => {

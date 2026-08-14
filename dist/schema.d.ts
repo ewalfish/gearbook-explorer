@@ -68,13 +68,31 @@ export type TakesVia = (typeof TAKES_VIA)[number];
  * internal finder shipped as point-and-shoot with that finder discarded. The
  * automation fact is now the `point-and-shoot` TRAIT, so both ship.
  *
- * `compact` is admittedly not a viewing system either — but this list has never
- * been purely that. `box` is a form factor and `bridge` is a market segment,
- * both here because they are what those bodies honestly are. PRECEDENCE: a
- * compact that states an optical finder gets that finder; `compact` is what
- * body_type says when there is no finder to name.
+ * `compact` used to sit here and was retired in v5.0.0 — the same lesson a
+ * second time, one value later. It was defined as "what body_type says when
+ * there is no finder to name", which is not a viewing system but the ABSENCE
+ * of a claim about one, wearing a form-factor name. The data showed exactly
+ * that: `compact` had a median year of 2002 against `viewfinder`'s 1964, was
+ * 49% digital against 0%, and its share of the two rose monotonically from 0%
+ * of pre-1910 bodies to 91% of 2010s ones. It was behaving as a date stamp.
+ * Worse, the boundary tracked how chatty the source was rather than the
+ * camera: 2,457 `viewfinder` bodies carried the point-and-shoot trait (the
+ * Olympus Trip, the Konica Big Mini — compacts by any reading) purely because
+ * a source happened to mention their finder, while 1,109 FILM bodies were
+ * called `compact` when the honest answer was that nobody recorded a finder.
+ *
+ * The split: `screen-only` is the real, checkable fact `compact` was reaching
+ * for — the rear screen is the only finder — and it applies where a source
+ * states it. Where no source states any finder, body_type is now null, which
+ * says "unknown" instead of asserting one. The form-factor fact moved to the
+ * `compact` TRAIT, so a Trip is `viewfinder` + `compact` and both ship.
+ *
+ * `box` and `bridge` are still not viewing systems, and stay: `box` is a
+ * period form with no competing finder claim and `bridge` is a term buyers
+ * actually search. This list has never been purely one axis; the fix was for
+ * the one value whose impurity was costing 9,000 records their finder.
  */
-export declare const BODY_TYPES: readonly ["slr", "tlr", "pseudo-tlr", "rangefinder", "viewfinder", "view", "box", "compact", "bridge", "mirrorless", "pinhole", "other"];
+export declare const BODY_TYPES: readonly ["slr", "tlr", "pseudo-tlr", "rangefinder", "viewfinder", "view", "box", "screen-only", "bridge", "mirrorless", "pinhole", "other"];
 export type BodyType = (typeof BODY_TYPES)[number];
 /**
  * Display label for each BODY_TYPES value. Ships with the vocabulary rather
@@ -107,7 +125,7 @@ export declare const BODY_TYPE_LABELS: Readonly<Record<BodyType, string>>;
  * `motorized` was retired on that same reasoning and then restored — see the
  * note on the value itself. The rule was right; the premise was not.
  */
-export declare const TRAITS: readonly ["folding", "subminiature", "panoramic", "stereo", "press", "aerial", "detective", "movie", "underwater", "toy", "magazine", "instant-print", "motorized", "point-and-shoot"];
+export declare const TRAITS: readonly ["folding", "subminiature", "panoramic", "stereo", "press", "aerial", "detective", "movie", "underwater", "toy", "magazine", "instant-print", "motorized", "point-and-shoot", "compact"];
 export type Trait = (typeof TRAITS)[number];
 /** Display label for each TRAITS value. See BODY_TYPE_LABELS for why these ship with the vocab. */
 export declare const TRAIT_LABELS: Readonly<Record<Trait, string>>;
@@ -201,14 +219,14 @@ export declare const ASSET_SCHEMA: {
                             };
                         };
                         readonly body_type: {
-                            readonly enum: readonly ["slr", "tlr", "pseudo-tlr", "rangefinder", "viewfinder", "view", "box", "compact", "bridge", "mirrorless", "pinhole", "other"];
+                            readonly enum: readonly ["slr", "tlr", "pseudo-tlr", "rangefinder", "viewfinder", "view", "box", "screen-only", "bridge", "mirrorless", "pinhole", "other"];
                         };
                         readonly traits: {
                             readonly type: "array";
                             readonly minItems: 1;
                             readonly uniqueItems: true;
                             readonly items: {
-                                readonly enum: readonly ["folding", "subminiature", "panoramic", "stereo", "press", "aerial", "detective", "movie", "underwater", "toy", "magazine", "instant-print", "motorized", "point-and-shoot"];
+                                readonly enum: readonly ["folding", "subminiature", "panoramic", "stereo", "press", "aerial", "detective", "movie", "underwater", "toy", "magazine", "instant-print", "motorized", "point-and-shoot", "compact"];
                             };
                         };
                         readonly mounts: {
