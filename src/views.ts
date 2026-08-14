@@ -375,12 +375,17 @@ function bandFactsHtml(cells: FactCell[]): string {
 
 // ── Sparse-record filler panels (2b only) ───────────────────────────────────
 //
-// "Shooting it today" / "Checking one in hand": copy assembled strictly from
-// recorded fields — never a new fact about the specific object, never a
-// valuation claim, identification guidance only. Deliberately does NOT
-// assert a film format "is still manufactured" — that is a claim about the
-// world the record cannot support (several formats this index covers are
-// not), not one entailed by the field itself.
+// "Shooting it today": copy assembled strictly from recorded fields — never a
+// new fact about the specific object, never a valuation claim. Deliberately
+// does NOT assert a film format "is still manufactured" — that is a claim
+// about the world the record cannot support (several formats this index covers
+// are not), not one entailed by the field itself.
+//
+// A second panel, "Checking one in hand", was dropped in v4.2.1. Assembled from
+// the same fields, it could only restate them as instructions — a record with a
+// mount produced "Interchangeable M42 mount — confirm the lens on it
+// separately", which tells a reader nothing the Lens mount row above it had not
+// already said. Filler that pads a sparse record without adding to it.
 
 function cameraShootingTodayText(d: GearRecord['data']): string {
   const parts: string[] = []
@@ -398,18 +403,6 @@ function cameraShootingTodayText(d: GearRecord['data']): string {
   return parts.join(' ')
 }
 
-function cameraCheckingInHandText(d: GearRecord['data']): string {
-  const parts: string[] = []
-  if (d.lens_mount) parts.push(`Interchangeable ${d.lens_mount} mount — confirm the lens on it separately.`)
-  else if (d.fixed_lens) {
-    const ap = d.fixed_lens.max_aperture
-    parts.push(ap ? `Fixed ${ap} lens — no aperture ring to inspect.` : 'Fixed lens — no aperture ring to inspect.')
-  }
-  if (d.shutter_speeds) parts.push('Confirm every listed shutter speed fires.')
-  if (d.traits?.includes('folding')) parts.push('Folding body — check the bellows for light leaks and the struts for play.')
-  return parts.join(' ')
-}
-
 function lensShootingTodayText(d: GearRecord['data']): string {
   const parts: string[] = []
   const focal = fmtFocal(d.focal_length, d.focal_min_mm, d.focal_max_mm, ' – ')
@@ -419,28 +412,14 @@ function lensShootingTodayText(d: GearRecord['data']): string {
   return parts.join(' ')
 }
 
-function lensCheckingInHandText(d: GearRecord['data']): string {
-  const parts: string[] = []
-  if (d.mounts?.length) {
-    parts.push(d.mounts.length > 1
-      ? `Sold in ${d.mounts.length} mounts (${d.mounts.join(', ')}) — confirm which one this is.`
-      : `${d.mounts[0]} mount — confirm fit before buying.`)
-  }
-  if (d.max_aperture) parts.push('Run the aperture ring through its full range and check the blades for oil.')
-  if (d.elements_groups) parts.push(`${d.elements_groups} elements/groups — count them against the glass.`)
-  return parts.join(' ')
-}
-
-/** Omitted entirely — not rendered with an empty paragraph — when there
- *  are too few recorded fields to say anything true on either side. */
+/** Omitted entirely — not rendered with an empty paragraph — when the record
+ *  carries too few fields to say anything true. */
 function fillerPanelsHtml(kind: Kind, d: GearRecord['data']): string {
   const shooting = kind === 'camera' ? cameraShootingTodayText(d) : lensShootingTodayText(d)
-  const checking = kind === 'camera' ? cameraCheckingInHandText(d) : lensCheckingInHandText(d)
-  if (!shooting || !checking) return ''
+  if (!shooting) return ''
   return `
   <div class="filler-panels">
     <div class="filler-cell"><h5>Shooting it today</h5><p>${esc(shooting)}</p></div>
-    <div class="filler-cell"><h5>Checking one in hand</h5><p>${esc(checking)}</p></div>
   </div>
   <p class="text-muted filler-note">Note: this block is written from recorded fields only — no new facts introduced.</p>`
 }

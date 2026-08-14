@@ -429,11 +429,12 @@ a { color: var(--color-accent-700); text-underline-offset: 3px; }
   .spec-dl-paired dt.spec-filler, .spec-dl-paired dd.spec-filler { border-bottom: none; }
   .spec-dl-paired a { text-decoration: none; }
 
-  /* Sparse-record filler ("Shooting it today" / "Checking one in hand") —
-     omitted by fillerPanelsHtml rather than rendered empty, so this grid
-     never appears with a blank cell. */
+  /* Sparse-record filler ("Shooting it today") — omitted by fillerPanelsHtml
+     rather than rendered empty, so this never appears as a blank cell. Single
+     column since the "Checking one in hand" panel was dropped in v4.2.1; kept
+     as a grid so a second panel can return without re-deriving the chrome. */
   .filler-panels {
-    margin-top: 32px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px;
+    margin-top: 32px; display: grid; grid-template-columns: 1fr; gap: 2px;
     background: var(--color-divider); border: 1px solid var(--color-divider);
     border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm);
   }
