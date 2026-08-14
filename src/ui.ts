@@ -98,7 +98,10 @@ export function attachTypeahead(container: HTMLElement, opts: TypeaheadOpts = {}
       if (q && getEngine()) {
         dropdown.hidden = false
         input.setAttribute('aria-expanded', 'true')
-        dropdown.innerHTML = `<div class="ta-empty text-muted">No matches — try fewer words or a different spelling.</div>`
+        // Matches the full-page empty state's wording (renderSearch): concrete
+        // examples beat "try fewer words", and two different phrasings of one
+        // dead end just reads as two different bugs.
+        dropdown.innerHTML = `<div class="ta-empty text-muted">No matches. Check the spelling — or try just the model name, like &ldquo;AE-1&rdquo; or &ldquo;K1000&rdquo;.</div>`
       } else {
         close()
       }

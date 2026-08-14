@@ -373,44 +373,16 @@ function bandFactsHtml(cells: FactCell[]): string {
     .join('')
 }
 
-// ── Sparse-record filler panels (2b only) ───────────────────────────────────
-//
-// "Shooting it today": copy assembled strictly from recorded fields — never a
-// new fact about the specific object, never a valuation claim. Deliberately
-// does NOT assert a film format "is still manufactured" — that is a claim
-// about the world the record cannot support (several formats this index covers
-// are not), not one entailed by the field itself.
-//
-// A second panel, "Checking one in hand", was dropped in v4.2.1. Assembled from
-// the same fields, it could only restate them as instructions — a record with a
-// mount produced "Interchangeable M42 mount — confirm the lens on it
-// separately", which tells a reader nothing the Lens mount row above it had not
-// already said. Filler that pads a sparse record without adding to it.
+// Record pages once carried two "filler" panels, "Shooting it today" and
+// "Checking one in hand", that assembled prose out of recorded fields. Both
+// are gone (v4.2.1 and v5.2.0). They failed the same way: every field they
+// read — medium, sensor_resolution_mp, battery, shutter_speeds, metered,
+// meter_type — is ALREADY a row in the spec table directly above them, so a
+// panel rendered "Shutter speeds: 1-1/1000." underneath a Speeds row reading
+// "1-1/1000". That is not synthesis, it is the same fact retyped as a
+// sentence. If a line does not tell the reader something the row above it did
+// not already say, it does not belong on the page.
 
-function cameraShootingTodayText(d: GearRecord['data']): string {
-  const parts: string[] = []
-  const { takes } = mediumParts(d)
-  if (d.medium === 'film' && takes) parts.push(`Takes ${takes}.`)
-  else if (d.medium === 'digital') {
-    parts.push(d.sensor_resolution_mp ? `Captures digitally, ${d.sensor_resolution_mp} MP.` : 'Captures digitally.')
-  }
-  const battery = batteryText(d)
-  if (battery.toLowerCase() === 'none') parts.push('No battery required — it runs mechanically.')
-  else if (battery) parts.push(`Runs on ${battery}.`)
-  if (d.shutter_speeds) parts.push(`Shutter speeds: ${d.shutter_speeds}.`)
-  if (d.metered === 0) parts.push('Unmetered — bring a separate meter.')
-  else if (d.metered === 1) parts.push(d.meter_type ? `Built-in ${d.meter_type} meter.` : 'Built-in meter.')
-  return parts.join(' ')
-}
-
-function lensShootingTodayText(d: GearRecord['data']): string {
-  const parts: string[] = []
-  const focal = fmtFocal(d.focal_length, d.focal_min_mm, d.focal_max_mm, ' – ')
-  if (focal) parts.push(`${focal.replace(/mm$/, ' mm')} focal length.`)
-  if (d.max_aperture) parts.push(`Maximum aperture ${d.max_aperture}.`)
-  if (d.lens_type) parts.push(`A ${cap(d.lens_type)} lens.`)
-  return parts.join(' ')
-}
 
 /**
  * Focal-length presets. The bands are wide on purpose: under containment a
@@ -448,23 +420,13 @@ export const SHAPE_LABELS: Readonly<Record<string, string>> = {
   'pano': 'Panoramic',
 }
 
-/** Omitted entirely — not rendered with an empty paragraph — when the record
- *  carries too few fields to say anything true. */
-function fillerPanelsHtml(kind: Kind, d: GearRecord['data']): string {
-  const shooting = kind === 'camera' ? cameraShootingTodayText(d) : lensShootingTodayText(d)
-  if (!shooting) return ''
-  return `
-  <div class="filler-panels">
-    <div class="filler-cell"><h5>Shooting it today</h5><p>${esc(shooting)}</p></div>
-  </div>
-  <p class="text-muted filler-note">Note: this block is written from recorded fields only — no new facts introduced.</p>`
-}
 
 /**
  * The rail's "Browse from here" tags (2b) — real facet queries only, in the
  * set browse actually supports: format, body type, traits, medium, mount,
- * manufacturer. Country/decade/metering are NOT browse facets and never
- * appear here. Only a field this record actually has gets a tag.
+ * manufacturer, frame size, frame shape, focal length, decade. Country and
+ * metering are NOT browse facets and never appear here. Only a field this
+ * record actually has gets a tag.
  */
 function browseFromHereTags(kind: Kind, d: GearRecord['data']): string {
   const tags: { href: string; label: string }[] = []
@@ -484,7 +446,7 @@ function browseFromHereTags(kind: Kind, d: GearRecord['data']): string {
 }
 
 const MARKET_LABEL: Record<string, string> = {
-  us: 'US', intl: 'international', eu: 'Europe', jp: 'Japan',
+  us: 'US', intl: 'International', eu: 'Europe', jp: 'Japan',
 }
 
 /**
@@ -513,7 +475,7 @@ function variantsHtml(variants: Variant[]): string {
     <div class="variant-cell${v.premium ? ' is-premium' : ''}">
       <div class="variant-head">
         <h5>${esc(v.name)}</h5>
-        <span class="tag ${v.premium ? 'tag-accent' : 'tag-neutral'}">${v.premium ? 'PREMIUM' : 'BASELINE'}</span>
+        <span class="tag ${v.premium ? 'tag-accent' : 'tag-neutral'}">${v.premium ? 'PREMIUM' : 'STANDARD'}</span>
       </div>
       <p>${esc(v.tell)}</p>
     </div>`).join('')
@@ -667,7 +629,7 @@ export async function renderDetail(kind: Kind, id: string): Promise<void> {
     ${relatedListHtml(`More from ${d.manufacturer ?? 'this maker'}`, '', sameMfr)}
     ${relatedListHtml(
       kind === 'camera' ? `${primaryMount} lenses` : `${primaryMount} bodies`,
-      kind === 'camera' ? 'fits this mount' : 'fits these',
+      kind === 'camera' ? 'fits this mount' : 'fits this lens',
       mountMatches,
     )}`
 
@@ -707,10 +669,8 @@ export async function renderDetail(kind: Kind, id: string): Promise<void> {
         <div class="band-main">
           <div class="spec-head-row">
             <h6>Specification</h6>
-            <span class="text-muted">Unrecorded fields are omitted, never blank</span>
           </div>
           <dl class="spec-dl-paired">${specDlPairedHtml(specFields)}</dl>
-          ${fillerPanelsHtml(kind, d)}
           ${variantsHtml(variants)}
         </div>
         <aside class="band-rail">
@@ -881,6 +841,11 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const medium = params.get('medium')
   const frame = params.get('frame')
   const shape = params.get('shape')
+  // A decade is its start year: `?decade=1970` means 1970–1979. Stored as the
+  // number rather than a label so the group can sort chronologically without
+  // parsing its own labels back out.
+  const decadeRaw = params.get('decade')
+  const decade = /^\d{4}$/.test(decadeRaw ?? '') ? Number(decadeRaw) : null
   const sort = params.get('sort') === 'year' ? 'year' : 'name'
   const expand = params.get('expand')
 
@@ -911,6 +876,10 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
     manufacturer: manufacturer ? (r) => slugify(r.manufacturer) === manufacturer : null,
     frame: frame ? (r) => r.kind === 'camera' && r.frame === frame : null,
     shape: shape ? (r) => r.kind === 'camera' && r.shape === shape : null,
+    // Applies to both kinds — a lens has an introduction year too. `year` is 0
+    // when unrecorded (18,073 of 22,368 records have one), and 0 must not fall
+    // into the 0s decade, hence the truthiness guard.
+    decade: decade !== null ? (r) => r.year > 0 && r.year >= decade && r.year < decade + 10 : null,
     // CONTAINMENT, not overlap: a lens matches a band only if its whole focal
     // range sits inside it. Measured on the shipped asset, "40–55mm" returns
     // 1,339 lenses under overlap — 676 of them zooms like 28–200mm that
@@ -945,6 +914,7 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   if (manufacturer) filters.push({ label: rows[0]?.manufacturer ?? manufacturer, param: 'manufacturer' })
   if (frame) filters.push({ label: frame, param: 'frame' })
   if (shape) filters.push({ label: SHAPE_LABELS[shape] ?? shape, param: 'shape' })
+  if (decade !== null) filters.push({ label: `${decade}s`, param: 'decade' })
   if (focalBand && focalRaw) {
     const preset = FOCAL_PRESETS.find((p) => p[0] === focalRaw)
     filters.push({ label: preset ? preset[1] : `${focalBand[0]}–${focalBand[1]}mm`, param: 'focal' })
@@ -1026,9 +996,27 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
     const qs = next.toString()
     return `<a class="facet-link facet-more" href="#/browse${qs ? `?${qs}` : ''}">Show fewer</a>`
   }
+  // Groups whose vocabulary is CLOSED and small render in full, never
+  // truncated. The top-10 window exists for open sets that grow without bound
+  // — manufacturer (1,938), frame size (210), mount (83), format (53) — where
+  // showing everything is genuinely unusable. Applying it to a fixed 15-value
+  // list buys nothing and silently hides members whenever the counts reshuffle:
+  // adding the `compact` trait in v5.0.0 (5,793 records, straight to rank 1)
+  // pushed every other trait down one slot, and `panoramic` fell from rank 10
+  // to rank 11 — off the visible list. Nothing was wrong with the data; the
+  // Horizont still carried the trait. The window had simply moved, and a
+  // filter you cannot see is a filter that does not exist.
+  // `decade` is here for a second reason as well as its size: truncate's tail
+  // re-sorts by count, which would scramble a time axis into frequency order
+  // (1950s, 1960s, 1970s, 2000s, 1990s…). Bypassing it preserves the
+  // chronological order the group builds, and keeps the sparse early decades —
+  // one 1840s camera, two 1850s — reachable instead of buried, which in a
+  // historical index is the most interesting end of the axis.
+  const CLOSED_VOCAB_GROUPS = new Set(['traits', 'body', 'medium', 'ltype', 'shape', 'decade'])
   const truncate = (
     groupKey: string, sorted: [string, number][], isActive: (value: string) => boolean,
   ): { entries: [string, number][]; lead: string; footer: string } => {
+    if (CLOSED_VOCAB_GROUPS.has(groupKey)) return { entries: sorted, lead: '', footer: '' }
     if (sorted.length <= 10) return { entries: sorted, lead: '', footer: '' }
     // An expanded group can run to thousands of rows — the collapse control
     // renders at both ends so neither direction of regret needs a scroll.
@@ -1067,6 +1055,7 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const frameBase = filterExcept('frame').filter((r) => r.kind === 'camera')
   const shapeBase = filterExcept('shape').filter((r) => r.kind === 'camera')
   const focalBase = filterExcept('focal').filter((r) => r.kind === 'lens')
+  const decadeBase = filterExcept('decade')
 
   const mfrSorted = countBy((r) => r.manufacturer, mfrBase)
   const mfrTrunc = truncate('manufacturer', mfrSorted, (v) => manufacturer !== null && slugify(v) === manufacturer)
@@ -1135,6 +1124,22 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
   const shapeFacet = SHAPE_ORDER
     .filter((v) => (shapeCounts.get(v) ?? 0) > 0 || v === shape)
     .map((v) => facetLink('shape', v, SHAPE_LABELS[v] ?? v, shapeCounts.get(v) ?? 0)).join('')
+
+  // Decade of introduction. Ordered NEWEST FIRST rather than by count: a time
+  // axis shuffled into frequency order reads as noise, and the recent end is
+  // where most people start. Sparse early decades (one 1840s camera, two
+  // 1850s) still appear — this is a historical index and a lone 1840s record
+  // is the most interesting row in the group, not a rounding error.
+  const decadeCounts = new Map<number, number>()
+  for (const r of decadeBase) {
+    if (r.year > 0) { const d = Math.floor(r.year / 10) * 10; decadeCounts.set(d, (decadeCounts.get(d) ?? 0) + 1) }
+  }
+  const decadeSorted = [...decadeCounts.entries()]
+    .filter(([d, n]) => n > 0 || d === decade)
+    .sort((a, b) => b[0] - a[0])
+  const decadeTrunc = truncate('decade', decadeSorted.map(([d, n]): [string, number] => [String(d), n]), (v) => Number(v) === decade)
+  const decadeFacet = decadeTrunc.lead
+    + decadeTrunc.entries.map(([v, n]) => facetLink('decade', v, `${v}s`, n)).join('')
 
   // Focal length: presets, counted the same way every other facet is, so the
   // number is visible before the click. `focalBase` already has every OTHER
@@ -1236,6 +1241,7 @@ export async function renderBrowse(params: URLSearchParams): Promise<void> {
           ${showCameraFacets ? facetGroup('Frame size', frameFacet, frameTrunc.footer, { groupKey: 'frame', active: frame !== null, mobile: isMobile, searchable: frameSorted.length > 10 }) : ''}
           ${showCameraFacets ? facetGroup('Frame shape', shapeFacet, '', { groupKey: 'shape', active: shape !== null, mobile: isMobile }) : ''}
           ${showLensFacets ? facetGroup('Focal length', focalFacet, '', { groupKey: 'focal', active: focalBand !== null, mobile: isMobile, persistentFooter: focalCustom }) : ''}
+          ${facetGroup('Decade', decadeFacet, decadeTrunc.footer, { groupKey: 'decade', active: decade !== null, mobile: isMobile })}
         </aside>
         <div class="browse-list" id="browse-list" tabindex="-1">${listRows || emptyNote}
           ${rows.length > PAGE_SIZE ? `<button class="btn btn-secondary load-more" id="load-more">Show more (${(rows.length - PAGE_SIZE).toLocaleString('en-US')} remaining)</button>` : ''}
