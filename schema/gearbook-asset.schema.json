@@ -1,0 +1,929 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ewalfish.github.io/gearbook-explorer/schema/1.0.0/gearbook-asset.schema.json",
+  "title": "Gearbook asset",
+  "description": "The Gearbook is a fact-only spec index of vintage cameras and lenses, published as four JSONL files. This document describes one LINE of each file — there is no root object, so validate each parsed line against the $def named for its file (see x-gearbook.files). Records are facts only: the asset carries no source names, no URLs beyond `manual_url`, and no per-field provenance.",
+  "x-gearbook": {
+    "schemaVersion": "1.0.0",
+    "released": "2026-08-14",
+    "assetContract": 1,
+    "changelog": "https://github.com/ewalfish/gearbook-explorer/blob/main/schema/CHANGELOG.md",
+    "versioning": "MAJOR equals the asset contract and changes only when a consumer must change code. MINOR adds a field or a vocabulary value. PATCH is documentation only.",
+    "files": {
+      "cameras.jsonl": {
+        "$ref": "#/$defs/camera",
+        "description": "One camera model per line."
+      },
+      "lenses.jsonl": {
+        "$ref": "#/$defs/lens",
+        "description": "One lens model per line."
+      },
+      "aliases.jsonl": {
+        "$ref": "#/$defs/alias",
+        "description": "Every string that should resolve to a record."
+      },
+      "redirects.jsonl": {
+        "$ref": "#/$defs/redirect",
+        "description": "Merged-away ids, so a stored id never rots."
+      }
+    },
+    "invariants": [
+      "id and name are both unique within a file; name is the import key.",
+      "Every alias.gearbook_id resolves to a record of that gearbook_kind.",
+      "Every market_names entry has a matching alias row, so every name it claims is findable.",
+      "redirects is a FUNCTION: one from_id has exactly one to_id.",
+      "Every redirect target is a live record, and no redirect source is one.",
+      "A camera sets lens_mount XOR fixed_lens."
+    ]
+  },
+  "$defs": {
+    "camera": {
+      "title": "Camera record",
+      "allOf": [
+        {
+          "$ref": "#/$defs/envelope"
+        }
+      ],
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/camera_data"
+        }
+      }
+    },
+    "lens": {
+      "title": "Lens record",
+      "allOf": [
+        {
+          "$ref": "#/$defs/envelope"
+        }
+      ],
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/lens_data"
+        }
+      }
+    },
+    "envelope": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "recommended_name",
+        "gearbook_version",
+        "confidence",
+        "data"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "Stable identity: the first 16 hex of sha1(\"kind:normalized-name\"). Deterministic, so a republish does not churn ids and a stored link survives. If a record is merged away its id appears in redirects.jsonl rather than disappearing."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The canonical model name — identity, hashing and matching. UNIQUE within the file, which makes it a safe import key. Not what you show a person: see recommended_name."
+        },
+        "recommended_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What to DISPLAY. \"Minolta Freedom/Riva Zoom 105i\" where two markets named one camera differently, the plain name everywhere else. Present on every record so no consumer ever needs `recommended_name ?? name`."
+        },
+        "gearbook_version": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "The date this asset was built. Identical on every row of one build; it dates the DATA, not this schema."
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "description": "How COMPLETE the spec sheet is — how explicitly a source stated the specs. Not how trustworthy the record is, and never to be rendered to a buyer as a quality badge."
+        },
+        "data": {
+          "type": "object"
+        }
+      }
+    },
+    "camera_data": {
+      "type": "object",
+      "description": "Facts about the camera. Every field is OPTIONAL: absent means no source stated it, never \"false\" or \"none\". Null-valued fields are omitted rather than written as null.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Repeats the record `name`. Present for historical reasons; prefer the envelope."
+        },
+        "manufacturer": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The company, never a coating or series prefix (\"SMC\", \"Carl\") and never a placeholder."
+        },
+        "country": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where it was BUILT — not where it was sold. Both Minolta market twins are \"Japan\"."
+        },
+        "year_introduced": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 2100
+        },
+        "year_discontinued": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 2100
+        },
+        "weight_g": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Grams. Body only for an interchangeable-lens camera, the complete camera for a fixed-lens one. Measured or absent, never estimated — a with-lens figure inflates a body by most of a lens."
+        },
+        "manual_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "The PAGE hosting an instruction manual, never a direct PDF hotlink. Deliberate politeness toward the volunteer archives (butkus.org, archive.org) that host them."
+        },
+        "variants": {
+          "$ref": "#/$defs/variant_list"
+        },
+        "market_names": {
+          "$ref": "#/$defs/market_names"
+        },
+        "medium": {
+          "enum": [
+            "film",
+            "instant",
+            "digital",
+            "plate",
+            "other"
+          ],
+          "description": "What the image is captured ON. Selects which of the two field sets below is populated."
+        },
+        "format": {
+          "enum": [
+            "35mm",
+            "120",
+            "220",
+            "620",
+            "616",
+            "116",
+            "117",
+            "127",
+            "126",
+            "110",
+            "828",
+            "APS",
+            "disc",
+            "8mm",
+            "Super 8",
+            "9.5mm",
+            "11.5mm",
+            "16mm",
+            "17.5mm",
+            "20mm",
+            "70mm",
+            "Bolta",
+            "101",
+            "103",
+            "104",
+            "105",
+            "118",
+            "122",
+            "123",
+            "124",
+            "125",
+            "129",
+            "130",
+            "Rapid",
+            "Karat",
+            "Minox",
+            "Hit",
+            "Film Pack",
+            "Kodak Instant",
+            "sheet",
+            "plate",
+            "roll-other",
+            "Instax Mini",
+            "Instax Square",
+            "Instax Wide",
+            "Polaroid 600",
+            "Polaroid SX-70",
+            "Polaroid i-Type",
+            "Polaroid Spectra",
+            "Polaroid pack film (100)",
+            "Polaroid roll film (Type 40)",
+            "ZINK (Zero-Ink)",
+            "digital",
+            "other"
+          ],
+          "description": "The carrier the camera LOADS — film type, instant type, or the literal \"digital\". NOT the image size: a 6×6 and a 6×17 camera are both format \"120\". Single-valued; extras go in `also_takes`. \"135\" is folded to \"35mm\"."
+        },
+        "frame_size": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The EXPOSED IMAGE on film or plate, independent of `format`. 35mm and sheet carry an explicit unit (\"24×36 mm\", \"9×12 cm\"); medium format carries the trade nominal (\"6×6 cm\", \"6×4.5 cm\"). Uses U+00D7, not the letter x. Null for digital — see `sensor_size`.",
+          "examples": [
+            "24×36 mm",
+            "6×6 cm",
+            "18×24 mm",
+            "9×12 cm"
+          ]
+        },
+        "also_takes": {
+          "$ref": "#/$defs/also_takes"
+        },
+        "sensor_format": {
+          "description": "Digital size CLASS — the digital analog of `format`. Named classes are a closed list; video-tube designations match a pattern because makers keep minting new ones.",
+          "anyOf": [
+            {
+              "enum": [
+                "full-frame",
+                "APS-H",
+                "APS-C",
+                "Four-Thirds",
+                "1-inch",
+                "medium-format-digital",
+                "other"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9]+(\\.[0-9]+)?/[0-9]+(\\.[0-9]+)?in$"
+            }
+          ],
+          "examples": [
+            "APS-C",
+            "full-frame",
+            "1/2.3in"
+          ]
+        },
+        "sensor_size": {
+          "type": "string",
+          "pattern": "^[0-9]+(\\.[0-9]+)?×[0-9]+(\\.[0-9]+)? mm$",
+          "description": "Digital PHYSICAL DIMENSIONS, \"W×H mm\", long edge first — the digital analog of `frame_size`. Dimensions only: a size class belongs in `sensor_format` (it was duplicated here on 523 records) and a bare \"CMOS\" in `sensor_tech` (96 more).",
+          "examples": [
+            "36×24 mm",
+            "23.6×15.6 mm"
+          ]
+        },
+        "sensor_tech": {
+          "enum": [
+            "CCD",
+            "CMOS",
+            "BSI-CMOS",
+            "Live-MOS",
+            "NMOS",
+            "Super CCD",
+            "LBCAST",
+            "Foveon",
+            "other"
+          ],
+          "description": "Sensor CONSTRUCTION — orthogonal to size and to class."
+        },
+        "sensor_resolution_mp": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Effective megapixels."
+        },
+        "body_type": {
+          "enum": [
+            "slr",
+            "tlr",
+            "pseudo-tlr",
+            "rangefinder",
+            "viewfinder",
+            "view",
+            "box",
+            "screen-only",
+            "bridge",
+            "mirrorless",
+            "pinhole",
+            "other"
+          ],
+          "description": "The VIEWING/FOCUSING system — how the photographer sees and focuses. Single-valued. Absent means NOT KNOWN; \"other\" means we looked and it is none of these, which is a different fact that 357 records depend on. Form factor and purpose are `traits`, not this."
+        },
+        "traits": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "folding",
+              "subminiature",
+              "panoramic",
+              "stereo",
+              "press",
+              "aerial",
+              "detective",
+              "movie",
+              "underwater",
+              "toy",
+              "magazine",
+              "instant-print",
+              "motorized",
+              "point-and-shoot",
+              "compact"
+            ]
+          },
+          "description": "Orthogonal form-factor and purpose modifiers. Multi-valued, because a klapp stéréo is genuinely both folding and stereo. SORTED on the wire, so a diff of two builds shows changes, not reordering."
+        },
+        "camera_type": {
+          "enum": [
+            "slr",
+            "dslr",
+            "tlr",
+            "pseudo-tlr",
+            "rangefinder",
+            "viewfinder",
+            "point-and-shoot",
+            "mirrorless",
+            "bridge",
+            "folder",
+            "box",
+            "view",
+            "press",
+            "pinhole",
+            "instant",
+            "stereo",
+            "subminiature",
+            "panoramic",
+            "movie",
+            "aerial",
+            "underwater",
+            "detective",
+            "toy",
+            "magazine",
+            "other"
+          ],
+          "deprecated": true,
+          "description": "DEPRECATED — derived from body_type + traits + medium. Removed in contract v2. Read the axes instead."
+        },
+        "folding": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ],
+          "deprecated": true,
+          "description": "DEPRECATED — the `folding` trait as a 0/1 flag. Removed in contract v2."
+        },
+        "lens_mount": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The native mount of an interchangeable-lens body. Set XOR `fixed_lens`. Singular — a body has one mount.",
+          "examples": [
+            "Nikon F",
+            "M42 screw",
+            "Canon EF"
+          ]
+        },
+        "fixed_lens": {
+          "$ref": "#/$defs/fixed_lens"
+        },
+        "shutter_type": {
+          "enum": [
+            "focal-plane",
+            "leaf",
+            "electronic",
+            "rotary",
+            "guillotine",
+            "other"
+          ]
+        },
+        "shutter_speeds": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The range as the source states it — free text, not parsed.",
+          "examples": [
+            "8s-1/1000 + B",
+            "1/50-1/600"
+          ]
+        },
+        "metered": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ],
+          "description": "Has a built-in light meter. Absent when no source makes it clear."
+        },
+        "meter_type": {
+          "enum": [
+            "selenium",
+            "CdS",
+            "SPD",
+            "silicon",
+            "TTL",
+            "other"
+          ],
+          "description": "The meter cell, or TTL for where it reads. Implies metered = 1."
+        },
+        "exposure_modes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "manual",
+              "semi-auto",
+              "aperture-priority",
+              "shutter-priority",
+              "program",
+              "auto",
+              "bulb"
+            ]
+          },
+          "description": "Empty when none is stated. Scene, drive and flash modes are deliberately excluded — none of them is an exposure mode."
+        },
+        "iso_manual_range": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The film-speed range settable BY HAND on the dial. Free text.",
+          "examples": [
+            "25-1600",
+            "ASA 12-3200"
+          ]
+        },
+        "dx_coding": {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ],
+          "description": "Reads DX-coded canisters to set film speed automatically. Only possible from ~1983."
+        },
+        "dx_range": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The ISO range the DX reader detects. Free text.",
+          "examples": [
+            "25-5000"
+          ]
+        },
+        "batteries": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Normalized cell designations. EMPTY IS AMBIGUOUS — it means fully mechanical OR unknown, so never render it as \"no battery required\". Some designations are long dead: a PX625 is a 1.35 V mercury cell, banned, and a 1.5 V alkaline in its place misreads the meter.",
+          "examples": [
+            [
+              "AA"
+            ],
+            [
+              "PX625"
+            ],
+            [
+              "2CR5"
+            ]
+          ]
+        }
+      }
+    },
+    "lens_data": {
+      "type": "object",
+      "description": "Facts about the lens. Every field is OPTIONAL; absent means no source stated it.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Repeats the record `name`. Prefer the envelope."
+        },
+        "manufacturer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year_introduced": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 2100
+        },
+        "year_discontinued": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 2100
+        },
+        "weight_g": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Grams, bare lens — no caps, hood or adapter."
+        },
+        "variants": {
+          "$ref": "#/$defs/variant_list"
+        },
+        "mounts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Every mount this lens was sold in. THE FIELD TO QUERY: a third-party zoom exists in eight mounts, and while this was a comma-joined string, \"what fits my camera?\" could only be asked by string equality — which hid 908 of the 1,320 lenses that fit a Nikon F. Test membership.",
+          "examples": [
+            [
+              "Nikon F"
+            ],
+            [
+              "Sony E",
+              "Fujifilm X",
+              "Nikon Z"
+            ]
+          ]
+        },
+        "mount": {
+          "type": "string",
+          "minLength": 1,
+          "deprecated": true,
+          "description": "DEPRECATED — exactly `mounts.join(\", \")`. Derived from the array so the two cannot disagree. Use `mounts`."
+        },
+        "focal_length": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display string. Use focal_min_mm/focal_max_mm to compare or filter.",
+          "examples": [
+            "50mm",
+            "35-70mm"
+          ]
+        },
+        "focal_min_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Wide end in mm as a NUMBER. For a prime, equal to focal_max_mm."
+        },
+        "focal_max_mm": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Tele end in mm as a NUMBER. For a prime, equal to focal_min_mm."
+        },
+        "lens_type": {
+          "enum": [
+            "prime",
+            "zoom",
+            "other"
+          ]
+        },
+        "max_aperture": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Widest aperture. A range on a variable-aperture zoom.",
+          "examples": [
+            "f/1.4",
+            "f/3.5-4.5"
+          ]
+        },
+        "min_aperture": {
+          "type": "string",
+          "minLength": 1,
+          "examples": [
+            "f/16",
+            "f/22"
+          ]
+        },
+        "filter_size": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Filter thread. Usually the bare millimetre number as a STRING; a bayonet or series designation where that is what fits.",
+          "examples": [
+            "52",
+            "77",
+            "Bay I",
+            "Series VI"
+          ]
+        },
+        "elements_groups": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optical construction, \"elements/groups\".",
+          "examples": [
+            "7/6",
+            "11/8"
+          ]
+        },
+        "min_focus": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Closest focus, free text with its unit.",
+          "examples": [
+            "0.45 m",
+            "0.7 m"
+          ]
+        }
+      }
+    },
+    "fixed_lens": {
+      "type": "object",
+      "title": "Permanently-attached lens",
+      "description": "The lens of a fixed-lens camera (Canonet, Rollei 35, most compacts, TLRs, folders), structured with the same fields as a catalog lens so it is equally queryable — \"fixed-lens 35mm cameras faster than f/2\" is answerable. Set XOR `lens_mount`. UNLIKE the rest of `data`, this object states its unknowns as explicit nulls rather than omitting the key.",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "As branded, e.g. \"Color-Skopar 50mm f/2.8\"."
+        },
+        "focal_length": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
+        },
+        "focal_min_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "focal_max_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_aperture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "min_aperture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lens_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "prime",
+                "zoom",
+                "other"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "filter_size": {
+          "type": [
+            "string",
+            "number",
+            "null"
+          ]
+        },
+        "elements_groups": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "also_takes": {
+      "type": "array",
+      "minItems": 1,
+      "title": "Other film this body accepts",
+      "description": "`format` stays the NATIVE carrier; this lists the rest and how the body reaches them. The Yashica 635 shoots 6×6 on 120 and 24×36 on 35mm with its adapter kit, and one `format` string can only say one of those. Most usefully it covers the 386 bodies whose native format is 620 — which is 120 emulsion on a thinner spool, so \"620 is discontinued\" need not end the sale.",
+      "items": {
+        "type": "object",
+        "required": [
+          "format"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "format": {
+            "enum": [
+              "35mm",
+              "120",
+              "220",
+              "620",
+              "616",
+              "116",
+              "117",
+              "127",
+              "126",
+              "110",
+              "828",
+              "APS",
+              "disc",
+              "8mm",
+              "Super 8",
+              "9.5mm",
+              "11.5mm",
+              "16mm",
+              "17.5mm",
+              "20mm",
+              "70mm",
+              "Bolta",
+              "101",
+              "103",
+              "104",
+              "105",
+              "118",
+              "122",
+              "123",
+              "124",
+              "125",
+              "129",
+              "130",
+              "Rapid",
+              "Karat",
+              "Minox",
+              "Hit",
+              "Film Pack",
+              "Kodak Instant",
+              "sheet",
+              "plate",
+              "roll-other",
+              "Instax Mini",
+              "Instax Square",
+              "Instax Wide",
+              "Polaroid 600",
+              "Polaroid SX-70",
+              "Polaroid i-Type",
+              "Polaroid Spectra",
+              "Polaroid pack film (100)",
+              "Polaroid roll film (Type 40)",
+              "ZINK (Zero-Ink)",
+              "digital",
+              "other"
+            ]
+          },
+          "frame_size": {
+            "type": "string",
+            "minLength": 1
+          },
+          "via": {
+            "enum": [
+              "adapter",
+              "back",
+              "insert",
+              "mask",
+              "respool"
+            ],
+            "description": "How it gets there: adapter (a purpose-made kit) · back (an interchangeable magazine) · insert (a different insert in the same magazine) · mask (changes the exposed area) · respool (no hardware at all — the same film on another spool)."
+          }
+        }
+      }
+    },
+    "market_names": {
+      "type": "array",
+      "minItems": 2,
+      "title": "The same product, named differently by market",
+      "description": "Present only where a merge happened; absent means one name everywhere. Exactly one entry is primary and its `name` equals the record `name`. Every entry here also has an alias row, so each name is findable. Distinct from `country`, which is where the camera was built.",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "market"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "market": {
+            "enum": [
+              "us",
+              "intl",
+              "eu",
+              "jp"
+            ]
+          },
+          "primary": {
+            "const": true,
+            "description": "Present on exactly one entry — the one matching the record name."
+          }
+        }
+      }
+    },
+    "variant_list": {
+      "type": "array",
+      "minItems": 1,
+      "title": "Sub-variants of one model",
+      "description": "Matching stays family-level; these exist so an intake flow can ASK which one and a listing can carry the token. A listing must never claim a premium variant the seller has not confirmed.",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "tell"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tell": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The observable difference — what to LOOK AT to tell them apart."
+          },
+          "premium": {
+            "type": "boolean",
+            "description": "This variant commands a materially higher price."
+          }
+        }
+      }
+    },
+    "alias": {
+      "type": "object",
+      "title": "Alias row",
+      "description": "Every string that should resolve to a record — the table to build a lookup index from. A record has many rows here, including one for its own name.",
+      "required": [
+        "alias",
+        "gearbook_kind",
+        "gearbook_id",
+        "via"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "alias": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The string a person might type or a listing might carry."
+        },
+        "gearbook_kind": {
+          "enum": [
+            "camera",
+            "lens"
+          ]
+        },
+        "gearbook_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "The record this resolves to. Always present in the matching file."
+        },
+        "via": {
+          "enum": [
+            "name",
+            "market",
+            "superseded",
+            "shorthand",
+            "punctuation",
+            "correction",
+            "maker"
+          ],
+          "description": "WHY this alias exists, which decides whether it may be shown to a person. name (the record name) · market (a name it was genuinely sold under) · maker (the maker prepended — 15% of cameras are made by a company their name never mentions) · shorthand (a leading maker dropped) · superseded (a former name) · correction (hand-added) · punctuation (a spelling key like \"MjuII\" — a SEARCH key, never another name for the camera)."
+        },
+        "market": {
+          "enum": [
+            "us",
+            "intl",
+            "eu",
+            "jp"
+          ],
+          "description": "Which market. Only ever set when via is \"market\"."
+        }
+      }
+    },
+    "redirect": {
+      "type": "object",
+      "title": "Redirect row",
+      "description": "A record merged into another. Follow these when resolving a stored id, or a link made before the merge lands on nothing. One from_id has exactly one to_id.",
+      "required": [
+        "from_id",
+        "from_name",
+        "gearbook_kind",
+        "to_id",
+        "to_name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "from_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "The id that no longer exists as a record."
+        },
+        "from_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gearbook_kind": {
+          "enum": [
+            "camera",
+            "lens"
+          ]
+        },
+        "to_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$",
+          "description": "The surviving record. Always live in the same asset."
+        },
+        "to_name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

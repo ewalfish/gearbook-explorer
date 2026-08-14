@@ -1,6 +1,6 @@
 {
   "name": "gearbook",
-  "version": "5.2.2",
+  "version": "5.3.0",
   "description": "Gearbook — spec index of vintage cameras and lenses: the data asset and its contract, fuzzy search + batch-match engines, and the Explorer SPA",
   "license": "MIT",
   "repository": {
@@ -23,14 +23,16 @@
     "./schema": {
       "types": "./dist/schema.d.ts",
       "import": "./dist/schema.js"
-    }
+    },
+    "./schema.json": "./schema/gearbook-asset.schema.json"
   },
   "scripts": {
     "build:data": "tsx scripts/build-data.ts",
     "build:lib": "tsc -p tsconfig.lib.json",
+    "build:schema": "tsx scripts/build-schema.ts",
     "prepare": "npm run build:lib",
-    "dev": "npm run build:data && vite",
-    "build": "npm run build:data && tsc --noEmit && vite build",
+    "dev": "npm run build:data && npm run build:schema && vite",
+    "build": "npm run build:data && npm run build:schema && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate-asset.ts"
@@ -45,6 +47,7 @@
   "files": [
     "dist",
     "data/gearbook",
+    "schema",
     "README.md"
   ]
 }
