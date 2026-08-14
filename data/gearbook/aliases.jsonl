@@ -11105,8 +11105,6 @@
 {"alias":"Ideal Kookie Camera","gearbook_kind":"camera","gearbook_id":"60abd5c7785d0e55","via":"maker"}
 {"alias":"Konica Q mini","gearbook_kind":"camera","gearbook_id":"737d4e5ca0a8b42c","via":"name"}
 {"alias":"Q mini","gearbook_kind":"camera","gearbook_id":"737d4e5ca0a8b42c","via":"shorthand"}
-{"alias":"Konica Recorder","gearbook_kind":"camera","gearbook_id":"017bfe81cf2aca02","via":"name"}
-{"alias":"Recorder","gearbook_kind":"camera","gearbook_id":"017bfe81cf2aca02","via":"shorthand"}
 {"alias":"Konica S II","gearbook_kind":"camera","gearbook_id":"b8e4832d2ac85979","via":"name"}
 {"alias":"S II","gearbook_kind":"camera","gearbook_id":"b8e4832d2ac85979","via":"shorthand"}
 {"alias":"Konica S III","gearbook_kind":"camera","gearbook_id":"20c7b09440c5ebaf","via":"name"}
@@ -26994,8 +26992,6 @@
 {"alias":"Reflex I","gearbook_kind":"camera","gearbook_id":"4867bc546d75f1a9","via":"shorthand"}
 {"alias":"Montgomery Ward Photrix B","gearbook_kind":"camera","gearbook_id":"db2b763a9b58e506","via":"name"}
 {"alias":"Photrix B","gearbook_kind":"camera","gearbook_id":"db2b763a9b58e506","via":"shorthand"}
-{"alias":"Konica 35AF Recorder","gearbook_kind":"camera","gearbook_id":"6578dfa4c32f28b4","via":"name"}
-{"alias":"35AF Recorder","gearbook_kind":"camera","gearbook_id":"6578dfa4c32f28b4","via":"shorthand"}
 {"alias":"Demaria-Lapierre Quadra KV","gearbook_kind":"camera","gearbook_id":"178e7c929314a104","via":"name"}
 {"alias":"Quadra KV","gearbook_kind":"camera","gearbook_id":"178e7c929314a104","via":"shorthand"}
 {"alias":"DemariaLapierre Quadra KV","gearbook_kind":"camera","gearbook_id":"178e7c929314a104","via":"punctuation"}
@@ -27288,7 +27284,13 @@
 {"alias":"CR-3 Automatic","gearbook_kind":"camera","gearbook_id":"7a66c7cc929eaeb1","via":"shorthand"}
 {"alias":"Porst CR3 Automatic","gearbook_kind":"camera","gearbook_id":"7a66c7cc929eaeb1","via":"punctuation"}
 {"alias":"Konica AA-35","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"name"}
-{"alias":"AA-35","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"shorthand"}
+{"alias":"Konica Recorder","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"market","market":"jp"}
+{"alias":"Konica 35AF Recorder","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"superseded"}
+{"alias":"Konica Recorder AA-35","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"correction"}
+{"alias":"AA-35","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"correction"}
+{"alias":"Konica half-frame Recorder","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"correction"}
+{"alias":"Recorder","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"shorthand"}
+{"alias":"35AF Recorder","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"shorthand"}
 {"alias":"Konica AA35","gearbook_kind":"camera","gearbook_id":"4d922293bb224a7f","via":"punctuation"}
 {"alias":"Porst Disc 60","gearbook_kind":"camera","gearbook_id":"69a9f3d33a0ad109","via":"name"}
 {"alias":"Disc 60","gearbook_kind":"camera","gearbook_id":"69a9f3d33a0ad109","via":"shorthand"}
