@@ -1,5 +1,6 @@
 {"from_id":"b2e313399028a002","from_name":"Sony DSC-F717","gearbook_kind":"camera","to_id":"c4b32d01822798aa","to_name":"Sony Cyber-shot DSC-F717"}
 {"from_id":"82ce96a0754aa3d9","from_name":"Sony DSC-F828","gearbook_kind":"camera","to_id":"93cb15e98f021290","to_name":"Sony Cyber-shot DSC-F828"}
+{"from_id":"cc92e784f0f829d0","from_name":"Panasonic DMC-LX5","gearbook_kind":"camera","to_id":"18a2da9b1105eb39","to_name":"Panasonic Lumix DMC-LX5"}
 {"from_id":"0b323c9b4d9b33f0","from_name":"Canon Digital Ixus 50","gearbook_kind":"camera","to_id":"7f6f503c40e07715","to_name":"Canon PowerShot SD400"}
 {"from_id":"2dd3e416df221240","from_name":"Canon Digital Ixus 700","gearbook_kind":"camera","to_id":"1e29f03a3f144aba","to_name":"Canon PowerShot SD500"}
 {"from_id":"20b386d02a7ece79","from_name":"Canon Digital Ixus 800 IS","gearbook_kind":"camera","to_id":"aa501ad80b0454a1","to_name":"Canon PowerShot SD700 IS"}
@@ -34,6 +35,7 @@
 {"from_id":"ebf820c3781d9b85","from_name":"Canon EOS 550D","gearbook_kind":"camera","to_id":"be03b1a93a13927a","to_name":"Canon EOS Rebel T2i"}
 {"from_id":"8957f938e65c234c","from_name":"Canon EOS 600D","gearbook_kind":"camera","to_id":"f18bbdab0854734c","to_name":"Canon EOS Rebel T3i"}
 {"from_id":"3a2f657130a89289","from_name":"Canon EOS 1000D; Canon EOS Rebel XS; Canon EOS Kiss F","gearbook_kind":"camera","to_id":"3292efc101e6b067","to_name":"Canon EOS 1000D"}
+{"from_id":"0693dac119f20f14","from_name":"Sony Cyber-shot ZV-1","gearbook_kind":"camera","to_id":"87595c8a45042d9d","to_name":"Sony ZV-1"}
 {"from_id":"4d8c47447bb49f46","from_name":"Pentax K10 D","gearbook_kind":"camera","to_id":"cd759cfefcb747a3","to_name":"Pentax K10D"}
 {"from_id":"b853f14317716d21","from_name":"Pentax K20 D","gearbook_kind":"camera","to_id":"aef5911bbdfa9499","to_name":"Pentax K20D"}
 {"from_id":"48ccffa648f4a4d3","from_name":"Pentacon Pentacon","gearbook_kind":"camera","to_id":"51c557696a9bd8cd","to_name":"Contax D"}
@@ -761,7 +763,10 @@
 {"from_id":"e8e7f9ab73fef37a","from_name":"Canon Digital Ixus 95 IS","gearbook_kind":"camera","to_id":"021a5c7a020ae7da","to_name":"Canon PowerShot SD1200 IS"}
 {"from_id":"13c026f0835cbe1f","from_name":"Nikon Lite•Touch Zoom 70WS","gearbook_kind":"camera","to_id":"9cd450fd57686578","to_name":"Nikon Lite.Touch Zoom 70Ws"}
 {"from_id":"6f4e8724656cb019","from_name":"Premier 110T","gearbook_kind":"camera","to_id":"196798addae8ae69","to_name":"Premier 110 T"}
+{"from_id":"c83b2052f9897df4","from_name":"Panasonic DMC-FZ10","gearbook_kind":"camera","to_id":"7020b2c747eed35a","to_name":"Panasonic Lumix DMC-FZ10"}
+{"from_id":"ed2af71f677a5afc","from_name":"Panasonic DMC-FZ30","gearbook_kind":"camera","to_id":"e69f2bbf6ef63553","to_name":"Panasonic Lumix DMC-FZ30"}
 {"from_id":"3a19c7158ba8dfda","from_name":"Panasonic Lumix DMC-FZ38","gearbook_kind":"camera","to_id":"920613c8e826dd5c","to_name":"Panasonic Lumix DMC-FZ35"}
+{"from_id":"4472af955a05eb7f","from_name":"Panasonic DMC-LX1","gearbook_kind":"camera","to_id":"894fd3a3954f1c2b","to_name":"Panasonic Lumix DMC-LX1"}
 {"from_id":"76c0ed313ea93cc9","from_name":"Camedia C-5050 Zoom","gearbook_kind":"camera","to_id":"1059dd43c4660bb8","to_name":"Olympus Camedia C-5050 Zoom"}
 {"from_id":"3f986aa4dbc096bb","from_name":"Camedia C-5060 Wide Zoom","gearbook_kind":"camera","to_id":"930a5e2d7e2e4f72","to_name":"Olympus Camedia C-5060 Wide Zoom"}
 {"from_id":"1a3549763ae2409a","from_name":"Vivitar MV360","gearbook_kind":"camera","to_id":"490f68a2eede93a0","to_name":"Vivitar MV 360"}
@@ -926,6 +931,7 @@
 {"from_id":"ec7e756d9605a746","from_name":"Belfoca","gearbook_kind":"camera","to_id":"1f0176820a02b624","to_name":"Belca Belfoca"}
 {"from_id":"86bcb116aecc3791","from_name":"Tower Press Camera","gearbook_kind":"camera","to_id":"25ed748ab7bdf6d8","to_name":"Sears Tower Press camera"}
 {"from_id":"552800a7646fced6","from_name":"Argus C-2","gearbook_kind":"camera","to_id":"c1b50d07c5b5f344","to_name":"Argus C2"}
+{"from_id":"7d6bb752f37e81b1","from_name":"Sony Cyber-shot RX100","gearbook_kind":"camera","to_id":"5cfee4d58ffb2a44","to_name":"Sony Cyber-shot DSC-RX100"}
 {"from_id":"ccb01e7f10922bf8","from_name":"Bronica Zenzanon 75mm f/2.8 MC","gearbook_kind":"lens","to_id":"630439c6c1f9f833","to_name":"Bronica Zenzanon MC 75mm f/2.8"}
 {"from_id":"97892a25def90b18","from_name":"Canon FL 400 mm f/ 5.6","gearbook_kind":"lens","to_id":"d19acc1878825afa","to_name":"Canon FL 400mm f/4.5"}
 {"from_id":"b4357a7fc480ac85","from_name":"Canon FL 300 mm f/ 2.8 S.S.C. florite","gearbook_kind":"lens","to_id":"513c5f7b3712af41","to_name":"Canon FL 300mm f/2.8 S.S.C. Fluorite"}
