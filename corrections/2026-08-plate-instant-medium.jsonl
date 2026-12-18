@@ -22,8 +22,8 @@
 {"name":"Foldette","kind":"camera","set":{"medium":"plate"},"note":"detective camera with frame_size 9×12 cm indicates plate format."}
 {"name":"Fuji FP-1","kind":"camera","set":{"format":"other"},"note":"camera-wiki confirms it uses 3¼×4¼ peel-apart instant film, not 35mm. Format does not match controlled vocabulary for peel-apart instant."}
 {"name":"Fujifilm FinePix PR21","kind":"camera","set":{"medium":"digital"},"note":"camera-wiki states this is a digital camera with built-in instant printer, not an instant film camera."}
-{"name":"Fujifilm Fotonex 101ix","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film (Advanced Photo System), not instant film as instructions confirm."}
-{"name":"Fujifilm Fotonex 200ix Zoom","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film, not instant film."}
+{"name":"Fujifilm Fotonex 101 ix","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film (Advanced Photo System), not instant film as instructions confirm."}
+{"name":"Fujifilm Fotonex 200 ix zoom","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film, not instant film."}
 {"name":"Fujifilm Fotonex 3500ix Zoom","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film, not instant film."}
 {"name":"Fujifilm Fotonex 4000ix SL","kind":"camera","set":{"medium":"film"},"note":"Fotonex line uses APS film, not instant film."}
 {"name":"Globus","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1899-1920, plate format."}

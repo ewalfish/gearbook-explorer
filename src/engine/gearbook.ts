@@ -63,6 +63,8 @@ export interface MatchEntry {
   title: string
   /** normalized title (matcher normalization — see match.ts) */
   norm: string
+  /** manufacturer from row.data.manufacturer (if present) */
+  manufacturer?: string
   aliases: string[]
   /** normalized aliases, precomputed at build time */
   aliasNorms: string[]
@@ -138,6 +140,9 @@ export function buildMatchCatalog(
         kind,
         title: r.name,
         norm: matchNormalize(r.name),
+        ...(typeof r.data?.manufacturer === 'string' && r.data.manufacturer.trim()
+          ? { manufacturer: r.data.manufacturer.trim() }
+          : {}),
         aliases: aliasList.map((a) => a.alias),
         aliasNorms: aliasList.map((a) => matchNormalize(a.alias)),
         aliasMeta: aliasList.map((a) => a.meta),

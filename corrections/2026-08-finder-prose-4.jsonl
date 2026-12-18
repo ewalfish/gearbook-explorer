@@ -2,7 +2,7 @@
 {"name":"Pentax Espio/IQZoom 150SL","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Actual image viewfinder'. Was body_type=compact; article specifies the finder type."}
 {"name":"Pentax Zoom 60","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Zoom albada bright frame with parallax correction in macro'. Was body_type=compact; Albada finder is a direct-vision optical type."}
 {"name":"Photopal","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'open frame viewfinder'. Was body_type=compact; article describes the viewfinder."}
-{"name":"Porst 126S","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'simple plastic viewfinder'. Was body_type=compact; article names the finder."}
+{"name":"Porst 126 S","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'simple plastic viewfinder'. Was body_type=compact; article names the finder."}
 {"name":"Praktica CM 1000 AF","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Albada bright frame finder, field of view 80%'. Was body_type=compact; Albada finder is explicitly named."}
 {"name":"Revue Pocket FTM","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'lens combined with correction of the viewfinder to tele view'. Was body_type=compact; finder mentioned with tele correction."}
 {"name":"Ricoh AF-66","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Reverse Galilean type'. Was body_type=compact; finder type explicitly stated."}
@@ -11,7 +11,7 @@
 {"name":"Ricoh FF-300D","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Albada-type, with bright-frame, 0. [specifications continue]'. Was body_type=compact; finder type stated."}
 {"name":"Ricoh RZ-770","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Real image zoom viewfinder'. Was body_type=compact; finder type specified."}
 {"name":"Ricoh TF-200","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Albada type with bright lines, parallax correction marks'. Was body_type=compact; Albada finder named."}
-{"name":"Rollei A 26","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'reverse Galilean bright frame finder appeared on the left upper edge'. Was body_type=compact; finder type clearly stated."}
+{"name":"Rollei A26","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'reverse Galilean bright frame finder appeared on the left upper edge'. Was body_type=compact; finder type clearly stated."}
 {"name":"Samsung AF 105 XL","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'viewfinder has diopter adjustment knob and zooms with lens'. Was body_type=compact; optical finder confirmed."}
 {"name":"Samsung Maxima Zoom 70 GL","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Real image zoom finder with autofocus frame'. Was body_type=compact; finder type specified."}
 {"name":"Sedic pocket 303","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'optical viewfinder'. Was body_type=compact; finder type explicitly stated."}

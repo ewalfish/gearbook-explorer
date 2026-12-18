@@ -3,10 +3,15 @@
 {"from_id":"0b323c9b4d9b33f0","from_name":"Canon Digital Ixus 50","gearbook_kind":"camera","to_id":"7f6f503c40e07715","to_name":"Canon PowerShot SD400"}
 {"from_id":"2dd3e416df221240","from_name":"Canon Digital Ixus 700","gearbook_kind":"camera","to_id":"1e29f03a3f144aba","to_name":"Canon PowerShot SD500"}
 {"from_id":"20b386d02a7ece79","from_name":"Canon Digital Ixus 800 IS","gearbook_kind":"camera","to_id":"aa501ad80b0454a1","to_name":"Canon PowerShot SD700 IS"}
+{"from_id":"90ed87d57f76ba19","from_name":"Fujifilm FinePix F31 fd","gearbook_kind":"camera","to_id":"3babcee6f23cf7d5","to_name":"Fujifilm FinePix F31fd"}
 {"from_id":"597659afce68484d","from_name":"Fuji G617 Professional","gearbook_kind":"camera","to_id":"17202e955df3721e","to_name":"Fujica Panorama G617"}
 {"from_id":"0b0fea8019cc482d","from_name":"Fujifilm GX680","gearbook_kind":"camera","to_id":"2934bbbad1f4002e","to_name":"Fuji GX680"}
+{"from_id":"4a601708306a596c","from_name":"Fuji GX680 III S","gearbook_kind":"camera","to_id":"cce56b5fb26a9d51","to_name":"Fuji GX680 IIIS"}
 {"from_id":"2555189cf592e582","from_name":"Canon Prima Tele","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
 {"from_id":"f2a643e1347d5bb0","from_name":"Canon Sure Shot Multi Tele/Prima Tele/Autoboy Tele 6","gearbook_kind":"camera","to_id":"1e7cefadcc4cb73c","to_name":"Canon Sure Shot Multi Tele"}
+{"from_id":"461b56f5fff99846","from_name":"Hasselblad 501 CM","gearbook_kind":"camera","to_id":"ac200fdd37859730","to_name":"Hasselblad 501CM"}
+{"from_id":"04de1bbf9c83f038","from_name":"Hasselblad 503 CW","gearbook_kind":"camera","to_id":"0b08a5d9e7fd57b8","to_name":"Hasselblad 503CW"}
+{"from_id":"b9c150ac22c842e4","from_name":"Hasselblad 555 ELD","gearbook_kind":"camera","to_id":"67b6b2f18b243aa2","to_name":"Hasselblad 555ELD"}
 {"from_id":"e86c4e49d211fa0c","from_name":"I-Zone","gearbook_kind":"camera","to_id":"1c19beb512e41d4c","to_name":"Polaroid I-Zone"}
 {"from_id":"2a9886d435d54db3","from_name":"Pentacon Praktica Nova","gearbook_kind":"camera","to_id":"6177a5ddd7a85b4e","to_name":"Praktica Nova"}
 {"from_id":"b3fd43d88d43e828","from_name":"Pentacon Praktica LTL","gearbook_kind":"camera","to_id":"df78455cdbcd067a","to_name":"Praktica LTL"}
@@ -20,6 +25,7 @@
 {"from_id":"28b0172ed3d4cb5e","from_name":"Filmo 70","gearbook_kind":"camera","to_id":"1bd3721b0f32f6f5","to_name":"Bell & Howell Filmo 70"}
 {"from_id":"fca695299a364bc5","from_name":"Filmo 75","gearbook_kind":"camera","to_id":"8c033a46f48f51d4","to_name":"Bell & Howell Filmo 75"}
 {"from_id":"35d89ca4e1a737c8","from_name":"Ciné-Kodak Special","gearbook_kind":"camera","to_id":"27699216f1414976","to_name":"Kodak Cine-Kodak Special"}
+{"from_id":"d84375f843294d7e","from_name":"Canon EOS-1 Ds Mark III","gearbook_kind":"camera","to_id":"33c7404979bf3705","to_name":"Canon EOS 1Ds Mark III"}
 {"from_id":"75884dae0af7927b","from_name":"Canon EOS 300D; Canon EOS Digital Rebel; Canon EOS Kiss Digital","gearbook_kind":"camera","to_id":"1315a1df1effdbfa","to_name":"Canon EOS 300D"}
 {"from_id":"5dc254796f09ecd8","from_name":"Canon EOS 350D; Canon EOS Digital Rebel XT; Canon EOS Kiss Digital N","gearbook_kind":"camera","to_id":"8291a9d3d983dced","to_name":"Canon EOS 350D"}
 {"from_id":"73df83ccfcc6e7df","from_name":"Canon EOS 400D; Canon EOS Digital Rebel XTi; Canon EOS Kiss Digital X","gearbook_kind":"camera","to_id":"0eb7b04dba2f3b76","to_name":"Canon EOS 400D"}
@@ -28,7 +34,8 @@
 {"from_id":"ebf820c3781d9b85","from_name":"Canon EOS 550D","gearbook_kind":"camera","to_id":"be03b1a93a13927a","to_name":"Canon EOS Rebel T2i"}
 {"from_id":"8957f938e65c234c","from_name":"Canon EOS 600D","gearbook_kind":"camera","to_id":"f18bbdab0854734c","to_name":"Canon EOS Rebel T3i"}
 {"from_id":"3a2f657130a89289","from_name":"Canon EOS 1000D; Canon EOS Rebel XS; Canon EOS Kiss F","gearbook_kind":"camera","to_id":"3292efc101e6b067","to_name":"Canon EOS 1000D"}
-{"from_id":"f6f9d7b8d17d19ce","from_name":"Nikon S8/R Auto","gearbook_kind":"camera","to_id":"8390561f037990d3","to_name":"Nikon S8"}
+{"from_id":"4d8c47447bb49f46","from_name":"Pentax K10 D","gearbook_kind":"camera","to_id":"cd759cfefcb747a3","to_name":"Pentax K10D"}
+{"from_id":"b853f14317716d21","from_name":"Pentax K20 D","gearbook_kind":"camera","to_id":"aef5911bbdfa9499","to_name":"Pentax K20D"}
 {"from_id":"48ccffa648f4a4d3","from_name":"Pentacon Pentacon","gearbook_kind":"camera","to_id":"51c557696a9bd8cd","to_name":"Contax D"}
 {"from_id":"035efedfb40c0381","from_name":"Pentacon Contax D","gearbook_kind":"camera","to_id":"51c557696a9bd8cd","to_name":"Contax D"}
 {"from_id":"0be058a69c867efd","from_name":"Pentacon Pentacon F","gearbook_kind":"camera","to_id":"12b712ed8c1811d9","to_name":"Contax F"}
@@ -136,9 +143,13 @@
 {"from_id":"3ef727970361e05f","from_name":"Gomz Leningrad","gearbook_kind":"camera","to_id":"f5b861823c6dbfa6","to_name":"Leningrad"}
 {"from_id":"572b45fb10a2b4f5","from_name":"Belomo Agat 18","gearbook_kind":"camera","to_id":"e74eb5c3ed35c5d1","to_name":"Agat 18"}
 {"from_id":"05f8cc1cac6f9896","from_name":"Aires 35-III C","gearbook_kind":"camera","to_id":"84634649b8854e43","to_name":"Aires 35-IIIC"}
+{"from_id":"87f03b70752d24c8","from_name":"Argus C-4","gearbook_kind":"camera","to_id":"d490567f9189f822","to_name":"Argus C4"}
+{"from_id":"07c9d2bb21bc2bc6","from_name":"Argus C-44","gearbook_kind":"camera","to_id":"1f65ae4c04175909","to_name":"Argus C44"}
+{"from_id":"7f9f9bd67f71de3d","from_name":"Argus C-44R","gearbook_kind":"camera","to_id":"43fbd9e757662eb3","to_name":"Argus C44R"}
 {"from_id":"b5889e5d5173ee74","from_name":"Bell and Howell Autoload 342","gearbook_kind":"camera","to_id":"43fb83a8166115fe","to_name":"Autoload 342"}
 {"from_id":"b943b13c2d0c0316","from_name":"Boots/Bencini Comet 404-X","gearbook_kind":"camera","to_id":"2f1455bf6db71dbb","to_name":"Bencini Comet 404-X"}
 {"from_id":"5237f54dea3bc7b0","from_name":"CC-400","gearbook_kind":"camera","to_id":"e3f69732bfe80c64","to_name":"Calumet CC-400"}
+{"from_id":"8bfdcca96f38a54b","from_name":"Canon 110 ED","gearbook_kind":"camera","to_id":"80ff1b1c3fbde369","to_name":"Canon 110ED"}
 {"from_id":"a31aa49b00c0a1e6","from_name":"Canon Aqua Snappy/AS-6","gearbook_kind":"camera","to_id":"daec12b61fe539d4","to_name":"Canon AS-6"}
 {"from_id":"8a44944e9dd4fd71","from_name":"Canonet","gearbook_kind":"camera","to_id":"0481cc5d83bfb73d","to_name":"Canon Canonet"}
 {"from_id":"1ed790b43798b523","from_name":"Canon Canonet QL 17 / QL 19 / QL 25","gearbook_kind":"camera","to_id":"73aa04389b8675ef","to_name":"Canon New Canonet QL 17"}
@@ -146,7 +157,10 @@
 {"from_id":"c0f9730e8507d135","from_name":"Canon AF 32/Prima Junior AF","gearbook_kind":"camera","to_id":"361390b885dda425","to_name":"Canon Prima Junior AF"}
 {"from_id":"fa79eb2905afeaa4","from_name":"Canon EOS 100","gearbook_kind":"camera","to_id":"6fd7ddfbc51502af","to_name":"Canon EOS Elan"}
 {"from_id":"eab94625f5f96b96","from_name":"Canon EOS 1000 / EOS Rebel","gearbook_kind":"camera","to_id":"e08e4faa46dbb76f","to_name":"Canon EOS 1000"}
+{"from_id":"8dcb0443153ac51c","from_name":"Canon EOS-1 Ds Mark II","gearbook_kind":"camera","to_id":"c866c9b4ef7a10b8","to_name":"Canon EOS-1Ds Mark II"}
 {"from_id":"3457f2fbd01af521","from_name":"Canon EOS 3000N","gearbook_kind":"camera","to_id":"269446279fd3aacb","to_name":"Canon EOS Rebel GII"}
+{"from_id":"fd028dfcbfaed6f7","from_name":"Canon EOS-1 D","gearbook_kind":"camera","to_id":"5b39f31daeabcc1f","to_name":"Canon EOS-1D"}
+{"from_id":"bb90e7ab19434f31","from_name":"Canon EOS-1 D Mark II N","gearbook_kind":"camera","to_id":"b5c55ac7a304f54f","to_name":"Canon EOS-1D Mark II N"}
 {"from_id":"cd0477ed704c5ab6","from_name":"Canon EOS 30","gearbook_kind":"camera","to_id":"7aa400f8bb80d17a","to_name":"Canon EOS Elan 7E"}
 {"from_id":"038f13c0ba1e1a16","from_name":"Canon EOS 30V/33V [ELAN 7NE/7N]","gearbook_kind":"camera","to_id":"6a85ab6918c7989f","to_name":"Canon EOS 30V"}
 {"from_id":"b6e7098396ef43a1","from_name":"Canon EOS 5","gearbook_kind":"camera","to_id":"5c4cebee92e9b3f5","to_name":"Canon EOS A2"}
@@ -212,8 +226,12 @@
 {"from_id":"821f2b017bb1a57a","from_name":"Sure Shot Z70W","gearbook_kind":"camera","to_id":"5bb7f3229a3421d6","to_name":"Canon Sure Shot Z70W"}
 {"from_id":"52174935d44dc93d","from_name":"Certo Certo-phot","gearbook_kind":"camera","to_id":"9384c1da495dc9a6","to_name":"Certo-phot"}
 {"from_id":"25b0f506b763adbd","from_name":"Certo Certo-matic","gearbook_kind":"camera","to_id":"8864c3b0d4660783","to_name":"Certo-matic"}
+{"from_id":"f63b016571b1bdce","from_name":"Chinon 35 EE","gearbook_kind":"camera","to_id":"0675b1598e3238cc","to_name":"Chinon 35EE"}
+{"from_id":"49c0146d59ecc920","from_name":"Chinon 35 FA Super","gearbook_kind":"camera","to_id":"062115dc3a84e7b8","to_name":"Chinon 35FA Super"}
+{"from_id":"4a333757725d5e89","from_name":"Chinon CP-9 AF","gearbook_kind":"camera","to_id":"cc7fdc26cb3003fd","to_name":"Chinon CP-9AF"}
 {"from_id":"685ecb5e9e39431f","from_name":"Ciro Ciro-Flex","gearbook_kind":"camera","to_id":"67ac2391751676e7","to_name":"Ciro-flex"}
 {"from_id":"90b1010ae3683c6d","from_name":"Ciro Ciro 35","gearbook_kind":"camera","to_id":"ff6b4b9b3ce735de","to_name":"Ciro 35"}
+{"from_id":"ce3ed0aefacebfb1","from_name":"Cosina AF35","gearbook_kind":"camera","to_id":"5af9a7f3a926313b","to_name":"Cosina AF-35"}
 {"from_id":"35c2af353921dd3e","from_name":"Dacora Dacora-matic 4D","gearbook_kind":"camera","to_id":"4b16bd8a0955ffc7","to_name":"Dacora-Matic 4D"}
 {"from_id":"21e59470ecfe96f4","from_name":"Crystar 25/Crystar 25 AII","gearbook_kind":"camera","to_id":"4556cf1ccf829e40","to_name":"Crystar 25"}
 {"from_id":"13debdd80dee3025","from_name":"Krugener Delta Teddy","gearbook_kind":"camera","to_id":"f411f7cd878c250f","to_name":"Dr. Krügener Delta-Teddy"}
@@ -229,30 +247,46 @@
 {"from_id":"e255188c575a18b8","from_name":"Bell and Howell Foton","gearbook_kind":"camera","to_id":"d8a929eeefa98172","to_name":"Foton"}
 {"from_id":"3f059b5f7983f2a6","from_name":"Yashica Yashica-Mat LM","gearbook_kind":"camera","to_id":"5117354a89155968","to_name":"Yashica-Mat LM"}
 {"from_id":"8b5333ebe50180b7","from_name":"Fuji FZ-3000 Zoom Date","gearbook_kind":"camera","to_id":"50a7caed16202c85","to_name":"Fuji Discovery 3000 Zoom Date"}
+{"from_id":"d512933565645aaf","from_name":"Fujifilm FinePix F40 fd","gearbook_kind":"camera","to_id":"0f41ec4d7a0a3c48","to_name":"Fujifilm FinePix F40fd"}
 {"from_id":"c245c018aa7a7d70","from_name":"FinePix HS10","gearbook_kind":"camera","to_id":"98a6baeb9b15df77","to_name":"Fujifilm FinePix HS10"}
+{"from_id":"8bebebd98fa19e07","from_name":"Fujifilm Finepix S8000 fd","gearbook_kind":"camera","to_id":"9e7619a975759c0f","to_name":"Fujifilm FinePix S8000fd"}
+{"from_id":"fac3a569a8aadace","from_name":"Fujifilm FinePix Z20 fd","gearbook_kind":"camera","to_id":"176f41d70d21680e","to_name":"Fujifilm FinePix Z20fd"}
+{"from_id":"5d48b759cb1d9a8a","from_name":"Fujifilm Fotonex 4000 ix SL","gearbook_kind":"camera","to_id":"fd66c1244783efc4","to_name":"Fujifilm Fotonex 4000ix SL"}
 {"from_id":"8ddf01793ac2a200","from_name":"Fujifilm Silvi 70","gearbook_kind":"camera","to_id":"5462d9f7d10ca13b","to_name":"Fujifilm Zoom Date 70"}
+{"from_id":"2c25bc2f9dcae0f5","from_name":"Hanimex 35 es","gearbook_kind":"camera","to_id":"7998175c815d226c","to_name":"Hanimex 35es"}
+{"from_id":"a0f5a5f08533b30f","from_name":"Hanimex 35 S","gearbook_kind":"camera","to_id":"266aff4409330875","to_name":"Hanimex 35S"}
+{"from_id":"67163ed064cdfe03","from_name":"Hanimex IC 3000","gearbook_kind":"camera","to_id":"7491c15c17b563ae","to_name":"Hanimex IC3000"}
+{"from_id":"baf40c5bad2fc8b2","from_name":"Hasselblad 2000 FC","gearbook_kind":"camera","to_id":"217903a7b1bc6651","to_name":"Hasselblad 2000FC"}
 {"from_id":"6993f806ddb83ff9","from_name":"Holga Holga 135","gearbook_kind":"camera","to_id":"80b316f927062062","to_name":"Holga 135"}
 {"from_id":"4bc217000051da41","from_name":"Krasnogorsk Iskra","gearbook_kind":"camera","to_id":"2b392b4d26ca2ae5","to_name":"Iskra"}
 {"from_id":"35cf424d9a439968","from_name":"Kalimar Kalimar Reflex","gearbook_kind":"camera","to_id":"c1aa8d7a633985c4","to_name":"Kalimar Reflex"}
 {"from_id":"e894e61991955730","from_name":"Kodak Automatic 35/Motormatic 35","gearbook_kind":"camera","to_id":"13facb076040175c","to_name":"Kodak Automatic 35"}
+{"from_id":"e3e5f09f6e6befe5","from_name":"Kodak S500 AF","gearbook_kind":"camera","to_id":"70bacec8c7d41de3","to_name":"Kodak S500AF"}
 {"from_id":"272a2391fa2bc98c","from_name":"Konica Auto S1-6","gearbook_kind":"camera","to_id":"804bb87f2001629d","to_name":"Konica Auto S1.6"}
+{"from_id":"6ad4fd96753b1934","from_name":"Konica Autorex","gearbook_kind":"camera","to_id":"ece5447985df4f3c","to_name":"Konica Auto-Reflex"}
 {"from_id":"18ffce26327e3852","from_name":"Konica Minolta Maxxum 5D","gearbook_kind":"camera","to_id":"4734151a88b4d6b5","to_name":"Konica Minolta Dynax 5D"}
 {"from_id":"368c1e23d40d5013","from_name":"Konica Minolta Maxxum/Dynax 5D","gearbook_kind":"camera","to_id":"4734151a88b4d6b5","to_name":"Konica Minolta Dynax 5D"}
 {"from_id":"0c19a477b72a139d","from_name":"Konica Minolta Maxxum 7D","gearbook_kind":"camera","to_id":"1042cb8c5080cc70","to_name":"Konica Minolta Dynax 7D"}
 {"from_id":"d20ba5adfb940fac","from_name":"Konica Minolta Maxxum/Dynax 7D","gearbook_kind":"camera","to_id":"1042cb8c5080cc70","to_name":"Konica Minolta Dynax 7D"}
 {"from_id":"fd16a6498d9eabaa","from_name":"Konica Z-up 150 VP","gearbook_kind":"camera","to_id":"796c6be93f505408","to_name":"Konica Z-up 150 (VP)"}
 {"from_id":"3a0cee3f1b34a271","from_name":"Konipak 300 / Sakurapak 300","gearbook_kind":"camera","to_id":"d44c67509da7e0fc","to_name":"Konica Konipak 300"}
+{"from_id":"d460435a31e07304","from_name":"Kowa SetR","gearbook_kind":"camera","to_id":"fe3f6ad939740abe","to_name":"Kowa SET R"}
 {"from_id":"4a37dec111fbbbe2","from_name":"Gomz Lomo LC-A","gearbook_kind":"camera","to_id":"0d0e6a3af57f48cf","to_name":"LOMO LC-A"}
 {"from_id":"4927fece904cc51f","from_name":"Kardan Color","gearbook_kind":"camera","to_id":"3363ab7cf58f7111","to_name":"Linhof Kardan Color"}
 {"from_id":"742cf0dedf3049e2","from_name":"Lordomat C35/SE/SLE","gearbook_kind":"camera","to_id":"192a7a05d48752f7","to_name":"Leidolf Lordomat C35"}
 {"from_id":"14b9c152fa1ca6b2","from_name":"Gomz Lubitel 166B","gearbook_kind":"camera","to_id":"cf306179a26542ba","to_name":"Lubitel 166B"}
 {"from_id":"a22b4ae45fddc706","from_name":"Gomz Lubitel 2","gearbook_kind":"camera","to_id":"b8bd19f6366c59ef","to_name":"Lubitel 2"}
 {"from_id":"c6684455fd045954","from_name":"Gomz Lubitel 166","gearbook_kind":"camera","to_id":"10c7998e6cd5e829","to_name":"Lubitel 166"}
+{"from_id":"b6244b94911fb0ae","from_name":"Mamiya 135 EF","gearbook_kind":"camera","to_id":"365e0c27e633fb9b","to_name":"Mamiya 135EF"}
+{"from_id":"6d6fb5d75865d4bd","from_name":"Mamiya 528 AL","gearbook_kind":"camera","to_id":"ee4e5acd9eb2487d","to_name":"Mamiya 528AL"}
+{"from_id":"58d6a36e4d2502fc","from_name":"Mamiya 528 TL","gearbook_kind":"camera","to_id":"626f716ab494162e","to_name":"Mamiya 528TL"}
 {"from_id":"2b3432daf34333f4","from_name":"Mamiya RB 67 Professional","gearbook_kind":"camera","to_id":"ef78317f3318ac8a","to_name":"Mamiya RB67 Professional"}
 {"from_id":"5813b9f2bbd5e11c","from_name":"Mamiya RZ 67","gearbook_kind":"camera","to_id":"31d2ef299e31cfb0","to_name":"Mamiya RZ67"}
+{"from_id":"bc29dc38461d3a21","from_name":"Minolta AFZ","gearbook_kind":"camera","to_id":"611b8579561791ee","to_name":"Minolta AF-Z"}
 {"from_id":"cd182a3cbc2e6471","from_name":"Minolta Alpha 360si","gearbook_kind":"camera","to_id":"d2175f59ae85629c","to_name":"Minolta Dynax 303si"}
 {"from_id":"82036e4e0be61798","from_name":"Autopak-8 D6","gearbook_kind":"camera","to_id":"82164ff1e850d860","to_name":"Minolta Autopak-8 D6"}
 {"from_id":"fb229fc20c4b7669","from_name":"Minolta Dynax 3000i","gearbook_kind":"camera","to_id":"ae6f055c9784df0c","to_name":"Minolta Maxxum 3000i"}
+{"from_id":"482f1b87538c17c3","from_name":"Minolta AF101R","gearbook_kind":"camera","to_id":"74e57ba109624750","to_name":"Minolta AF 101R"}
 {"from_id":"ec08fe923db0290e","from_name":"Minolta Dynax 600si","gearbook_kind":"camera","to_id":"7d08dbf066fe5fea","to_name":"Minolta Maxxum 600si"}
 {"from_id":"2ae1389aa3c2c07d","from_name":"Minolta Dynax 600si / Maxxum 600si","gearbook_kind":"camera","to_id":"7d08dbf066fe5fea","to_name":"Minolta Maxxum 600si"}
 {"from_id":"d782b069d21a6256","from_name":"Minolta Dynax 500si","gearbook_kind":"camera","to_id":"e0c7aa3ff863c66d","to_name":"Minolta Maxxum 400si"}
@@ -260,7 +294,9 @@
 {"from_id":"428acddc20321ff4","from_name":"Minolta Dynax 700si","gearbook_kind":"camera","to_id":"cf7e1abec1a68bf8","to_name":"Minolta Maxxum 700si"}
 {"from_id":"b0670b8a8a6a7f88","from_name":"Minolta Riva Zoom Pico","gearbook_kind":"camera","to_id":"4949fd90c2aeb337","to_name":"Minolta Freedom Action Zoom"}
 {"from_id":"02ecbf87c7f71548","from_name":"Minolta Riva Zoom 105i","gearbook_kind":"camera","to_id":"4dd7aa2ee5771621","to_name":"Minolta Freedom Zoom 105i"}
+{"from_id":"a5cd4e174a4fc891","from_name":"Minolta Maxxum HT si","gearbook_kind":"camera","to_id":"34f0ae6b454f59e0","to_name":"Minolta Maxxum HTsi"}
 {"from_id":"453fcf4eea97cb56","from_name":"Minolta Dynax 4","gearbook_kind":"camera","to_id":"3cd52463c5661631","to_name":"Minolta Maxxum 4"}
+{"from_id":"94e46e614d2cb250","from_name":"Minolta Riva AF 35EX","gearbook_kind":"camera","to_id":"08ce2b34842ab430","to_name":"Minolta Riva AF 35 EX"}
 {"from_id":"09f56db8f05aae1e","from_name":"Minolta Riva Zoom 70c","gearbook_kind":"camera","to_id":"db66228324e6ec1d","to_name":"Minolta Freedom Zoom 70c"}
 {"from_id":"b2e033c0c5c66b05","from_name":"Minolta Riva Zoom 90EX","gearbook_kind":"camera","to_id":"2b9c486ef32526dd","to_name":"Minolta Freedom Zoom 90EX"}
 {"from_id":"1c532aa133dafae9","from_name":"Minolta Riva Zoom 70EX","gearbook_kind":"camera","to_id":"df5ded5d51bc92e5","to_name":"Minolta Freedom Zoom 70EX"}
@@ -290,8 +326,14 @@
 {"from_id":"2ab5cdb32a7b24eb","from_name":"Nikon AF600/Lite•Touch/MiniTouch (QD)","gearbook_kind":"camera","to_id":"17b74ea180d03955","to_name":"Nikon AF600"}
 {"from_id":"ec36943aeab265e7","from_name":"Nikon AW35/Sport•Touch (QD)","gearbook_kind":"camera","to_id":"1684a9c9d8abbace","to_name":"Nikon AW35"}
 {"from_id":"1fd3418d202122e6","from_name":"Nikon EF300/Nice•Touch 4","gearbook_kind":"camera","to_id":"d47f4391c70738b0","to_name":"Nikon EF300"}
+{"from_id":"85236d0942c08305","from_name":"Nikon L135 AF","gearbook_kind":"camera","to_id":"f7fa8d9a10f831d6","to_name":"Nikon L135AF"}
+{"from_id":"e7aab6c3f7076f66","from_name":"Nikon L35 AF","gearbook_kind":"camera","to_id":"11b41942088b2024","to_name":"Nikon L35AF"}
+{"from_id":"515887360e708bbc","from_name":"Nikon L35 AF2","gearbook_kind":"camera","to_id":"5ac63e14cf23ee37","to_name":"Nikon L35AF2"}
+{"from_id":"d1e4b18cb108bb1f","from_name":"Nikon L35 AWAF","gearbook_kind":"camera","to_id":"e421bff4591aa568","to_name":"Nikon L35AWAF"}
+{"from_id":"7b991388fe25e23c","from_name":"Nikon L35 TWAF","gearbook_kind":"camera","to_id":"5828276cfe29f41c","to_name":"Nikon L35TWAF"}
 {"from_id":"95897598398875bb","from_name":"Nikon F90X","gearbook_kind":"camera","to_id":"cdba9f43805f156c","to_name":"Nikon N90S"}
 {"from_id":"5872d284476382a6","from_name":"Nikon W35/One•Touch 200 (QD)","gearbook_kind":"camera","to_id":"2038359d6920a288","to_name":"Nikon W35 (One-Touch 200)"}
+{"from_id":"25690287e1a07f49","from_name":"Nikon FE 10","gearbook_kind":"camera","to_id":"333d1d2d8c483603","to_name":"Nikon FE10"}
 {"from_id":"b3229dbccc337497","from_name":"Nikon TW2 / TW2D / Tele•Touch Deluxe","gearbook_kind":"camera","to_id":"209fa45cc9a1878a","to_name":"Nikon TW2"}
 {"from_id":"f0ca213fec705a8d","from_name":"Nikon Zoom 300/Lite•Touch Zoom (QD)","gearbook_kind":"camera","to_id":"ca3ce05a14e146f8","to_name":"Nikon Zoom 300"}
 {"from_id":"5f19ae7ef33a5ed4","from_name":"Nikon Zoom 210AF/One•Touch Zoom 70AF","gearbook_kind":"camera","to_id":"9cd4f0efd153cfb6","to_name":"Nikon Zoom 210AF"}
@@ -301,8 +343,6 @@
 {"from_id":"af3b3ba01e133db5","from_name":"Nikon Zoom 200/One•Touch Zoom (QD)","gearbook_kind":"camera","to_id":"21e4e036d4ec1930","to_name":"Nikon Zoom 200"}
 {"from_id":"38e9602865a13900","from_name":"Olympus AZ-110 Super Zoom/OZM 110 Zoom (QD)","gearbook_kind":"camera","to_id":"270e2d833ebf36e8","to_name":"Olympus AZ-110 Super Zoom"}
 {"from_id":"bf22a380a71682c2","from_name":"Olympus AZ-230 Superzoom/Infinity Zoom 230/IZM 230","gearbook_kind":"camera","to_id":"61a9792517220482","to_name":"Olympus AZ-230 Superzoom"}
-{"from_id":"605c433d1a7942fe","from_name":"Olympus AZ-300 Super Zoom/Infinity Zoom 300/IZM300","gearbook_kind":"camera","to_id":"e12151dc2fc53c2d","to_name":"Olympus AZ-300 Super Zoom"}
-{"from_id":"d1a6c2c7a5556dd0","from_name":"Olympus AZ-330 Super Zoom/Infinity Zoom 330/IZM330 (QD)","gearbook_kind":"camera","to_id":"cdde184ce7e5c212","to_name":"Olympus AZ-330 Super Zoom"}
 {"from_id":"8c3c4754bf559302","from_name":"Olympus Accura/Superzoom 700BF","gearbook_kind":"camera","to_id":"c6e2b015696d1869","to_name":"Olympus Superzoom 700BF"}
 {"from_id":"d62e60f8c7b44352","from_name":"Olympus Superzoom 105","gearbook_kind":"camera","to_id":"c6c87647c0cfd2b1","to_name":"Olympus Accura Zoom 105"}
 {"from_id":"1fffe7f2ce829b11","from_name":"Olympus AZ-100 Zoom/Infinity Zoom 100/IZM100 (QD)","gearbook_kind":"camera","to_id":"8db849ec05cdcf1a","to_name":"Olympus AZ-100 Zoom"}
@@ -312,12 +352,16 @@
 {"from_id":"baaa182d2a8c73fa","from_name":"Olympus SP-565 Ultra Zoom","gearbook_kind":"camera","to_id":"a35901d19468bb97","to_name":"Olympus SP-565UZ"}
 {"from_id":"364930295b7870af","from_name":"Stylus 410","gearbook_kind":"camera","to_id":"2fea635e3c0ed91c","to_name":"Olympus Stylus 410"}
 {"from_id":"ac42fb3aed843be4","from_name":"Olympus OZ 105R","gearbook_kind":"camera","to_id":"a10e85383da95973","to_name":"Olympus Superzoom 105R"}
+{"from_id":"a7ad93af0bce14c2","from_name":"Olympus iZoom 75","gearbook_kind":"camera","to_id":"2e575c347f96411e","to_name":"Olympus i Zoom 75"}
 {"from_id":"534f4d71d2b798d3","from_name":"Olympus Mju-II","gearbook_kind":"camera","to_id":"1987933955e883a5","to_name":"Olympus Infinity Stylus Epic"}
 {"from_id":"c4d29094593e2227","from_name":"Olympus Mju-II Zoom 115 Deluxe Edition","gearbook_kind":"camera","to_id":"a5e56697b66b7b83","to_name":"Olympus Mju-II Zoom 115"}
 {"from_id":"1ceadba5d0211506","from_name":"Olympus Stylus Epic Zoom 115 Deluxe","gearbook_kind":"camera","to_id":"a5e56697b66b7b83","to_name":"Olympus Mju-II Zoom 115"}
 {"from_id":"ce67c7c8561270f4","from_name":"Olympus Mju-II zoom 80 Deluxe Edition","gearbook_kind":"camera","to_id":"88ac3318c27f75e8","to_name":"Olympus Mju-II Zoom 80"}
+{"from_id":"9abfbd5d5c3fd3dd","from_name":"Olympus IZoom 2000","gearbook_kind":"camera","to_id":"1a9f607bebe832d6","to_name":"Olympus i Zoom 2000"}
+{"from_id":"118013a4505b03b5","from_name":"Panasonic C-900 ZM","gearbook_kind":"camera","to_id":"0352887dd88e20bb","to_name":"Panasonic C-900ZM"}
 {"from_id":"0974919df4f47bc6","from_name":"Panasonic Lumix DMC-TZ6","gearbook_kind":"camera","to_id":"54a374b9858466d5","to_name":"Panasonic Lumix DMC-ZS1"}
 {"from_id":"de377c6bbea6c738","from_name":"Pentacon Pentacon Six","gearbook_kind":"camera","to_id":"2fb34088fc9304e8","to_name":"Pentacon Six"}
+{"from_id":"8605e42f9f2e7ba2","from_name":"Pentax ESII","gearbook_kind":"camera","to_id":"8b86b5819997aa21","to_name":"Pentax ES II"}
 {"from_id":"1cae05d674633e59","from_name":"Pentax Espio 140","gearbook_kind":"camera","to_id":"62b6d049e6330d44","to_name":"Pentax IQZoom 140"}
 {"from_id":"2d78d479c607a3be","from_name":"Pentax Espio/IQZoom 140","gearbook_kind":"camera","to_id":"62b6d049e6330d44","to_name":"Pentax IQZoom 140"}
 {"from_id":"9c5a08dbabcdcd97","from_name":"Pentax IQZoom 928","gearbook_kind":"camera","to_id":"19309f422a6a14b4","to_name":"Pentax Espio 928"}
@@ -341,6 +385,7 @@
 {"from_id":"7ad9f84b7ab4816c","from_name":"Pentax UC-1","gearbook_kind":"camera","to_id":"ef91f6a264ce1faf","to_name":"Pentax Espio mini"}
 {"from_id":"85c2417b54c54d65","from_name":"Pentax Espio Mini / UC-1","gearbook_kind":"camera","to_id":"ef91f6a264ce1faf","to_name":"Pentax Espio mini"}
 {"from_id":"8af621fa096c1e23","from_name":"Asahi Pentax ME","gearbook_kind":"camera","to_id":"1c7ab23df416f4f9","to_name":"Pentax ME"}
+{"from_id":"7d275823884c6883","from_name":"Pentax K200 D","gearbook_kind":"camera","to_id":"989c26e5dc5826c8","to_name":"Pentax K200D"}
 {"from_id":"68885b0f0040132e","from_name":"Pentax Espio 738G","gearbook_kind":"camera","to_id":"7584808e290af4a7","to_name":"Pentax IQZoom EZY-R"}
 {"from_id":"90cfdd72d3f95ab2","from_name":"Pentax Espio 838S / IQZoom 80S","gearbook_kind":"camera","to_id":"8911d694c1e0a209","to_name":"Pentax Espio 838S"}
 {"from_id":"7b90bc0a619e533f","from_name":"Pentax Espio 115G","gearbook_kind":"camera","to_id":"5ff01dff4b0f9ecb","to_name":"Pentax IQZoom 115G"}
@@ -359,7 +404,10 @@
 {"from_id":"7b1b6bc10d313c02","from_name":"Pentacon Pentona I","gearbook_kind":"camera","to_id":"7b17f02ad965281f","to_name":"Pentona"}
 {"from_id":"5039c197be94eab0","from_name":"Petri Semi","gearbook_kind":"camera","to_id":"ba952b6fd3c849f7","to_name":"Petri (Semi)"}
 {"from_id":"f1dd16fe0f19c12f","from_name":"Pentacon Pentina II","gearbook_kind":"camera","to_id":"27c87a39d48f091d","to_name":"Pentina"}
+{"from_id":"6f5001a725cfe41d","from_name":"Petri EB n","gearbook_kind":"camera","to_id":"1b48401846c74494","to_name":"Petri E.Bn"}
 {"from_id":"7bce999a240810d3","from_name":"Petri Petri Flex 7","gearbook_kind":"camera","to_id":"68537d15171084bd","to_name":"Petri Flex 7"}
+{"from_id":"d750afd372b60512","from_name":"Petri Bluescope","gearbook_kind":"camera","to_id":"cb7c0d6a54afc426","to_name":"Petri Blue-Scope"}
+{"from_id":"d5e465ecf4bddb5c","from_name":"Polaroid 900 FF","gearbook_kind":"camera","to_id":"faef7bd0eec377e4","to_name":"Polaroid 900FF"}
 {"from_id":"cfa27bee7dbc5fa1","from_name":"Pentacon Praktica BCA electronic","gearbook_kind":"camera","to_id":"a9b3e47aa1e346c1","to_name":"Praktica BCA Electronic"}
 {"from_id":"29b27d281c6b811a","from_name":"Pentacon Praktica BMS electronic","gearbook_kind":"camera","to_id":"4909f74a18a19ba1","to_name":"Praktica BMS"}
 {"from_id":"1ce5dd60b62b1265","from_name":"Pentacon Praktica B200 Electronic","gearbook_kind":"camera","to_id":"b7c959d584217795","to_name":"Praktica B 200"}
@@ -387,11 +435,15 @@
 {"from_id":"88765caedbc3d99d","from_name":"Pentacon Praktica Super TL1000","gearbook_kind":"camera","to_id":"62083d15ce8dd1d4","to_name":"Praktica super TL 1000"}
 {"from_id":"1ea1c53d55a6ec34","from_name":"Pentacon Praktica Mat","gearbook_kind":"camera","to_id":"651db3e64e22ae37","to_name":"Praktica mat"}
 {"from_id":"068d326318f5cf21","from_name":"QRS Devry Corp Kamra","gearbook_kind":"camera","to_id":"81e4b40eba77ba66","to_name":"QRS Kamra"}
-{"from_id":"8be3dc735385c44a","from_name":"Ricoh 35EF/35EFS","gearbook_kind":"camera","to_id":"7177e3b54fc6bca3","to_name":"Ricoh 35EFS"}
+{"from_id":"bd58885bb9b92b68","from_name":"Ricoh 126-C Auto CdS","gearbook_kind":"camera","to_id":"a955c2b9170ceb37","to_name":"Ricoh 126C Auto CdS"}
+{"from_id":"f16880126ea76b5e","from_name":"Ricoh 126 C Automatic","gearbook_kind":"camera","to_id":"788a2a9575faa25b","to_name":"Ricoh 126C Automatic"}
+{"from_id":"8be3dc735385c44a","from_name":"Ricoh 35EF/35EFS","gearbook_kind":"camera","to_id":"5eb87cd6524cc031","to_name":"Ricoh 35 EFS"}
 {"from_id":"25f3e5c2d6a72315","from_name":"Ricoh Ricoh Six","gearbook_kind":"camera","to_id":"95abab07b721ecae","to_name":"Ricoh Six"}
 {"from_id":"8d9ef2bd1569129d","from_name":"Ricoh TF-500/TF-900","gearbook_kind":"camera","to_id":"3d32470cb5d6fb4f","to_name":"Ricoh TF-900"}
 {"from_id":"8df9a66d2d451f12","from_name":"Orionwerk Rio 14C","gearbook_kind":"camera","to_id":"984538fe8fa4a92b","to_name":"Rio 14C"}
 {"from_id":"4941bd588d958ab7","from_name":"Druopta Rix","gearbook_kind":"camera","to_id":"96bddde72a9290a4","to_name":"Rix"}
+{"from_id":"aed5505aa380ebb9","from_name":"Rollei XF 35","gearbook_kind":"camera","to_id":"735c1e7d23dac6d2","to_name":"Rollei XF35"}
+{"from_id":"a045a2d1cf339414","from_name":"Rolleiflex SL 2000 F","gearbook_kind":"camera","to_id":"a40269fa26a2bbe1","to_name":"Rolleiflex SL2000F"}
 {"from_id":"f3e5a06bf881e648","from_name":"Samsung AF-SLIM / AF-SLIM R","gearbook_kind":"camera","to_id":"c0b73e2574aa220c","to_name":"Samsung AF-Slim"}
 {"from_id":"fb246c97fde872a7","from_name":"Samsung Fino 20S / Maxima 20S","gearbook_kind":"camera","to_id":"152dc1a0f65ce8ba","to_name":"Samsung Fino 20S"}
 {"from_id":"038b651029952cf5","from_name":"Belomo Siluet Elektro","gearbook_kind":"camera","to_id":"69ef2ae5dca8469c","to_name":"Siluet Elektro"}
@@ -403,19 +455,27 @@
 {"from_id":"c7ef1a97064910ef","from_name":"Vena Vena Box","gearbook_kind":"camera","to_id":"62cbf0caf20a85c1","to_name":"Vena Box"}
 {"from_id":"10ed3735d44d278e","from_name":"Belomo Vilia","gearbook_kind":"camera","to_id":"a8f8a8e9670cc991","to_name":"Vilia"}
 {"from_id":"1e297138948842eb","from_name":"Vena Vena Sport Box","gearbook_kind":"camera","to_id":"24e509b5a49b5eb3","to_name":"Vena Sport-Box"}
+{"from_id":"923c91964bd880b7","from_name":"Vivitar 35 EE","gearbook_kind":"camera","to_id":"e3c483cda80ccf2d","to_name":"Vivitar 35EE"}
+{"from_id":"7769c71134471fd2","from_name":"Vivitar 35 ES","gearbook_kind":"camera","to_id":"51975ec804d22891","to_name":"Vivitar 35ES"}
+{"from_id":"4d05f874a6ad3581","from_name":"Vivitar 35 EF","gearbook_kind":"camera","to_id":"fb95af0090a12eb5","to_name":"Vivitar 35EF"}
+{"from_id":"6067c5f45733c9bf","from_name":"Vivitar 35 EM","gearbook_kind":"camera","to_id":"a66628f519db5c22","to_name":"Vivitar 35EM"}
+{"from_id":"112af09ccf313567","from_name":"Vivitar 220SL","gearbook_kind":"camera","to_id":"4e0d7b9aa01f1c04","to_name":"Vivitar 220/SL"}
 {"from_id":"f9f799f37203aade","from_name":"Gomz Voskhod","gearbook_kind":"camera","to_id":"e6b9e8f249ec8fde","to_name":"Voskhod"}
 {"from_id":"1ab5c3184c5be95b","from_name":"Vokar Vokar I","gearbook_kind":"camera","to_id":"2bf6fecb31406bee","to_name":"Vokar I"}
 {"from_id":"941ce8cc614bb51f","from_name":"Yashica Yashica-Mat","gearbook_kind":"camera","to_id":"9704e274ab5336a9","to_name":"Yashica-Mat"}
 {"from_id":"74f5682bdc759fa3","from_name":"Yashica T5","gearbook_kind":"camera","to_id":"837c8e761c962e20","to_name":"Yashica T4 Super"}
+{"from_id":"6be11ff5ddacdc89","from_name":"Electro 35","gearbook_kind":"camera","to_id":"74cc19e3d83749c1","to_name":"Yashica Electro 35"}
 {"from_id":"d62275eaaaf95214","from_name":"Stylophot","gearbook_kind":"camera","to_id":"cfa3008f6b088c44","to_name":"Secam Stylophot"}
 {"from_id":"fbf943623f3152cd","from_name":"Beirette vsn","gearbook_kind":"camera","to_id":"86bf00a80e5c0d0f","to_name":"Beier Beirette vsn"}
 {"from_id":"3f48a1a5d112f76f","from_name":"Beirette k100","gearbook_kind":"camera","to_id":"dad00609da814463","to_name":"Beier Beirette K100"}
 {"from_id":"edde6f0524b00a71","from_name":"Vitoret","gearbook_kind":"camera","to_id":"819e3969a52103df","to_name":"Voigtlander Vitoret"}
 {"from_id":"e1619269942861b6","from_name":"Comet 455-X","gearbook_kind":"camera","to_id":"f4a60ba9ba31f4a6","to_name":"Bencini Comet 455-X"}
 {"from_id":"daba06fb392af927","from_name":"Agfamatic 50","gearbook_kind":"camera","to_id":"6b8c9a76212d8bff","to_name":"Agfa Agfamatic 50"}
+{"from_id":"6c598bbfd64cce9b","from_name":"Agfa Optima Rapid 125C","gearbook_kind":"camera","to_id":"a66d4ecfa1b4a2da","to_name":"Agfa Optima Rapid 125 C"}
 {"from_id":"cc2e19f6a621f7b7","from_name":"Baldixette","gearbook_kind":"camera","to_id":"27124304b6290356","to_name":"Balda Baldixette"}
 {"from_id":"7b62a0c7cf0026c6","from_name":"Telka I","gearbook_kind":"camera","to_id":"3a905272a156e719","to_name":"Demaria-Lapierre Telka I"}
 {"from_id":"c30b70d5536f3790","from_name":"Eura","gearbook_kind":"camera","to_id":"4eca8103c6977166","to_name":"Ferrania Eura"}
+{"from_id":"871d67d18257171c","from_name":"Kodak Mini-Instamatic S 30","gearbook_kind":"camera","to_id":"3de86a365dc67a94","to_name":"Kodak Mini-instamatic S30"}
 {"from_id":"43cf2927af8dc88b","from_name":"Iso-Pak C","gearbook_kind":"camera","to_id":"f2d392a4387705cb","to_name":"Agfa Iso-Pak C"}
 {"from_id":"6fa296e2b91f60fd","from_name":"Arti-Six","gearbook_kind":"camera","to_id":"d8a8c8fef99773b3","to_name":"Artima Arti-six"}
 {"from_id":"9cd8bee60153460e","from_name":"Telka XX","gearbook_kind":"camera","to_id":"6cba2945816173bd","to_name":"Demaria-Lapierre Telka XX"}
@@ -425,6 +485,7 @@
 {"from_id":"2772e998a4f3f095","from_name":"Click I","gearbook_kind":"camera","to_id":"a6d12073e485389f","to_name":"Agfa Click-I"}
 {"from_id":"c3dd17fef1aaad23","from_name":"Vitoret F","gearbook_kind":"camera","to_id":"5954ced1942715db","to_name":"Voigtlander Vitoret F"}
 {"from_id":"372f69982ff3fc84","from_name":"Lutac","gearbook_kind":"camera","to_id":"708e3369cc72623f","to_name":"Lumière Lutac"}
+{"from_id":"d33b8248baeeed2b","from_name":"Coronet 4-4","gearbook_kind":"camera","to_id":"1b733910f5462947","to_name":"Coronet 44"}
 {"from_id":"d22666b784fbb60b","from_name":"Baby Hawkeye","gearbook_kind":"camera","to_id":"f2d8e71af576eb06","to_name":"Kodak Baby Hawkeye"}
 {"from_id":"c7807594f902a901","from_name":"Agfamatic 901 motor","gearbook_kind":"camera","to_id":"5cd87741eb6becdf","to_name":"Agfa Agfamatic 901 motor"}
 {"from_id":"4f020f237921c782","from_name":"Euralux 44","gearbook_kind":"camera","to_id":"8bb963a04ff4604f","to_name":"Ferrania Euralux 44"}
@@ -433,6 +494,7 @@
 {"from_id":"eeb33ad5d0aaca31","from_name":"Bilomatic F","gearbook_kind":"camera","to_id":"32e0ee7a9dd36b17","to_name":"Bilora Bilomatic F"}
 {"from_id":"0140100669014e56","from_name":"Autostar pocket","gearbook_kind":"camera","to_id":"339268b02ecc4820","to_name":"Agfa Autostar Pocket"}
 {"from_id":"41eb56f8e3339276","from_name":"Bilomatic CA","gearbook_kind":"camera","to_id":"3dd7fddc3e7f76ee","to_name":"Bilora Bilomatic CA"}
+{"from_id":"c7275f76d01f5c48","from_name":"Ansco Readyflash","gearbook_kind":"camera","to_id":"4618515b9f13ab3f","to_name":"Ansco Ready Flash"}
 {"from_id":"44ccdd266036a30d","from_name":"Halina Roy","gearbook_kind":"camera","to_id":"bb376aa2649f97e5","to_name":"Haking Halina Roy"}
 {"from_id":"c2b72d4c59f0ecf2","from_name":"Brownie Flash 20","gearbook_kind":"camera","to_id":"58fb4186b817c6e6","to_name":"Kodak Brownie Flash 20"}
 {"from_id":"0f7bc1e7e212bb15","from_name":"Optima Ia","gearbook_kind":"camera","to_id":"e4804c18cc97ba6d","to_name":"Agfa Optima Ia"}
@@ -458,7 +520,10 @@
 {"from_id":"28d29c67bb803f9d","from_name":"Clic","gearbook_kind":"camera","to_id":"81527fc869a89b33","to_name":"Idam Clic"}
 {"from_id":"8d8ea2bdf6bc507f","from_name":"Corvette","gearbook_kind":"camera","to_id":"a32533d2dd7ed7ec","to_name":"Tiranty Corvette"}
 {"from_id":"b46ff3e33bbb14d3","from_name":"Sabre 620","gearbook_kind":"camera","to_id":"9cf922a17fe96c1a","to_name":"Shaw-Harrison Sabre 620"}
+{"from_id":"bfff54eacce34991","from_name":"Hanimex 110IF","gearbook_kind":"camera","to_id":"5a5e02c6867c53ee","to_name":"Hanimex 110 IF"}
+{"from_id":"71bc003dd682ce09","from_name":"Hanimex 35SE","gearbook_kind":"camera","to_id":"c610ec5d87f0fa05","to_name":"Hanimex 35 se"}
 {"from_id":"d1f018e9ba822703","from_name":"Superfekta","gearbook_kind":"camera","to_id":"f27e9ee6ff500075","to_name":"Welta Superfekta"}
+{"from_id":"af6835955ffdf3ac","from_name":"Concord 110CEFT","gearbook_kind":"camera","to_id":"7780de648dabd23e","to_name":"Concord 110 CEFT"}
 {"from_id":"d6d21b5cbc5f5939","from_name":"Rayflex","gearbook_kind":"camera","to_id":"a60398f4f5472490","to_name":"Fototecnica Rayflex"}
 {"from_id":"1ce35e5f32f5a5d7","from_name":"Billy II","gearbook_kind":"camera","to_id":"deadb8274cc448b6","to_name":"Agfa Billy II"}
 {"from_id":"749ed3bfbf116504","from_name":"Vito BL","gearbook_kind":"camera","to_id":"40bd4b6a4fcb31f6","to_name":"Voigtlander Vito BL"}
@@ -466,12 +531,16 @@
 {"from_id":"37341b22f4a19fa2","from_name":"Spring-Box","gearbook_kind":"camera","to_id":"3eae61d24c698ed6","to_name":"Balda Spring box"}
 {"from_id":"b22a2f1d5abdacb5","from_name":"Kinaflex","gearbook_kind":"camera","to_id":"9a4ddecbe372c023","to_name":"Kinax Kinaflex"}
 {"from_id":"b6e05c6032d4190d","from_name":"Le Rêve","gearbook_kind":"camera","to_id":"aa59b6b08f04bbec","to_name":"Girard Le Rêve"}
+{"from_id":"c2a027ea17f4a6fd","from_name":"Rollei A 26","gearbook_kind":"camera","to_id":"0101e0a9b276b643","to_name":"Rollei A26"}
 {"from_id":"df451aae14cd96b5","from_name":"Optax","gearbook_kind":"camera","to_id":"4458ba26f31c71f1","to_name":"Lumière Optax"}
+{"from_id":"b728ebddef0cf69b","from_name":"Chinon CX II","gearbook_kind":"camera","to_id":"7de8164725431a89","to_name":"Chinon CXII"}
 {"from_id":"2b2a4910ee77c6e3","from_name":"Minolta SRT 101b (type a)","gearbook_kind":"camera","to_id":"723906d060123873","to_name":"Minolta SRT 201 (type a)"}
 {"from_id":"5f5febbc62200201","from_name":"Canon Autoboy Jet","gearbook_kind":"camera","to_id":"cdd1f9360385298e","to_name":"Canon Photura"}
 {"from_id":"fc6c55ce9d1f2516","from_name":"Anny 44","gearbook_kind":"camera","to_id":"b29de00228669023","to_name":"Hoei Anny 44"}
 {"from_id":"51f3873ab0790f35","from_name":"Piccolette","gearbook_kind":"camera","to_id":"bbc317408053a77a","to_name":"Contessa-Nettel Piccolette"}
 {"from_id":"825f3b9e168311ad","from_name":"Asahi Pentax K1000","gearbook_kind":"camera","to_id":"8944f00469d356f1","to_name":"Pentax K1000"}
+{"from_id":"71daaed952885509","from_name":"Minolta XG1","gearbook_kind":"camera","to_id":"af417c4da805a74c","to_name":"Minolta XG-1"}
+{"from_id":"890fef61e0e12e7a","from_name":"Zenith Camera Corp. Sharp Shooter","gearbook_kind":"camera","to_id":"0525183410fe02b7","to_name":"Zenith Camera Corp. Sharpshooter"}
 {"from_id":"9c41f53c0887bcbe","from_name":"Celas","gearbook_kind":"camera","to_id":"ee38ae3e242ed979","to_name":"As de Trèfle Celas"}
 {"from_id":"570a1d0d74bed051","from_name":"Nada","gearbook_kind":"camera","to_id":"ad691059d8de4774","to_name":"Lumière Nada"}
 {"from_id":"3bfe48387e690dd5","from_name":"Canon Prima Zoom 105","gearbook_kind":"camera","to_id":"5a233fe4717e3e4b","to_name":"Canon Sure Shot Mega Zoom 105"}
@@ -482,6 +551,7 @@
 {"from_id":"3d18888e2f310fcc","from_name":"Toyocaflex","gearbook_kind":"camera","to_id":"a511c65cebfc4169","to_name":"Tougodo Toyocaflex"}
 {"from_id":"c64ab2e31f9d1f84","from_name":"Pontina","gearbook_kind":"camera","to_id":"ed69d846c01cbdaf","to_name":"Balda Pontina"}
 {"from_id":"96f0dbddf8716f3a","from_name":"Bella 35","gearbook_kind":"camera","to_id":"630a49a9d831e150","to_name":"Bilora Bella 35"}
+{"from_id":"5d4c0f33e4c6e71b","from_name":"Agilux Autoflash super 44","gearbook_kind":"camera","to_id":"fd9682a902f179dc","to_name":"Agilux Auto Flash Super 44"}
 {"from_id":"ae956da7dce0722c","from_name":"Agiflash 44","gearbook_kind":"camera","to_id":"80918f7630672a3e","to_name":"Agilux Agiflash 44"}
 {"from_id":"121a741e6b8201a5","from_name":"Optima","gearbook_kind":"camera","to_id":"1f9e0333a8f1c324","to_name":"Agfa Optima"}
 {"from_id":"91da24f84875d462","from_name":"Le Radieux","gearbook_kind":"camera","to_id":"fdd18b87e36ad3a6","to_name":"Girard Le Radieux"}
@@ -495,7 +565,9 @@
 {"from_id":"9b8a8166ad887df7","from_name":"Spido Pliant","gearbook_kind":"camera","to_id":"0511cbb99f1506e7","to_name":"Gaumont Spido-Pliant"}
 {"from_id":"21dd3b8b913ffe0c","from_name":"Nikonos IV-A","gearbook_kind":"camera","to_id":"400703355ea80702","to_name":"Nikon Nikonos IV-A"}
 {"from_id":"79a0ee7da5bbd3a9","from_name":"Konan-16 Automat","gearbook_kind":"camera","to_id":"3d106f9d10568a38","to_name":"Minolta Konan 16 Automat"}
+{"from_id":"18cdb2439ab6c0c8","from_name":"Ricoh 126C EE","gearbook_kind":"camera","to_id":"1ebc82bd302da3e2","to_name":"Ricoh 126-C EE"}
 {"from_id":"04e7a138b7195b7a","from_name":"Olympus Mju-III 120","gearbook_kind":"camera","to_id":"6368d71fff9b4b40","to_name":"Olympus Stylus 120"}
+{"from_id":"bb3453b6da152593","from_name":"Minolta SR-T 100","gearbook_kind":"camera","to_id":"4f66485d7d9f8c4b","to_name":"Minolta SRT 100"}
 {"from_id":"b37f0504de28fe31","from_name":"Rolleiflex SL35","gearbook_kind":"camera","to_id":"2610489459e59d83","to_name":"Rollei Rolleiflex SL35"}
 {"from_id":"cf39ddc522e68add","from_name":"Vito II","gearbook_kind":"camera","to_id":"e040f897ca24f250","to_name":"Voigtlander Vito II"}
 {"from_id":"e9809242312e9415","from_name":"Konica Big Mini Jr BM-20","gearbook_kind":"camera","to_id":"a353de78c3117237","to_name":"Konica Big Mini Jr (BM-20)"}
@@ -504,9 +576,13 @@
 {"from_id":"d8406f1cbefcd8ab","from_name":"Six-20 Kodak Junior","gearbook_kind":"camera","to_id":"9beb5734b060541a","to_name":"Kodak Six-20 Junior"}
 {"from_id":"76b528ad3ee3910d","from_name":"Stafetta Duo","gearbook_kind":"camera","to_id":"d1385ff2edb6cea9","to_name":"Vredeborch Stafetta-Duo"}
 {"from_id":"c5c8f810abdbf8e3","from_name":"Brownie Cresta","gearbook_kind":"camera","to_id":"bedfb0a1798dadce","to_name":"Kodak Brownie Cresta"}
+{"from_id":"f26a157849837b17","from_name":"Yashica FR I","gearbook_kind":"camera","to_id":"98cac770cd94f3c3","to_name":"Yashica FRI"}
 {"from_id":"aa02e503fd09cef3","from_name":"Halina Prefect","gearbook_kind":"camera","to_id":"8b41e7aed780e0a2","to_name":"Haking Halina Prefect"}
 {"from_id":"eff7f7f9fcf8bc34","from_name":"Six-20 Target Hawk-Eye","gearbook_kind":"camera","to_id":"912284ec41877562","to_name":"Kodak Six-20 Target Hawk-Eye"}
 {"from_id":"c2acda310c443efa","from_name":"Auto Press Minolta","gearbook_kind":"camera","to_id":"41e83d1ed3338c19","to_name":"Minolta Auto-Press"}
+{"from_id":"20c7b09440c5ebaf","from_name":"Konica S III","gearbook_kind":"camera","to_id":"6fdf080583aad16b","to_name":"Konica SIII"}
+{"from_id":"09940a80d371502b","from_name":"Petri Color 35 E","gearbook_kind":"camera","to_id":"4acaf5dc51dff330","to_name":"Petri Color 35E"}
+{"from_id":"90eb17f31187aba4","from_name":"Cosina Compact 35 S","gearbook_kind":"camera","to_id":"a9aea3cf3672c532","to_name":"Cosina Compact 35S"}
 {"from_id":"fd623fe93877aa68","from_name":"Rolleiflex SL26","gearbook_kind":"camera","to_id":"8667ed95c26742c2","to_name":"Rollei Rolleiflex SL26"}
 {"from_id":"9058609a51d3a544","from_name":"Beirette","gearbook_kind":"camera","to_id":"7bc053b21af874e4","to_name":"Beier Beirette"}
 {"from_id":"6b3e5a6113ab194a","from_name":"Toyoca 35-S","gearbook_kind":"camera","to_id":"a9e20ad190aee9cc","to_name":"Tougodo Toyoca 35-S"}
@@ -514,6 +590,7 @@
 {"from_id":"c69638da44e9ffa5","from_name":"Gloriette","gearbook_kind":"camera","to_id":"7acce1e1b2183500","to_name":"Braun Gloriette"}
 {"from_id":"69a66c232f1ccfa2","from_name":"Daco","gearbook_kind":"camera","to_id":"8bf90a1234be0f47","to_name":"Dacora Daco"}
 {"from_id":"7437376bf6ccb3a5","from_name":"Diaxette","gearbook_kind":"camera","to_id":"7e5e1f58d1531a0b","to_name":"Voss Diaxette"}
+{"from_id":"483f931bf2dc498f","from_name":"Carl Zeiss Jena Werra mat","gearbook_kind":"camera","to_id":"3b6f9a42089ca68d","to_name":"Carl Zeiss Jena Werramat"}
 {"from_id":"35add55e11460736","from_name":"Canon Prima Zoom F","gearbook_kind":"camera","to_id":"d189f7bf32bbdb47","to_name":"Canon Sure Shot Zoom XL"}
 {"from_id":"cff26cb7fded7dbb","from_name":"Canon Sure Shot Zoom XL/Prima Zoom F/Autoboy Zoom Super","gearbook_kind":"camera","to_id":"d189f7bf32bbdb47","to_name":"Canon Sure Shot Zoom XL"}
 {"from_id":"b91b16ad2a535896","from_name":"Sure Shot Zoom XL","gearbook_kind":"camera","to_id":"d189f7bf32bbdb47","to_name":"Canon Sure Shot Zoom XL"}
@@ -528,49 +605,71 @@
 {"from_id":"4521e3519f380fba","from_name":"Ricohmatic 44","gearbook_kind":"camera","to_id":"1c24f502d35ffdc2","to_name":"Ricoh Ricohmatic 44"}
 {"from_id":"e247906c7cc02b65","from_name":"Riken 35","gearbook_kind":"camera","to_id":"231763394fa67da4","to_name":"Ricoh Riken 35"}
 {"from_id":"124a6e06ff95c293","from_name":"Golden Steky","gearbook_kind":"camera","to_id":"cd50221c542c8814","to_name":"Ricoh Golden Steky"}
+{"from_id":"15404cce302f97b3","from_name":"Ricoh 126C Deluxe","gearbook_kind":"camera","to_id":"970a513603f800ce","to_name":"Ricoh 126 C DeLuxe"}
 {"from_id":"b38fa5b3b5ebe858","from_name":"Rolleiflex SL66","gearbook_kind":"camera","to_id":"e762bf5cb51b2a70","to_name":"Rollei Rolleiflex SL66"}
 {"from_id":"9db9302892992296","from_name":"Minolta XE-1","gearbook_kind":"camera","to_id":"def7233286f8d237","to_name":"Minolta XE-7"}
 {"from_id":"4e3bc2301865e4d0","from_name":"Ruberg und Renner","gearbook_kind":"camera","to_id":"56e46dd44d7f8703","to_name":"Ruberg und Renner Ruberg"}
+{"from_id":"15a9126975563e9a","from_name":"Ihagee Exakta VX500","gearbook_kind":"camera","to_id":"0bd5c5bf029038a8","to_name":"Ihagee Exakta VX 500"}
 {"from_id":"5616afa489c8f063","from_name":"Ambi Silette","gearbook_kind":"camera","to_id":"8de653df1ba03f6d","to_name":"Agfa Ambi Silette"}
+{"from_id":"aecc27e781272ce9","from_name":"Konica MR.640","gearbook_kind":"camera","to_id":"cce6f55ef658da14","to_name":"Konica MR640"}
 {"from_id":"55d770fb17af4b7d","from_name":"Venaret","gearbook_kind":"camera","to_id":"4f9920fd5d0d373b","to_name":"Vena Venaret"}
+{"from_id":"ef02b681647163ef","from_name":"Olympus Quickmatic EE S","gearbook_kind":"camera","to_id":"44db52b6b26ea06c","to_name":"Olympus Quickmatic EES"}
 {"from_id":"2dea1dcee9948243","from_name":"Mamiyaflex C2","gearbook_kind":"camera","to_id":"b2bdc4b098f66e22","to_name":"Mamiya Mamiyaflex C2"}
 {"from_id":"748eacbab38b5548","from_name":"Halina Simplette EE Automatic","gearbook_kind":"camera","to_id":"dbaa2eb9b691592b","to_name":"Haking Halina Simplette EE Automatic"}
 {"from_id":"3f8321cc2d60c4e1","from_name":"Isolette","gearbook_kind":"camera","to_id":"0becf7f285794120","to_name":"Agfa Isolette"}
+{"from_id":"b949df5bf139cf34","from_name":"Bencini Comet K 35","gearbook_kind":"camera","to_id":"a159df10f04415e0","to_name":"Bencini Comet K35"}
 {"from_id":"7e2e00614ec9548c","from_name":"Paxiflash","gearbook_kind":"camera","to_id":"e7daf088dc43d1f4","to_name":"Braun Paxiflash"}
+{"from_id":"d677e3000d32056c","from_name":"Canon 110ED 20","gearbook_kind":"camera","to_id":"f838a6b939c72225","to_name":"Canon 110 ED 20"}
 {"from_id":"e0f6f679a885aa2b","from_name":"Canonflex","gearbook_kind":"camera","to_id":"3cb9d9e10c598478","to_name":"Canon Canonflex"}
 {"from_id":"2ffa22672586f450","from_name":"Werlisa Mat","gearbook_kind":"camera","to_id":"c3b0b2f2a18cebf2","to_name":"Certex Werlisa Mat"}
+{"from_id":"5fda4021a302160c","from_name":"Chinon 35F-EE","gearbook_kind":"camera","to_id":"3d2e3ac836eaad13","to_name":"Chinon 35 F-EE"}
 {"from_id":"5e72fb5cd397688e","from_name":"Chinonflex TTL","gearbook_kind":"camera","to_id":"4257b08fc0dc3e20","to_name":"Chinon Chinonflex TTL"}
+{"from_id":"b422a3fdd7626a73","from_name":"Foto-Quelle Revue Auto-Matic","gearbook_kind":"camera","to_id":"bc5308ed529fd88e","to_name":"Foto-Quelle Revue Automatic"}
 {"from_id":"722fd44456c32a30","from_name":"Graphic View II","gearbook_kind":"camera","to_id":"bb7bb206acb1202f","to_name":"Graflex Graphic View II"}
 {"from_id":"fae7f0e7bf45f981","from_name":"Super Graphic","gearbook_kind":"camera","to_id":"c54d9f74cdf498e3","to_name":"Graflex Super Graphic"}
+{"from_id":"cc51b8dad95a3bda","from_name":"Porst 126S","gearbook_kind":"camera","to_id":"12da52ed012d724d","to_name":"Porst 126 S"}
 {"from_id":"f21c72824ef2d437","from_name":"Canon Prima Super 155","gearbook_kind":"camera","to_id":"60fcb7d5bb39da65","to_name":"Canon Sure Shot Z155"}
-{"from_id":"6ad4fd96753b1934","from_name":"Konica Autorex","gearbook_kind":"camera","to_id":"ece5447985df4f3c","to_name":"Konica Auto-Reflex"}
+{"from_id":"cdde184ce7e5c212","from_name":"Olympus AZ-330 Super Zoom","gearbook_kind":"camera","to_id":"2306cef13e2076d7","to_name":"Olympus AZ-330 Superzoom"}
+{"from_id":"4cc1a442596d2ef8","from_name":"Kodak Mini-Instamatic S 40","gearbook_kind":"camera","to_id":"6e670cc2b7f8f99a","to_name":"Kodak Mini-Instamatic S40"}
 {"from_id":"e14c03fb4adfcac7","from_name":"Halina Paulette EE II","gearbook_kind":"camera","to_id":"16339497c942e8c1","to_name":"Haking Halina Paulette EE II"}
 {"from_id":"d5047b348a54a1e0","from_name":"Daci Royal","gearbook_kind":"camera","to_id":"2b7ca9215ee05781","to_name":"Dacora Daci Royal"}
 {"from_id":"e3d3e2652560236b","from_name":"Lordox Automat","gearbook_kind":"camera","to_id":"a00ebf439c67fbee","to_name":"Leidolf Lordox Automat"}
+{"from_id":"2465bdcbde9b143a","from_name":"Petri EF35","gearbook_kind":"camera","to_id":"cd28f29de80cf7f1","to_name":"Petri EF 35"}
 {"from_id":"56fff3e5547e7e1b","from_name":"Etareta","gearbook_kind":"camera","to_id":"a4469b74187968c2","to_name":"Eta Etareta"}
 {"from_id":"6659861ebbc81218","from_name":"Puck","gearbook_kind":"camera","to_id":"a915026ecc5047b5","to_name":"Thornton Pickard Puck"}
 {"from_id":"73f3e26ac6457af1","from_name":"Univex Iris","gearbook_kind":"camera","to_id":"fe25315e83c9aaa1","to_name":"Universal Univex Iris"}
 {"from_id":"fe03dd6653130e3c","from_name":"Nikkorex 35","gearbook_kind":"camera","to_id":"39c10037b58cc498","to_name":"Nikon Nikkorex 35"}
 {"from_id":"ba3ddbb07cd81a4b","from_name":"Nikonos III","gearbook_kind":"camera","to_id":"f9c8019ec3e0f668","to_name":"Nikon Nikonos III"}
+{"from_id":"5a68f023166ce564","from_name":"Sears KS 500","gearbook_kind":"camera","to_id":"a52d48f8754a5841","to_name":"Sears KS500"}
 {"from_id":"7bc963b77e6bdaf3","from_name":"Tower Pixie 127","gearbook_kind":"camera","to_id":"a2740e7d218f442a","to_name":"Sears Tower Pixie 127"}
 {"from_id":"1ab7ca1b614d0090","from_name":"Rainbow Hawk-Eye Vest Pocket","gearbook_kind":"camera","to_id":"d84c76dda5974948","to_name":"Kodak Rainbow Hawk-Eye Vest Pocket"}
 {"from_id":"673145b39fabe1ee","from_name":"Electro 1000","gearbook_kind":"camera","to_id":"c272966f320bcc72","to_name":"Taron Electro 1000"}
 {"from_id":"ee28f0c7b984d451","from_name":"Taromatic F","gearbook_kind":"camera","to_id":"7f054c014715fee2","to_name":"Taron Taromatic F"}
 {"from_id":"a89cdba82b7523e7","from_name":"Summa Report","gearbook_kind":"camera","to_id":"9e70abeb76b9d9b2","to_name":"Tiranti Summa Report"}
+{"from_id":"99b3360fe40e7c15","from_name":"Topcon RM 300","gearbook_kind":"camera","to_id":"b30f63b90ded929d","to_name":"Topcon RM300"}
+{"from_id":"9f83b32422e55f5e","from_name":"Vivitar XV-2","gearbook_kind":"camera","to_id":"25ca0e0e36210c91","to_name":"Vivitar XV2"}
+{"from_id":"31842ea65a949081","from_name":"Vivitar XV-3","gearbook_kind":"camera","to_id":"c0944d8aafb3690b","to_name":"Vivitar XV3"}
+{"from_id":"65ae6b5dafda7bf0","from_name":"Voigtländer VF 35F","gearbook_kind":"camera","to_id":"a1707efff65d4b2b","to_name":"Voigtlander VF35 F"}
 {"from_id":"afcdf010119bd712","from_name":"Canon Prima Super 90 Wide","gearbook_kind":"camera","to_id":"7a6adae2ac32f4f8","to_name":"Canon Sure Shot Z90W"}
 {"from_id":"1c141c958308ddc5","from_name":"Vitomatic II","gearbook_kind":"camera","to_id":"0f7c51c9330cb4df","to_name":"Voigtlander Vitomatic II"}
 {"from_id":"bda91db2409b90cf","from_name":"Garant","gearbook_kind":"camera","to_id":"172b1acae146c50b","to_name":"Welta Garant"}
 {"from_id":"35a49c8995c6be26","from_name":"Gewirette","gearbook_kind":"camera","to_id":"9b638d28b7dd1692","to_name":"Wirgin Gewirette"}
+{"from_id":"a296208ceb3a3304","from_name":"Yashica FR II","gearbook_kind":"camera","to_id":"ad4baa6831f9562f","to_name":"Yashica FRII"}
 {"from_id":"0b9549bb12bb2e39","from_name":"Vollenda 68","gearbook_kind":"camera","to_id":"5180cff33c6eda1f","to_name":"Nagel Vollenda 68"}
+{"from_id":"c50f17e0c5a713dd","from_name":"Ricoh 35EFL","gearbook_kind":"camera","to_id":"2c2acbf183c92bf6","to_name":"Ricoh 35 EFL"}
 {"from_id":"6559f5f1e78937cd","from_name":"Anny Half","gearbook_kind":"camera","to_id":"8b555ec4760db763","to_name":"Hoei Anny-Half"}
 {"from_id":"e5ab1b10cc85e102","from_name":"Canon Prima Twin S","gearbook_kind":"camera","to_id":"4dbe62dbc9902599","to_name":"Canon Sure Shot Tele Max"}
 {"from_id":"dcf5a27fa921c860","from_name":"Canon Sure Shot Tele Max/Prima Twin S/Autoboy Mini T (Tele)","gearbook_kind":"camera","to_id":"4dbe62dbc9902599","to_name":"Canon Sure Shot Tele Max"}
 {"from_id":"67fc976fa128d96d","from_name":"Sure Shot Tele Max","gearbook_kind":"camera","to_id":"4dbe62dbc9902599","to_name":"Canon Sure Shot Tele Max"}
+{"from_id":"61be0007520c6422","from_name":"Formosa Plastics Corporation GM TEX GT-304","gearbook_kind":"camera","to_id":"85d3d2c3f66f9590","to_name":"Formosa Plastics Corporation GMTEX GT-304"}
+{"from_id":"cee873fc7907acd6","from_name":"Panasonic C-2200ZM","gearbook_kind":"camera","to_id":"bcdfcb355e0b62d4","to_name":"Panasonic C-2200 ZM"}
+{"from_id":"181ffb3a3acce2fd","from_name":"Foto-Quelle Revue-Matic 111-X","gearbook_kind":"camera","to_id":"53ab5c39b318b5aa","to_name":"Foto-Quelle Revuematic 111-X"}
 {"from_id":"017bfe81cf2aca02","from_name":"Konica Recorder","gearbook_kind":"camera","to_id":"4d922293bb224a7f","to_name":"Konica AA-35"}
 {"from_id":"6578dfa4c32f28b4","from_name":"Konica 35AF Recorder","gearbook_kind":"camera","to_id":"4d922293bb224a7f","to_name":"Konica AA-35"}
 {"from_id":"de737cca8ed5b8cd","from_name":"Lordox Junior","gearbook_kind":"camera","to_id":"c10cda8c9e63e916","to_name":"Leidolf Lordox Junior"}
 {"from_id":"5488f12ff00a65f0","from_name":"Lordomatic IIR","gearbook_kind":"camera","to_id":"61f2b039fe213325","to_name":"Leidolf Lordomatic IIR"}
 {"from_id":"67b185c93751a7a0","from_name":"Lordox Super Automat","gearbook_kind":"camera","to_id":"4580fa6716781931","to_name":"Leidolf Lordox Super Automat"}
+{"from_id":"165188c77a82dd97","from_name":"Panasonic C-2100ZM","gearbook_kind":"camera","to_id":"7eb0d7bafa582b5b","to_name":"Panasonic C-2100 ZM"}
 {"from_id":"03f3b163d4960bcf","from_name":"Konica Big Mini BM-311Z","gearbook_kind":"camera","to_id":"f380c0e7bb7446c5","to_name":"Konica Big Mini (BM-311Z)"}
 {"from_id":"32072427a36012ac","from_name":"Canon Prima 4","gearbook_kind":"camera","to_id":"52a47752a396d89b","to_name":"Canon Sure Shot Joy"}
 {"from_id":"1b91d7ad5eae10fc","from_name":"Perle","gearbook_kind":"camera","to_id":"7dd0938382767c94","to_name":"Welta Perle"}
@@ -579,6 +678,8 @@
 {"from_id":"d7b3c61c172e1104","from_name":"Halina MF 200","gearbook_kind":"camera","to_id":"9dc27fa0aa62da8d","to_name":"Haking Halina MF 200"}
 {"from_id":"d7251c29f88f01ef","from_name":"Falco S","gearbook_kind":"camera","to_id":"40943172e547a469","to_name":"Ferrania Falco S"}
 {"from_id":"a8780a920c929273","from_name":"Halina Super-Mini 5000","gearbook_kind":"camera","to_id":"9d46a23e2072cc4e","to_name":"Haking Halina Super-Mini 5000"}
+{"from_id":"5732866f0f940aa7","from_name":"Fujifilm Fotonex 200ix Zoom","gearbook_kind":"camera","to_id":"31140b079c588e77","to_name":"Fujifilm Fotonex 200 ix zoom"}
+{"from_id":"54ba303a82b659b9","from_name":"Haking Halina VB2","gearbook_kind":"camera","to_id":"7f8ab49d0907376f","to_name":"Haking Halina VB/2"}
 {"from_id":"f23318167907fb53","from_name":"Halina Silhouette Zoom","gearbook_kind":"camera","to_id":"df12fcdc77e04768","to_name":"Haking Halina Silhouette Zoom"}
 {"from_id":"ccf9a69c5630a68c","from_name":"Canon Prima Zoom 90u","gearbook_kind":"camera","to_id":"15098829bb1a1ed9","to_name":"Canon Sure Shot 90u"}
 {"from_id":"6865256dbcf92d45","from_name":"Certosport","gearbook_kind":"camera","to_id":"2ebcef33a7157572","to_name":"Certo Certosport"}
@@ -598,36 +699,47 @@
 {"from_id":"5a5a0cf1fe438196","from_name":"Stereo 33","gearbook_kind":"camera","to_id":"23b6405872ca7099","to_name":"Revere Stereo 33"}
 {"from_id":"17cfdc4c49ee51c7","from_name":"Super Lynx I","gearbook_kind":"camera","to_id":"453b6d8e7f4166b6","to_name":"Pontiac Super-Lynx I"}
 {"from_id":"92c490dc0c6ce184","from_name":"Stereo Puck","gearbook_kind":"camera","to_id":"821e335614a18153","to_name":"Thornton Pickard Stereo Puck"}
+{"from_id":"0e9c30101abf80d1","from_name":"Foto-Quelle Revue-Matic 101","gearbook_kind":"camera","to_id":"d8a4be41b1d9815b","to_name":"Foto-Quelle Revuematic 101"}
 {"from_id":"e94474a32da5a1dd","from_name":"Baldix","gearbook_kind":"camera","to_id":"aa29c125b325b470","to_name":"Balda Baldix"}
 {"from_id":"cdbada1245a62b39","from_name":"Mentorett","gearbook_kind":"camera","to_id":"61745652f67ca5b3","to_name":"Mentor Mentorett"}
 {"from_id":"860786e852258a5c","from_name":"Stereo Rocca","gearbook_kind":"camera","to_id":"a22b950ef584986e","to_name":"Rokuwa Stereo Rocca"}
+{"from_id":"8aa58335633cec3a","from_name":"Coronet 6-6","gearbook_kind":"camera","to_id":"95ed1f9187755c78","to_name":"Coronet 66"}
 {"from_id":"c10debee295d0614","from_name":"1A Graflex","gearbook_kind":"camera","to_id":"952a718057ca97c7","to_name":"Graflex 1A"}
 {"from_id":"3f3c8322bff33073","from_name":"Jiffy Kodak Six-20","gearbook_kind":"camera","to_id":"300ade4abfa50c6e","to_name":"Kodak Jiffy Six-20"}
 {"from_id":"c57031672ae5b2fa","from_name":"Solida I","gearbook_kind":"camera","to_id":"f37f6f9c98c5b115","to_name":"Franka Solida I"}
 {"from_id":"b10a4127697bb60d","from_name":"Amber","gearbook_kind":"camera","to_id":"ab618075f798acb7","to_name":"Thornton Pickard Amber"}
+{"from_id":"9cd02f0d966ee0df","from_name":"Ricoh Super Shot 2.4","gearbook_kind":"camera","to_id":"91a9122c9ee3b959","to_name":"Ricoh Super Shot 24"}
+{"from_id":"37771b85aeeb50b1","from_name":"Cosina 1000S","gearbook_kind":"camera","to_id":"77950d51cb45bbb0","to_name":"Cosina 1000 S"}
 {"from_id":"44cff63a29106e40","from_name":"Automatic 66","gearbook_kind":"camera","to_id":"ac8b6c5f0b772d52","to_name":"Agfa Automatic 66"}
 {"from_id":"d78cfa4f73b2a23c","from_name":"Canon Prima Super 85","gearbook_kind":"camera","to_id":"5bbbbe7d9a6ae0f1","to_name":"Canon Sure Shot Z85"}
 {"from_id":"5b88fee227940e49","from_name":"Vanity Kodak","gearbook_kind":"camera","to_id":"0a6ef4f8305e0418","to_name":"Kodak Vanity"}
 {"from_id":"8f1653b28fbfb806","from_name":"Vito IIa","gearbook_kind":"camera","to_id":"df4129282dd7e7c9","to_name":"Voigtlander Vito IIa"}
+{"from_id":"b230ad7c17dbb2f9","from_name":"Premier PC600","gearbook_kind":"camera","to_id":"b8590f2e060e0008","to_name":"Premier PC-600"}
 {"from_id":"915f24dae07281f6","from_name":"Perlux","gearbook_kind":"camera","to_id":"48f570c8ae86f797","to_name":"Neidig Perlux"}
 {"from_id":"54ae5c0ad31ad9b1","from_name":"Ensign Roll Film Reflex","gearbook_kind":"camera","to_id":"e4161e1964207960","to_name":"Houghton Ensign Roll Film Reflex"}
 {"from_id":"966432e9f2c41e0b","from_name":"Semi Minolta P","gearbook_kind":"camera","to_id":"f89ff7d02cf21a11","to_name":"Minolta Semi Minolta P"}
 {"from_id":"4a846a12c66ca231","from_name":"Invicta","gearbook_kind":"camera","to_id":"8020d0af2a1d0f38","to_name":"Roto Invicta"}
+{"from_id":"af7ca35c3c234f4e","from_name":"Samsung SR4000","gearbook_kind":"camera","to_id":"350008fa071ecbcf","to_name":"Samsung SR 4000"}
 {"from_id":"ce1782dacbee62d7","from_name":"Canon Autoboy Zoom","gearbook_kind":"camera","to_id":"ce3f5daca0841380","to_name":"Canon Prima Zoom"}
 {"from_id":"083ec78fb48fb320","from_name":"Pupille","gearbook_kind":"camera","to_id":"7ca31bca3ff08795","to_name":"Nagel Pupille"}
 {"from_id":"b93bea2113b2d063","from_name":"Zeca-Flex","gearbook_kind":"camera","to_id":"9ba2cb7c1e303891","to_name":"Zeh Zeca-Flex"}
 {"from_id":"826dc8045815ac13","from_name":"Baldamatic","gearbook_kind":"camera","to_id":"ee06a47843f4aaed","to_name":"Balda Baldamatic"}
 {"from_id":"e580cdc449422baf","from_name":"Baldi","gearbook_kind":"camera","to_id":"163ea22be3d6f67f","to_name":"Balda Baldi"}
 {"from_id":"a84c521c412898e6","from_name":"Semi Prince","gearbook_kind":"camera","to_id":"dd435eb348356269","to_name":"Fujimoto Semi Prince"}
+{"from_id":"3ac566bdb9a9ea00","from_name":"Minolta AF25","gearbook_kind":"camera","to_id":"1b90d79d3a3cff7d","to_name":"Minolta AF 25"}
 {"from_id":"271e02199357b51a","from_name":"Dialux","gearbook_kind":"camera","to_id":"dcee70c7b25a7e17","to_name":"Lumière Dialux"}
 {"from_id":"b7b9229623dfd9e9","from_name":"Canon Prima Sol","gearbook_kind":"camera","to_id":"35a6a96bfae1711f","to_name":"Canon Sure Shot del Sol"}
 {"from_id":"06fa765fb8b67248","from_name":"Idea A","gearbook_kind":"camera","to_id":"d368dc1f93c5dcbc","to_name":"Konica Idea A"}
 {"from_id":"1225d26468ad96c5","from_name":"Aviso","gearbook_kind":"camera","to_id":"28eb3a45e04a7f42","to_name":"Huttig Aviso"}
 {"from_id":"b4c57b154c36c23f","from_name":"Meikai EL","gearbook_kind":"camera","to_id":"be8f6e0cc4e83ffe","to_name":"Tougodo Meikai EL"}
+{"from_id":"236dcb116b68372d","from_name":"Olympus Newpic AF 200","gearbook_kind":"camera","to_id":"8cd11c48088fa2da","to_name":"Olympus Newpic AF200"}
+{"from_id":"2f3c4fa83f070068","from_name":"Gnome Pixie Flex","gearbook_kind":"camera","to_id":"64ce52694dc9314e","to_name":"Gnome Pixieflex"}
 {"from_id":"d52295b064e300fc","from_name":"Yashima Flex","gearbook_kind":"camera","to_id":"440f7f28aa0f5661","to_name":"Yashica Yashima Flex"}
+{"from_id":"224fb6e0d0bfd0ec","from_name":"Yashica Yashimaflex","gearbook_kind":"camera","to_id":"440f7f28aa0f5661","to_name":"Yashica Yashima Flex"}
 {"from_id":"083539bb066ca5ce","from_name":"Auto Semi Minolta","gearbook_kind":"camera","to_id":"806c466ad14b7b21","to_name":"Minolta Auto Semi Minolta"}
 {"from_id":"3cf34bbb49c5484e","from_name":"Atom","gearbook_kind":"camera","to_id":"3796f5fba69f51ad","to_name":"Huttig Atom"}
 {"from_id":"39f944a7a923fdef","from_name":"Velo-Klapp","gearbook_kind":"camera","to_id":"44effe723d363c6d","to_name":"Ernemann Velo-Klapp"}
+{"from_id":"f7232f68cd94602c","from_name":"Ihagee Sport-Kamera","gearbook_kind":"camera","to_id":"9bfa4edb2959e4db","to_name":"Ihagee Sportkamera"}
 {"from_id":"0223fd8c3e6ddab6","from_name":"Rolleiflex 6008 integral","gearbook_kind":"camera","to_id":"dae221db99d4bfc0","to_name":"Rollei Rolleiflex 6008 integral"}
 {"from_id":"e3d582a99d9d4917","from_name":"Rolleiflex 4.0 FW","gearbook_kind":"camera","to_id":"9b184206ef5b54a8","to_name":"Rollei Rolleiflex 4,0 FW"}
 {"from_id":"a0a9a1854daae269","from_name":"Rolleiflex 6008 AF","gearbook_kind":"camera","to_id":"183ac95a89408a28","to_name":"Rollei Rolleiflex 6008 AF"}
@@ -638,25 +750,36 @@
 {"from_id":"5f3dc2f01130aeb6","from_name":"Kelvin Maior","gearbook_kind":"camera","to_id":"d870fe7372f0fe30","to_name":"Sede Kelvin Maior"}
 {"from_id":"dde65c2e1b111d5a","from_name":"Camedia E-10","gearbook_kind":"camera","to_id":"165d9c2217f50915","to_name":"Olympus Camedia E-10"}
 {"from_id":"d219c5d8e70a62fd","from_name":"Minoltaflex Automat","gearbook_kind":"camera","to_id":"7dc3fd045945d8c7","to_name":"Minolta Minoltaflex Automat"}
+{"from_id":"c58e180cbba5983b","from_name":"Yashica Yashicaflex S","gearbook_kind":"camera","to_id":"6701ab7a4d3c7978","to_name":"Yashica Yashica-Flex S"}
+{"from_id":"fd293a6628b67ee3","from_name":"Chinon 35FX-III","gearbook_kind":"camera","to_id":"1848500f4dc9f180","to_name":"Chinon 35 FX III"}
+{"from_id":"696b483d07b3a526","from_name":"Kodak Pro-Star 222","gearbook_kind":"camera","to_id":"438f7ab3d601b9f9","to_name":"Kodak Prostar 222"}
 {"from_id":"57fb6ad8a7ca5fc8","from_name":"Konica Big Mini HG BM-300","gearbook_kind":"camera","to_id":"f5f3cb24368b2caa","to_name":"Konica Big Mini HG (BM-300)"}
+{"from_id":"9d9e0887b54239d1","from_name":"Sony Cybershot DSC-HX1","gearbook_kind":"camera","to_id":"0582fb26a44b899b","to_name":"Sony Cyber-shot DSC-HX1"}
 {"from_id":"76c7351cd0700782","from_name":"Canon Digital Ixus 80 IS","gearbook_kind":"camera","to_id":"88a6023df50df5ed","to_name":"Canon PowerShot SD1100 IS"}
 {"from_id":"899e37d398163c27","from_name":"Canon Digital Ixus 860 IS","gearbook_kind":"camera","to_id":"d8fad98e2b2d1ff6","to_name":"Canon PowerShot SD870 IS"}
 {"from_id":"c3c1d0bd41b28ca8","from_name":"Canon Digital Ixus 90 IS","gearbook_kind":"camera","to_id":"fe8a91776287bba0","to_name":"Canon PowerShot SD790 IS"}
 {"from_id":"e8e7f9ab73fef37a","from_name":"Canon Digital Ixus 95 IS","gearbook_kind":"camera","to_id":"021a5c7a020ae7da","to_name":"Canon PowerShot SD1200 IS"}
 {"from_id":"13c026f0835cbe1f","from_name":"Nikon Lite•Touch Zoom 70WS","gearbook_kind":"camera","to_id":"9cd450fd57686578","to_name":"Nikon Lite.Touch Zoom 70Ws"}
+{"from_id":"6f4e8724656cb019","from_name":"Premier 110T","gearbook_kind":"camera","to_id":"196798addae8ae69","to_name":"Premier 110 T"}
 {"from_id":"3a19c7158ba8dfda","from_name":"Panasonic Lumix DMC-FZ38","gearbook_kind":"camera","to_id":"920613c8e826dd5c","to_name":"Panasonic Lumix DMC-FZ35"}
 {"from_id":"76c0ed313ea93cc9","from_name":"Camedia C-5050 Zoom","gearbook_kind":"camera","to_id":"1059dd43c4660bb8","to_name":"Olympus Camedia C-5050 Zoom"}
 {"from_id":"3f986aa4dbc096bb","from_name":"Camedia C-5060 Wide Zoom","gearbook_kind":"camera","to_id":"930a5e2d7e2e4f72","to_name":"Olympus Camedia C-5060 Wide Zoom"}
+{"from_id":"1a3549763ae2409a","from_name":"Vivitar MV360","gearbook_kind":"camera","to_id":"490f68a2eede93a0","to_name":"Vivitar MV 360"}
+{"from_id":"c4a0c5d10d3a459d","from_name":"Konica Z-up 115e","gearbook_kind":"camera","to_id":"db41536eab944923","to_name":"Konica Z-Up 115 e"}
 {"from_id":"9559e45abbf46220","from_name":"Ica Lloyd Cupido 560","gearbook_kind":"camera","to_id":"68997958dfeb3919","to_name":"Ica Lloyd-Cupido (560)"}
+{"from_id":"d8bbd70e20f89c6a","from_name":"Canon EOS-1D Mark II","gearbook_kind":"camera","to_id":"b88b8da967222afe","to_name":"Canon EOS-1 D Mark II"}
 {"from_id":"87a2f1f938c2d3ce","from_name":"Optifort","gearbook_kind":"camera","to_id":"c5ef420f510eb68b","to_name":"Forte Optifort"}
 {"from_id":"a838c23a72aaaa37","from_name":"Olympus OZ 140S","gearbook_kind":"camera","to_id":"d344d5f95a00412f","to_name":"Olympus Superzoom 140S"}
 {"from_id":"38706fa5093f51aa","from_name":"Empress","gearbook_kind":"camera","to_id":"dc447562e32f9b91","to_name":"Houghton Empress"}
+{"from_id":"83420f3b3876b97f","from_name":"Vivitar 320 Z","gearbook_kind":"camera","to_id":"c35bd1338d64be94","to_name":"Vivitar 320Z"}
 {"from_id":"6cc843d75de136d9","from_name":"Agfamatic 3000 Flash Pocket","gearbook_kind":"camera","to_id":"9d4c625a29596704","to_name":"Agfa Agfamatic 3000 Flash Pocket"}
 {"from_id":"4f07fca43ac53caf","from_name":"Mecaflex","gearbook_kind":"camera","to_id":"a5ac90f5706707a9","to_name":"Metz Mecaflex"}
 {"from_id":"1da3bbc4f3f67b09","from_name":"Mec 16","gearbook_kind":"camera","to_id":"080b2f8c6b19dd7a","to_name":"Feinwerktechnik Mec 16"}
 {"from_id":"3447d63f46b352aa","from_name":"Goldi","gearbook_kind":"camera","to_id":"dfee134c0bbbeb68","to_name":"Zeh Goldi"}
 {"from_id":"475a1db8a16893c2","from_name":"Super Baldamatic","gearbook_kind":"camera","to_id":"e3fe614c7a623268","to_name":"Balda Super Baldamatic"}
+{"from_id":"ae79d04c344f7b0c","from_name":"Fujifilm nexia 220ixZ","gearbook_kind":"camera","to_id":"92f856e01d5eda10","to_name":"Fujifilm Nexia 220 ix Z"}
 {"from_id":"f724629fa8fe87b1","from_name":"Aquamatic","gearbook_kind":"camera","to_id":"0a9a534536b04e4a","to_name":"Spirotechnique Aquamatic"}
+{"from_id":"af411be19d7fa789","from_name":"Minolta SR-T MC","gearbook_kind":"camera","to_id":"fbabe4d2a6f5be8b","to_name":"Minolta SRT MC"}
 {"from_id":"62e331fea64f2644","from_name":"Airesflex","gearbook_kind":"camera","to_id":"2f70eade17a02a05","to_name":"Aires Airesflex"}
 {"from_id":"7a289043370ee5df","from_name":"Alsaflex","gearbook_kind":"camera","to_id":"efd505bd5b56a3ff","to_name":"Alsaphot Alsaflex"}
 {"from_id":"ec9a595fdcfc8abe","from_name":"Bioflex (Alsaphot)","gearbook_kind":"camera","to_id":"2947c4938c545c8e","to_name":"Alsaphot Bioflex"}
@@ -664,6 +787,7 @@
 {"from_id":"6cd7439e32725299","from_name":"Cyclope","gearbook_kind":"camera","to_id":"52db86a702bb7bcf","to_name":"Alsaphot Cyclope"}
 {"from_id":"34be623ad55d2692","from_name":"Flexilette","gearbook_kind":"camera","to_id":"c406fd5ba8362444","to_name":"Agfa Flexilette"}
 {"from_id":"ddbb33b096d60f93","from_name":"Baldina","gearbook_kind":"camera","to_id":"2ec38afc67c11371","to_name":"Balda Baldina"}
+{"from_id":"e9dcc3635b0e2b71","from_name":"Balda Front-Box","gearbook_kind":"camera","to_id":"c5bfaea915848492","to_name":"Balda Frontbox"}
 {"from_id":"acb8fcaaee7ea390","from_name":"Belmira","gearbook_kind":"camera","to_id":"c21a6763eb4dce7f","to_name":"Belca Belmira"}
 {"from_id":"24870f35064d3d4e","from_name":"Vilia-Auto","gearbook_kind":"camera","to_id":"c1bc1b2863dda47d","to_name":"Belomo Vilia Auto"}
 {"from_id":"ef9d309f73c22189","from_name":"Primarflex","gearbook_kind":"camera","to_id":"e8a45772818efede","to_name":"Bentzin Primarflex"}
@@ -671,6 +795,7 @@
 {"from_id":"eced260c3fed245a","from_name":"Paxette","gearbook_kind":"camera","to_id":"688469046a50935f","to_name":"Braun Paxette"}
 {"from_id":"2ab6bbc8c08c7154","from_name":"Canonflex RM","gearbook_kind":"camera","to_id":"976be678f5139f8c","to_name":"Canon Canonflex RM"}
 {"from_id":"0baedcd3ba9206fe","from_name":"Canon Prima AF-7","gearbook_kind":"camera","to_id":"cfe3a58b0b8177f8","to_name":"Canon Sure Shot AF-7"}
+{"from_id":"d48bc934d61f8ab5","from_name":"Chinon 35F-A","gearbook_kind":"camera","to_id":"7d85b4c4eda7f1e2","to_name":"Chinon 35 F-A"}
 {"from_id":"0be3090509e034cd","from_name":"Periflex Gold Star","gearbook_kind":"camera","to_id":"7990435175bd291f","to_name":"Corfield Periflex Gold Star"}
 {"from_id":"cce780522d9bc4b7","from_name":"Telka III","gearbook_kind":"camera","to_id":"bff89c94c654f8a7","to_name":"Demaria-Lapierre Telka III"}
 {"from_id":"6410395d49077652","from_name":"Telka Sport","gearbook_kind":"camera","to_id":"97c10ac092397795","to_name":"Demaria-Lapierre Telka-Sport"}
@@ -679,6 +804,7 @@
 {"from_id":"a7a5210fc056ec94","from_name":"Photoplastik","gearbook_kind":"camera","to_id":"69c040032273f42d","to_name":"Gaumont PhotoPlastik"}
 {"from_id":"37dbe2fa088d857d","from_name":"Folding Block-System","gearbook_kind":"camera","to_id":"83635d141edb9ede","to_name":"Gaumont Folding Block-System"}
 {"from_id":"76294978c2daedfb","from_name":"Reflex-Ango","gearbook_kind":"camera","to_id":"4bad2cc5b1d48359","to_name":"Goerz Reflex Ango"}
+{"from_id":"93a71fd77bd30120","from_name":"Hanimex 110 DFTele","gearbook_kind":"camera","to_id":"275752aad31cb8a4","to_name":"Hanimex 110 DF Tele"}
 {"from_id":"d63646d38872681a","from_name":"Anny 35","gearbook_kind":"camera","to_id":"cc4dc6d7e58b1959","to_name":"Hoei Anny 35"}
 {"from_id":"42aba5826f38621d","from_name":"Exa II","gearbook_kind":"camera","to_id":"363b7dbe48550952","to_name":"Ihagee Exa II"}
 {"from_id":"9ea25aad2e94273e","from_name":"Halina Paulette Electric","gearbook_kind":"camera","to_id":"798a7095d7d836bf","to_name":"Haking Halina Paulette Electric"}
@@ -687,11 +813,15 @@
 {"from_id":"3289d6a75b8ac074","from_name":"Halina 3000","gearbook_kind":"camera","to_id":"45f6149fd660d380","to_name":"Haking Halina 3000"}
 {"from_id":"d814b7144474198e","from_name":"Halina 160","gearbook_kind":"camera","to_id":"a15969d66af995d9","to_name":"Haking Halina 160"}
 {"from_id":"25e2b503546e6b7a","from_name":"Ricohmatic 225","gearbook_kind":"camera","to_id":"d1bdc0df473af52f","to_name":"Ricoh Ricohmatic 225"}
+{"from_id":"852b2de44acedc77","from_name":"Ricoh 35S","gearbook_kind":"camera","to_id":"0aa8ae294e036ace","to_name":"Ricoh 35 S"}
 {"from_id":"db26903063843a5d","from_name":"Elax","gearbook_kind":"camera","to_id":"f012dde539fc6505","to_name":"Lumière Elax"}
 {"from_id":"f4c1e43c608e6af9","from_name":"Lumiclub","gearbook_kind":"camera","to_id":"27f454942fd4f208","to_name":"Lumière Lumiclub"}
+{"from_id":"1a511b4ab220ef5b","from_name":"Leica I (A)","gearbook_kind":"camera","to_id":"1d706537c4f4d329","to_name":"Leica Ia"}
 {"from_id":"98e3252d137ef0b7","from_name":"Orenac","gearbook_kind":"camera","to_id":"b8e938d42214dc58","to_name":"Sem Orenac"}
 {"from_id":"fc1d2d187d38fd7e","from_name":"Flexaret III","gearbook_kind":"camera","to_id":"76c8aed07baea41a","to_name":"Meopta Flexaret III"}
 {"from_id":"cf49553b6a8b7bb9","from_name":"Stereo-Mikroma","gearbook_kind":"camera","to_id":"bd53b0c89c9c19ff","to_name":"Meopta Stereo Mikroma"}
+{"from_id":"cdf1be558db085b6","from_name":"Minolta Autowide","gearbook_kind":"camera","to_id":"3b4fd0838c1a5549","to_name":"Minolta Auto wide"}
+{"from_id":"7dce957475041598","from_name":"Minolta F15BF","gearbook_kind":"camera","to_id":"acd975f969bf7f01","to_name":"Minolta F15 BF"}
 {"from_id":"24ca5169993d7032","from_name":"Minoltina-P","gearbook_kind":"camera","to_id":"7b0f05e2d9ecf8d1","to_name":"Minolta Minoltina P"}
 {"from_id":"6b3eca469e329849","from_name":"Nikonos II","gearbook_kind":"camera","to_id":"784ce348d8371515","to_name":"Nikon Nikonos II"}
 {"from_id":"41328e59dc7269b9","from_name":"Olympus µ","gearbook_kind":"camera","to_id":"d57c8520ba64b187","to_name":"Olympus Infinity Stylus"}
@@ -710,49 +840,69 @@
 {"from_id":"0939c2668ceae606","from_name":"Vitoret R","gearbook_kind":"camera","to_id":"c79426b194ffecf3","to_name":"Voigtlander Vitoret R"}
 {"from_id":"ba868ecf549edcc3","from_name":"Edixa Reflex","gearbook_kind":"camera","to_id":"533b43006ed54409","to_name":"Wirgin Edixa Reflex"}
 {"from_id":"4c89c158ffd97762","from_name":"Moto-Rapid C","gearbook_kind":"camera","to_id":"ab493a1f557fb19a","to_name":"Agfa Moto-Rapid C"}
+{"from_id":"abe076e2a7ef9754","from_name":"Yashica J-P","gearbook_kind":"camera","to_id":"9e4e52cdb83402c5","to_name":"Yashica JP"}
 {"from_id":"c81ab9e8ce096f69","from_name":"Yashica Yashica E","gearbook_kind":"camera","to_id":"48f7e050499deb7a","to_name":"Yashica E"}
 {"from_id":"333d90ff5a8d1bb9","from_name":"Brownie Holiday","gearbook_kind":"camera","to_id":"17050c25324d838d","to_name":"Kodak Brownie Holiday"}
 {"from_id":"f0dd64fba591db84","from_name":"Brownie Target Six-16","gearbook_kind":"camera","to_id":"69ba76b518f49ef6","to_name":"Kodak Brownie Target Six-16"}
 {"from_id":"343e90aa8c830218","from_name":"Imperial Herco","gearbook_kind":"camera","to_id":"aa2be9ddead018b2","to_name":"Herbert George Imperial Herco"}
+{"from_id":"4b534ad9f4a52c3b","from_name":"Sears KS 1000","gearbook_kind":"camera","to_id":"134d4d901a21a211","to_name":"Sears KS1000"}
 {"from_id":"e2ee626708388300","from_name":"Pingo","gearbook_kind":"camera","to_id":"77bded04d6d5cdde","to_name":"Nickname Pingo"}
 {"from_id":"2b11c0e40a5f7793","from_name":"Selecta","gearbook_kind":"camera","to_id":"770623611eb95196","to_name":"Agfa Selecta"}
 {"from_id":"d37d2def1f6caff1","from_name":"Ensign Mickey Mouse","gearbook_kind":"camera","to_id":"ed3d3d881721023b","to_name":"Houghton Ensign Mickey Mouse"}
+{"from_id":"bbe298da8a21ece6","from_name":"Kodak S300MD","gearbook_kind":"camera","to_id":"2bf44a80c81bd8d2","to_name":"Kodak S300 MD"}
+{"from_id":"7fd926c9100de81e","from_name":"Kodak KB 10","gearbook_kind":"camera","to_id":"b26bec8dfb31ab97","to_name":"Kodak KB10"}
 {"from_id":"56636a2c2c5084b8","from_name":"Koni-Omegaflex M","gearbook_kind":"camera","to_id":"06484f18293114e4","to_name":"Konica Koni Omegaflex M"}
 {"from_id":"1e42e509852174d8","from_name":"Camex Six","gearbook_kind":"camera","to_id":"0c5a32c4117085b3","to_name":"Mamiya Camex Six"}
 {"from_id":"94ba7f689bb81711","from_name":"Minolta Riva Zoom 90","gearbook_kind":"camera","to_id":"e92e32cb89257b5b","to_name":"Minolta Freedom Zoom 90"}
 {"from_id":"e85379eb85cfe480","from_name":"Flexaret VII","gearbook_kind":"camera","to_id":"88c49bb792e90a41","to_name":"Meopta Flexaret VII"}
+{"from_id":"e12151dc2fc53c2d","from_name":"Olympus AZ-300 Super Zoom","gearbook_kind":"camera","to_id":"9988c92eea8d5a70","to_name":"Olympus AZ-300 Superzoom"}
 {"from_id":"09160507b875f295","from_name":"Minoltaflex (I)","gearbook_kind":"camera","to_id":"d55321f8b97ca696","to_name":"Minolta Minoltaflex I"}
 {"from_id":"b2a0c2506e13e93d","from_name":"Pilot Super","gearbook_kind":"camera","to_id":"85919522a836dd56","to_name":"KW Pilot Super"}
 {"from_id":"d3085f0711503edd","from_name":"Nikon Lite•Touch Zoom 150ED","gearbook_kind":"camera","to_id":"061754a66a9b868d","to_name":"Nikon Lite.Touch Zoom 150ED"}
 {"from_id":"8f8cd8b4e47bec40","from_name":"Skyflex","gearbook_kind":"camera","to_id":"7bde3e7b18d6f0d2","to_name":"Tougodo Skyflex"}
 {"from_id":"eaf2f26e83c72ce9","from_name":"Edixa Prismat","gearbook_kind":"camera","to_id":"4d04aa6a37616911","to_name":"Wirgin Edixa Prismat"}
+{"from_id":"8423b4b041054efc","from_name":"Walz Envoy M-35","gearbook_kind":"camera","to_id":"83f0b81a524cf252","to_name":"Walz Envoy M35"}
 {"from_id":"e144e1265e1bbd86","from_name":"Weltaflex","gearbook_kind":"camera","to_id":"744cec686d52d29f","to_name":"Welta Weltaflex"}
 {"from_id":"1e9f58c24f88b9ef","from_name":"Felica Duo","gearbook_kind":"camera","to_id":"3dffdc28d0914781","to_name":"Vredeborch Felica Duo"}
+{"from_id":"f22a38de729309a8","from_name":"Voigtländer VF 135","gearbook_kind":"camera","to_id":"bf90caeaddb4f5b5","to_name":"Voigtlander VF135"}
 {"from_id":"e81458f49ce26089","from_name":"Meisupii HALF","gearbook_kind":"camera","to_id":"28123e842564f336","to_name":"Tougodo Meisupii Half"}
+{"from_id":"88acbdd711953084","from_name":"Phenix DC303N","gearbook_kind":"camera","to_id":"6933bd179acd4dee","to_name":"Phenix DC 303N"}
 {"from_id":"7356effcfaca7bfa","from_name":"Xyz","gearbook_kind":"camera","to_id":"ec86f64dd778ceca","to_name":"Lançart XYZ"}
 {"from_id":"a6197803b5433d37","from_name":"Nikonos RS","gearbook_kind":"camera","to_id":"b548ebd6948861c9","to_name":"Nikon Nikonos RS"}
 {"from_id":"b7e82e95a852add1","from_name":"Herco-Flex 6-20","gearbook_kind":"camera","to_id":"72d5c7a6d9bfa78b","to_name":"Herbert George Herco-Flex 6-20"}
 {"from_id":"adb096fb5119cfef","from_name":"Six-20 Kodak A","gearbook_kind":"camera","to_id":"93a7fd14aced4009","to_name":"Kodak Six-20 A"}
+{"from_id":"2cdb5bdba4ac76f3","from_name":"Ernemann Spiegelreflex-Camera","gearbook_kind":"camera","to_id":"49c1726132542414","to_name":"Ernemann Spiegel-Reflex-Camera"}
 {"from_id":"7976c134c8571679","from_name":"Hawk-Eye Junior","gearbook_kind":"camera","to_id":"f918d5fd01c53f33","to_name":"Blair Hawk-Eye Junior"}
 {"from_id":"06fd4ae9880fda33","from_name":"Girl Guide Kodak","gearbook_kind":"camera","to_id":"42d20325019d99f6","to_name":"Kodak Girl Guide"}
+{"from_id":"a7f78e57d7d52405","from_name":"Concord 110TEF","gearbook_kind":"camera","to_id":"6ffd415330806f76","to_name":"Concord 110 TEF"}
+{"from_id":"b4105e6ab8b9844a","from_name":"Bolsey Bolsey-Flex","gearbook_kind":"camera","to_id":"497cc0a27534a977","to_name":"Bolsey Bolseyflex"}
+{"from_id":"54f9a917712fba9a","from_name":"Fujifilm Fotonex 101ix","gearbook_kind":"camera","to_id":"4e1e5e04d9839f79","to_name":"Fujifilm Fotonex 101 ix"}
 {"from_id":"281d7744af2602e5","from_name":"Halina Speedy 33","gearbook_kind":"camera","to_id":"639c2be6321d414c","to_name":"Haking Halina Speedy 33"}
 {"from_id":"9718572148f0078f","from_name":"Halina Paulette","gearbook_kind":"camera","to_id":"b1b05322c0f6332e","to_name":"Haking Halina Paulette"}
+{"from_id":"444d82e40279a483","from_name":"Hanimex 35MD","gearbook_kind":"camera","to_id":"31720d878642ec9d","to_name":"Hanimex 35 MD"}
+{"from_id":"4124f86876f82b9b","from_name":"Hanimex IC500","gearbook_kind":"camera","to_id":"ddc865a4ab53bf9f","to_name":"Hanimex IC 500"}
+{"from_id":"0b486d8e64d6a99c","from_name":"Cosina 4000S","gearbook_kind":"camera","to_id":"aee206baf8be4ea0","to_name":"Cosina 4000 S"}
 {"from_id":"d8875bb1b547d3dd","from_name":"Semflash","gearbook_kind":"camera","to_id":"f2f404e773fa988f","to_name":"Sem Semflash"}
 {"from_id":"f784acbaee11eb27","from_name":"Viking","gearbook_kind":"camera","to_id":"614270dda919f46d","to_name":"Fowell Viking"}
+{"from_id":"695f4a92be2ea228","from_name":"Samsung Fino 70S","gearbook_kind":"camera","to_id":"fc9858f5a91cd16c","to_name":"Samsung Fino 70 S"}
+{"from_id":"57606a289f078745","from_name":"Fujifilm Fotonex 265ix Zoom","gearbook_kind":"camera","to_id":"37bd61cd2eaaa12c","to_name":"Fujifilm Fotonex 265 ix Zoom"}
 {"from_id":"54fb53c65fefbaca","from_name":"Edixa Electronica","gearbook_kind":"camera","to_id":"1193180a27cefda7","to_name":"Wirgin Edixa Electronica"}
 {"from_id":"80188e1d73c3ca7b","from_name":"Boy Scout Kodak","gearbook_kind":"camera","to_id":"8c1bee3bed868c1c","to_name":"Kodak Boy Scout"}
 {"from_id":"c2580f41e4720466","from_name":"Momikon","gearbook_kind":"camera","to_id":"d82e29499cd8e541","to_name":"Mom Momikon"}
 {"from_id":"e4be08d51a13ff81","from_name":"Super Samoca 35","gearbook_kind":"camera","to_id":"3334530ad6f264db","to_name":"Samoca Super Samoca 35"}
 {"from_id":"09dc762c858d688f","from_name":"Ricolet S","gearbook_kind":"camera","to_id":"a042aa4eec35b665","to_name":"Ricoh Ricolet S"}
+{"from_id":"dac36878ec3441a7","from_name":"Mamiya 135AF","gearbook_kind":"camera","to_id":"ddaf58cb3faba6ef","to_name":"Mamiya 135 AF"}
 {"from_id":"b542f6395faff35a","from_name":"Royer Royer IV","gearbook_kind":"camera","to_id":"80fd3417491ab3c1","to_name":"Royer IV"}
 {"from_id":"c57d33c037206087","from_name":"Kapsa","gearbook_kind":"camera","to_id":"24eeccba87cb2690","to_name":"Vasconcellos Kapsa"}
 {"from_id":"4d061ebca967295c","from_name":"Super Solinette","gearbook_kind":"camera","to_id":"3ceb722bc85f7e7f","to_name":"Agfa Super Solinette"}
 {"from_id":"d2a1227ed6a85bba","from_name":"Girl Scout Kodak","gearbook_kind":"camera","to_id":"2fba467152906d8f","to_name":"Kodak Girl Scout"}
 {"from_id":"5cd9ec7e3be2df9d","from_name":"Vollenda 48","gearbook_kind":"camera","to_id":"471640b88013a275","to_name":"Kodak Vollenda 48"}
 {"from_id":"887320985cf02e87","from_name":"Sportie Carbine","gearbook_kind":"camera","to_id":"0b9f41a94c905cae","to_name":"Butcher Sportie Carbine"}
+{"from_id":"3616ce90879fe814","from_name":"Bencini Comet NK 135","gearbook_kind":"camera","to_id":"2131b7201d3a4cc8","to_name":"Bencini Comet NK135"}
 {"from_id":"1624d02b55c0bf3a","from_name":"Solida Record","gearbook_kind":"camera","to_id":"2da2723d6fac43e4","to_name":"Franka Solida Record"}
 {"from_id":"e60fb7447da4bf8e","from_name":"Grands magasins du Louvre Pliant-Louvre C.Z.A","gearbook_kind":"camera","to_id":"65d27c2b71356183","to_name":"Grands Magasins du Louvre Pliant-Louvre C.Z A"}
 {"from_id":"a8f4d7e2153d2c4a","from_name":"Grands magasins du Louvre Pliant-Louvre C.Z.B","gearbook_kind":"camera","to_id":"e64c10e2563da3ac","to_name":"Grands Magasins du Louvre Pliant-Louvre C.Z B"}
+{"from_id":"9f20338b1b08e192","from_name":"Panasonic C-D3000ZM","gearbook_kind":"camera","to_id":"f09c397bba2803d0","to_name":"Panasonic C-D3000 ZM"}
 {"from_id":"7c1a98394cc7226b","from_name":"Isola","gearbook_kind":"camera","to_id":"c87881ab65a6a292","to_name":"Agfa Isola"}
 {"from_id":"5ce0b96ec3a4aa5d","from_name":"Selecta m","gearbook_kind":"camera","to_id":"e643740faf294688","to_name":"Agfa Selecta M"}
 {"from_id":"81265d28f6ba734a","from_name":"Super Pontura","gearbook_kind":"camera","to_id":"3fd37ef6bcf1aaab","to_name":"Balda Super Pontura"}
@@ -775,7 +925,8 @@
 {"from_id":"ca4a3759c8e7b24b","from_name":"Kodak Super Six-20","gearbook_kind":"camera","to_id":"4db84f31bbd1a938","to_name":"Kodak Super Kodak Six-20"}
 {"from_id":"ec7e756d9605a746","from_name":"Belfoca","gearbook_kind":"camera","to_id":"1f0176820a02b624","to_name":"Belca Belfoca"}
 {"from_id":"86bcb116aecc3791","from_name":"Tower Press Camera","gearbook_kind":"camera","to_id":"25ed748ab7bdf6d8","to_name":"Sears Tower Press camera"}
-{"from_id":"6be11ff5ddacdc89","from_name":"Electro 35","gearbook_kind":"camera","to_id":"74cc19e3d83749c1","to_name":"Yashica Electro 35"}
+{"from_id":"552800a7646fced6","from_name":"Argus C-2","gearbook_kind":"camera","to_id":"c1b50d07c5b5f344","to_name":"Argus C2"}
+{"from_id":"ccb01e7f10922bf8","from_name":"Bronica Zenzanon 75mm f/2.8 MC","gearbook_kind":"lens","to_id":"630439c6c1f9f833","to_name":"Bronica Zenzanon MC 75mm f/2.8"}
 {"from_id":"97892a25def90b18","from_name":"Canon FL 400 mm f/ 5.6","gearbook_kind":"lens","to_id":"d19acc1878825afa","to_name":"Canon FL 400mm f/4.5"}
 {"from_id":"b4357a7fc480ac85","from_name":"Canon FL 300 mm f/ 2.8 S.S.C. florite","gearbook_kind":"lens","to_id":"513c5f7b3712af41","to_name":"Canon FL 300mm f/2.8 S.S.C. Fluorite"}
 {"from_id":"808f79701ac06d0a","from_name":"Mamiya Mamiya-Sekor C 37mm f/4.5 Fisheye","gearbook_kind":"lens","to_id":"523ce25cc484d60d","to_name":"Mamiya-Sekor C 37mm f/4.5 Fisheye"}
@@ -792,6 +943,7 @@
 {"from_id":"e25c53e1b7a152c3","from_name":"Mamiya Mamiya-Sekor Zoom C 100-200mm f/5.2 W","gearbook_kind":"lens","to_id":"278e223ea7c60878","to_name":"Mamiya-Sekor Zoom C 100-200mm f/5.2 W"}
 {"from_id":"5a61c8cbf0bd075b","from_name":"Mamiya Sekor K/L 127 mm f/ 3.5","gearbook_kind":"lens","to_id":"e4e5da31aa41ddd3","to_name":"Mamiya K/L 127mm f/3.5 L"}
 {"from_id":"f0cb08942cd5bd4c","from_name":"Mamiya Sekor K/L 180 mm f/ 4.5","gearbook_kind":"lens","to_id":"7cef828f4fd2338f","to_name":"Mamiya K/L 180mm f/4.5 L-A"}
+{"from_id":"c0902ac8943f03ef","from_name":"Mamiya-Sekor 55 mm f/ 2.8 C","gearbook_kind":"lens","to_id":"aff9c6f39ae24854","to_name":"Mamiya-Sekor C 55mm f/2.8"}
 {"from_id":"647b23506d116be0","from_name":"Carl Zeiss Planar T* F 110mm f/2","gearbook_kind":"lens","to_id":"5de913b0833dcc6e","to_name":"Hasselblad Zeiss Planar 110mm f/2 F"}
 {"from_id":"495ad006701f3093","from_name":"Carl Zeiss Sonnar C 150 mm f/ 4 T*","gearbook_kind":"lens","to_id":"c37a10444deb6b42","to_name":"Hasselblad Sonnar 150mm f/4 C"}
 {"from_id":"f4524ebf455c65dc","from_name":"Hasselblad Distagon 24mm f/3.5 CF","gearbook_kind":"lens","to_id":"6e3f9f0e57e19970","to_name":"Hasselblad F-Distagon 24mm f/3.5 CF"}
@@ -837,6 +989,7 @@
 {"from_id":"fe3c36bcbac4d5b6","from_name":"Nikon Z MC 105mm f/2.8 VR S","gearbook_kind":"lens","to_id":"0772a48d7d9c5fe4","to_name":"Nikon Nikkor Z MC 105mm f/2.8 VR S"}
 {"from_id":"8963510784d52519","from_name":"Nikon Z DX 50-250mm f/4.5-6.3 VR","gearbook_kind":"lens","to_id":"93eea5a5ea042264","to_name":"Nikon Nikkor Z DX 50-250mm f/4.5-6.3 VR"}
 {"from_id":"805c209c0aae0de8","from_name":"Nikon Z 28mm f/2.8","gearbook_kind":"lens","to_id":"38cc392ad47b270f","to_name":"Nikon Nikkor Z 28mm f/2.8"}
+{"from_id":"ca8e3eda221fbfa7","from_name":"AF-S NIKKOR 200-500mm f/5.6E ED VR","gearbook_kind":"lens","to_id":"8ae1714590aee2e6","to_name":"Nikon AF-S Nikkor 200-500mm f/5.6 E ED VR"}
 {"from_id":"48068e1761054183","from_name":"Nikon Nikkor-H.C 50 mm f / 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50mm f/2 non-Ai"}
 {"from_id":"8fc21679482c26cf","from_name":"Nikon Nikkor 50 mm f/ 2 non-Ai","gearbook_kind":"lens","to_id":"5321da8eb171e5fc","to_name":"Nikon Nikkor-H 50mm f/2 non-Ai"}
 {"from_id":"b1b18c2bee628c88","from_name":"Nikon Micro Nikkor 55 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55mm f/3.5 non-Ai"}
@@ -844,7 +997,7 @@
 {"from_id":"bfbd40805548a811","from_name":"Micro-Nikkor-PC 55 mm f/ 3.5 Auto","gearbook_kind":"lens","to_id":"e8a08860a6c8624f","to_name":"Nikon Micro-Nikkor-P 55mm f/3.5 non-Ai"}
 {"from_id":"20dfc033c996089d","from_name":"Nikon Nikkor-P.C 105 mm f/ 2.5 non-Ai","gearbook_kind":"lens","to_id":"9bae068702fc7eec","to_name":"Nikon Nikkor-P 105mm f/2.5 non-Ai (II)"}
 {"from_id":"f79682d84e4c1732","from_name":"ARSAT-H 50 mm f/ 2","gearbook_kind":"lens","to_id":"6eaa703e0eacf420","to_name":"Helios-81 50mm f/2"}
-{"from_id":"e504112d3ce2a75a","from_name":"ARSAT-H 50 mm f/1.4","gearbook_kind":"lens","to_id":"cafa7d830375a45a","to_name":"Helios-123N 50mm f/1.4 МС"}
+{"from_id":"e504112d3ce2a75a","from_name":"ARSAT-H 50 mm f/1.4","gearbook_kind":"lens","to_id":"085278068f91e185","to_name":"Helios-123N 50mm f/1.4 MC"}
 {"from_id":"9cf6eb8bedfda7db","from_name":"Jupiter-3","gearbook_kind":"lens","to_id":"c95ba73ff0d1ab03","to_name":"Jupiter-3 50mm f/1.5 M39 LTM"}
 {"from_id":"1d6c0583a8155622","from_name":"Jupiter-3 50 mm f/ 1.5","gearbook_kind":"lens","to_id":"c95ba73ff0d1ab03","to_name":"Jupiter-3 50mm f/1.5 M39 LTM"}
 {"from_id":"15b697e2e57727e5","from_name":"Jupiter-12 35 mm f/ 2.8","gearbook_kind":"lens","to_id":"b5049f6c5331a736","to_name":"Jupiter-12 35mm f/2.8 M39 LTM"}
@@ -857,27 +1010,40 @@
 {"from_id":"6d3ff6e07a2187b1","from_name":"Belomo 17 mm f/ 2.8 МС","gearbook_kind":"lens","to_id":"b5007a0fc8e77a7b","to_name":"MC Peleng 17mm f/2.8 A"}
 {"from_id":"af7a08feecab3611","from_name":"Carl Zeiss Distagon T* 25 mm f/ 1.4","gearbook_kind":"lens","to_id":"edbd462952a1894f","to_name":"Zeiss Milvus 25mm f/1.4"}
 {"from_id":"1e4a97f05e32d755","from_name":"Nikon AF-S Nikkor 8-15 mm f/ 3.5-4.6 E ED Fisheye","gearbook_kind":"lens","to_id":"b43a8ee0791e53c4","to_name":"Nikon AF-S Fisheye Nikkor 8-15mm f/3.5-4.5 E ED"}
+{"from_id":"09363c2df7119c59","from_name":"Tokina SD 17-35mm f4 FX IF Aspherical","gearbook_kind":"lens","to_id":"2d3c5e26bd2a6e46","to_name":"Tokina SD 17-35mm f4 Aspherical FX IF"}
 {"from_id":"2bc1b19d0458745d","from_name":"Carl Zeiss Distagon T* 18 mm f/ 2.8","gearbook_kind":"lens","to_id":"3d518536fc00caa7","to_name":"Carl Zeiss Milvus 18mm f/2.8 Distagon T*"}
 {"from_id":"ca3702fe8bf839f4","from_name":"Nikon Nikkor-N.C 24 mm f/ 2.8 non-Ai","gearbook_kind":"lens","to_id":"6acb2a91a6d79065","to_name":"Nikon Nikkor-N 24mm f/2.8 non-Ai"}
 {"from_id":"d1ff250d38bf608c","from_name":"Nikon Nikkor 28 mm f/ 3.5 non-Ai","gearbook_kind":"lens","to_id":"1e1e3ecab16adcfe","to_name":"Nikon Nikkor-H 28mm f/3.5 non-Ai"}
 {"from_id":"cf07ce50e53794f1","from_name":"Carl Zeiss Jena II 28 mm f/ 2.8 MC Macro","gearbook_kind":"lens","to_id":"8ecd87c41606f825","to_name":"Carl Zeiss Jena 28mm f/2.8 MC"}
+{"from_id":"1f46783e00d813f8","from_name":"MC Soligor S/M 28-70mm f/3.9-4.8 Zoom Macro","gearbook_kind":"lens","to_id":"6be0fb5c663d76a3","to_name":"Soligor S/M 28-70mm f/3.9-4.8 MC Zoom+Macro"}
+{"from_id":"7d332f5011a6f2d1","from_name":"Soligor S/M 28-70 mm f/ 3.9-4.8 Zoom+Macro MC","gearbook_kind":"lens","to_id":"6be0fb5c663d76a3","to_name":"Soligor S/M 28-70mm f/3.9-4.8 MC Zoom+Macro"}
 {"from_id":"d099d36dbb51ade9","from_name":"Nikon AF Nikkor 28-80mm F3.3-5.6G","gearbook_kind":"lens","to_id":"5b2cad6cca4c3db5","to_name":"Nikon AF Nikkor 28-80mm f/3.3-5.6 G"}
 {"from_id":"bfec696abf63c4b0","from_name":"Nikon Nikkor-S.C 50 mm f/ 1.4 non-Ai","gearbook_kind":"lens","to_id":"47b22b374b4e560d","to_name":"Nikon Nikkor-S 50mm f/1.4 non-Ai"}
 {"from_id":"65cc670a87a2f2b5","from_name":"Nikon Nikkor 55 mm f/ 1.2 non-Ai","gearbook_kind":"lens","to_id":"881de96e96c1530c","to_name":"Nikon Nikkor-S 55mm f/1.2 non-Ai"}
 {"from_id":"0915a999d89b8c57","from_name":"Zeiss Otus 1.4/55 ZF.2","gearbook_kind":"lens","to_id":"0fdbd1d6bc059fd1","to_name":"Zeiss Otus 55mm f/1.4 Apo Distagon T* ZE/ZF.2"}
 {"from_id":"a50d9fd3dcff8171","from_name":"Nikon AF Nikkor 70-300 mm f/ 4.5-5.6 G","gearbook_kind":"lens","to_id":"debf5b99b953006c","to_name":"Nikon AF Nikkor 70-300mm f/4-5.6 G"}
 {"from_id":"ab44923a149a395e","from_name":"Nikon Zoom-Nikkor 70-210 mm f/4.5-5.6 Ai-S","gearbook_kind":"lens","to_id":"2bcf39043e340bb5","to_name":"Nikon Nikkor 70-210mm f/4.5-5.6 Ai-S"}
+{"from_id":"3b541839851e3d38","from_name":"Sigma APO 120-300 mm F 2.8 EX DG OS HSM","gearbook_kind":"lens","to_id":"5baf8e7bd832e8de","to_name":"Sigma DG APO 120-300mm f/2.8 EX OS HSM"}
 {"from_id":"59ab2867d0386723","from_name":"Carl Zeiss Jens MC Flektogon 20 mm f/ 2.8","gearbook_kind":"lens","to_id":"2ac3c16738ead9bb","to_name":"Carl Zeiss Jena Flektogon 20mm f/2.8"}
 {"from_id":"8ab8d2e8b2b7bfb0","from_name":"Carl Zeiss Jena Q1 Flektogon 25 mm f/ 4","gearbook_kind":"lens","to_id":"16f0af29f9c77f3d","to_name":"Carl Zeiss Jena Flektogon 25mm f/4"}
+{"from_id":"dff4f48399e634dc","from_name":"Beroflex Auto MC 28 mm f/ 2.8","gearbook_kind":"lens","to_id":"088d1de8e5baface","to_name":"Beroflex 28mm f/2.8 Auto MC"}
+{"from_id":"1d8683ce8673a730","from_name":"35mm f/2.8 Revuenon-Special","gearbook_kind":"lens","to_id":"b21bd625e5873285","to_name":"Revuenon Special 35mm f/2.8"}
 {"from_id":"6da286a34f1fd474","from_name":"Carl Zeiss Jena DDR Flektogon MC 35/2.4","gearbook_kind":"lens","to_id":"17e8226d2038edfd","to_name":"Carl Zeiss Jena Flektogon 35mm f/2.4"}
+{"from_id":"5b1ae4ce7c73d26e","from_name":"Exaktar 35mm F2.8 Auto","gearbook_kind":"lens","to_id":"d52629bce451cbfd","to_name":"Exaktar 35mm f/2.8 Auto"}
 {"from_id":"02cadad5c5d3f0ba","from_name":"MC Carl Zeiss Jena Pancolar 50 mm f/ 1.8","gearbook_kind":"lens","to_id":"5012e5dd87f192d6","to_name":"Carl Zeiss Jena Pancolar 50mm f/1.8"}
 {"from_id":"eaa1ffeda235a6ac","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 3.5","gearbook_kind":"lens","to_id":"dc17a9fd1af459ea","to_name":"Carl Zeiss Jena Tessar 50mm f/3.5"}
+{"from_id":"4fb7e8013be6567d","from_name":"Auto Rikenon 55 mm f/ 1.4","gearbook_kind":"lens","to_id":"567eb07c7433b49c","to_name":"Rikenon 55mm f/1.4 Auto"}
 {"from_id":"e648220937aa4d23","from_name":"Carl Zeiss Jena Pancolar (Prakticar) 80 mm f/ 1.8 MC","gearbook_kind":"lens","to_id":"ca27d4009d46c8b5","to_name":"Carl Zeiss Jena Pancolar 80mm f/1.8"}
 {"from_id":"f3a0a0b054545167","from_name":"Carl Zeiss Jena Tessar 80 mm f/ 2.8 T","gearbook_kind":"lens","to_id":"0af44e658c2dba4a","to_name":"Carl Zeiss Jena Tessar 80mm f/2.8"}
+{"from_id":"1ab0d02ece61327c","from_name":"Auto Rikenon 135 mm f / 2.8","gearbook_kind":"lens","to_id":"05ed041ea617943d","to_name":"Rikenon 135mm f/2.8 Auto"}
 {"from_id":"d55a561b709df507","from_name":"aus Jena 135 mm f/ 3.5","gearbook_kind":"lens","to_id":"4b095ec9994b684d","to_name":"Carl Zeiss Jena Sonnar 135mm f/3.5"}
+{"from_id":"11833b56c4199307","from_name":"Tokina Tele-Auto 135 mm f/ 3.5","gearbook_kind":"lens","to_id":"c83180ffa4f1ad9a","to_name":"Tokina 135mm f/3.5 Tele-Auto"}
+{"from_id":"3641534501ffed16","from_name":"Accura Supertel TC 135 mm f/ 2.8","gearbook_kind":"lens","to_id":"6e2b85d4c8aad1eb","to_name":"Accura 135mm f/2.8 Supertel Tc"}
+{"from_id":"fdf586fede3669b9","from_name":"135mm f/2.8 Revuenon-Special","gearbook_kind":"lens","to_id":"c02a4cc5ab3da638","to_name":"Revuenon 135mm f/2.8 Special"}
 {"from_id":"77dc53f8edc2fb0c","from_name":"ЗM-6A 500 mm f/ 6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500mm f/6.3"}
 {"from_id":"45372fdedde8db1d","from_name":"ZM-6A 500mm f/6.3","gearbook_kind":"lens","to_id":"867f87b7346d03e2","to_name":"3M-6A 500mm f/6.3"}
 {"from_id":"dd3b99b1eb20816b","from_name":"Pentax-A 24-50 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"64017ce857e7d005","to_name":"SMC Pentax-A 24-50mm f/4"}
+{"from_id":"19c99b748b29d57e","from_name":"TOU / Five Star MC Auto 28mm f/ 2.8","gearbook_kind":"lens","to_id":"6de7897df9c1979c","to_name":"TOU / Five Star 28mm f/2.8 MC Auto"}
 {"from_id":"76b672b84e8b9cd5","from_name":"Pentax-A 28-80 mm f/ 3.5-4.5","gearbook_kind":"lens","to_id":"90cf8239a13e9d68","to_name":"SMC Pentax-A 28-80mm f/3.5-4.5"}
 {"from_id":"1ca9db3ed5bc4c3d","from_name":"Pentax-A 28-135 mm f/ 4 SMC","gearbook_kind":"lens","to_id":"44a0125c090b5672","to_name":"SMC Pentax-A 28-135mm f/4"}
 {"from_id":"dd8ad1ff5b555f9d","from_name":"Pentax-A Zoom 35-70 mm f/ 4.0 SMC","gearbook_kind":"lens","to_id":"bb6689fa3cacaa4b","to_name":"SMC Pentax-A 35-70mm f/4"}
@@ -895,6 +1061,8 @@
 {"from_id":"bedf03acc7f9ee24","from_name":"Olympus OM-System H-Zuiko Auto-W 24 mm f/ 2.8","gearbook_kind":"lens","to_id":"1f45ec0b1cdd95df","to_name":"Olympus OM-System Zuiko MC Auto-W 24mm f/2.8"}
 {"from_id":"27d327f178a23e49","from_name":"OM-System Zuiko 50mm f/1.8 Auto-S","gearbook_kind":"lens","to_id":"8e14f9a6840a16a5","to_name":"Olympus OM-System Zuiko Auto-S 50mm f/1.8"}
 {"from_id":"5fe895ed7372cc61","from_name":"Olympus G.Zuiko 50 mm f/ 1.4 Auto-S","gearbook_kind":"lens","to_id":"0adf990e98569182","to_name":"Olympus OM-System Zuiko Auto-S 50mm f/1.4"}
+{"from_id":"2231afe0a3b0e135","from_name":"Minolta Rokkor-QF 50 mm f/ 3.5 MC Macro","gearbook_kind":"lens","to_id":"f2b86a309fd3b153","to_name":"Minolta MC Macro Rokkor-QF 50mm f/3.5"}
+{"from_id":"7d7e3c07ffc73cb8","from_name":"Vivitar Auto Telephoto 135 mm f/ 2.8","gearbook_kind":"lens","to_id":"f747052831862621","to_name":"Vivitar 135mm f/2.8 Auto Telephoto"}
 {"from_id":"e9fd786a6e107ddc","from_name":"Carl Zeiss Jena DDR Tessar 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
 {"from_id":"d2142d38b8476ecc","from_name":"Carl Zeiss Jena Tessar 50 mm f/ 2.8 semi-auto","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}
 {"from_id":"cc92d294cb4a57e4","from_name":"Carl Zeiss Jena Tessar T 50 mm f/ 2.8","gearbook_kind":"lens","to_id":"4ec7e929c2d1589a","to_name":"Carl Zeiss Jena Tessar 50mm f/2.8"}

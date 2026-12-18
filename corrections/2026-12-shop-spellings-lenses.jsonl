@@ -1,6 +1,6 @@
-{"name":"Canon Zoom FD 100-300mm f/5.6","kind":"lens","aliases":["Canon FD 100-300mm"],"note":"shop-inventory spelling: aperture omitted"}
-{"name":"Goerz Apochromat Artar 420mm f/9.5","kind":"lens","aliases":["Goerz Apochromat Artar 16-inch f/9.5","Goerz Apochromat Artar 16\" f/9.5"],"note":"shop-inventory spelling: inch focal for the 420mm"}
-{"name":"Ilex Oscillo-Paragon 75mm f/1.9","kind":"lens","aliases":["Oscillo Paragon Ilex 75mm f/1.9","Ilex Oscillo-Paragon 3 Inch f/1.9"],"note":"shop-inventory spelling: maker first, inch focal"}
-{"name":"Nikon Series E 28mm f/2.8 (I)","kind":"lens","aliases":["Nikon Nikkor Series E 28mm f/2.8"],"note":"shop-inventory spelling: Nikkor inserted into the Series E name"}
-{"name":"Olympus Om Zuiko AUTO-MACRO 50mm f/3.5","kind":"lens","aliases":["Olympus 50mm f/3.5"],"note":"shop-inventory spelling: line name omitted"}
-{"name":"Sears MC 80-200mm f/4 mod. no. 202. 737030","kind":"lens","aliases":["Sears 80-200mm f/4","Sears Auto Zoom 80-200mm f/4.0 Multi Coated"],"note":"shop-inventory spelling: model number dropped, coating phrase spelled out"}
+{"name":"Goerz Apochromat Artar 420mm f/9.5","kind":"lens","aliases":["Goerz Apochromat Artar 16-inch f/9.5","Goerz Apochromat Artar 16\" f/9.5"],"note":"inch focal for the 420mm"}
+{"name":"Ilex Oscillo-Paragon 75mm f/1.9","kind":"lens","aliases":["Oscillo Paragon Ilex 75mm f/1.9","Oscillo Paragon Ilex 3 Inch f/1.9","Ilex Oscillo-Paragon 3 Inch f/1.9"],"note":"maker order and inch focal"}
+{"name":"Nikon Series E 28mm f/2.8 (I)","kind":"lens","aliases":["Nikon Nikkor Series E 28mm f/2.8"],"note":"Nikkor inserted into the Series E name"}
+{"name":"Sears MC 80-200mm f/4 mod. no. 202. 737030","kind":"lens","aliases":["Sears 80-200mm f/4","Sears Auto Zoom 80-200mm f/4.0 Multi Coated"],"note":"catalog number dropped, coating spelled out"}
+{"name":"Mamiya L 75mm f/4.5 S/L Shift","kind":"lens","aliases":["Mamiya 75mm f/4.5 L"],"note":"short shift-lens spelling"}
+{"name":"Canon Zoom FD 100-300mm f/5.6","kind":"lens","aliases":["Canon FD 100-300mm f/5.6"],"note":"Zoom omitted"}

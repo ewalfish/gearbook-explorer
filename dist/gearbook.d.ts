@@ -53,6 +53,8 @@ export interface MatchEntry {
     title: string;
     /** normalized title (matcher normalization — see match.ts) */
     norm: string;
+    /** manufacturer from row.data.manufacturer (if present) */
+    manufacturer?: string;
     aliases: string[];
     /** normalized aliases, precomputed at build time */
     aliasNorms: string[];

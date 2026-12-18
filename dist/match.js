@@ -319,6 +319,71 @@ function marketSplits(query) {
     out.delete(query);
     return [...out];
 }
+// Known lens-maker equivalence groups — Leica≡Leitz, Nikon≡Nikkor,
+// Pentax≡Takumar≡Asahi… Two DIFFERENT groups in the query vs the candidate
+// entry (title + manufacturer) is a hard maker conflict: a Nikon lens must
+// NEVER auto-link to Kiron, Oshiro, Pentacon, Sears, Sun, Mitsuki, or
+// TTArtisan just because focal+aperture match.
+//
+// In addition to the curated equivalence groups below, any manufacturer token
+// on the candidate entry itself is also checked: if the query names a known
+// lens maker (from LENS_MAKER_GROUP) and the candidate has a DIFFERENT
+// manufacturer that doesn't appear in the query (and isn't in the same group),
+// it's a maker conflict. This closes the long tail of 298 lens brands (Mitsuki,
+// Mitakon, Revuenon, Presenta, etc.) without hand-listing all 298.
+const LENS_MAKER_GROUPS = [
+    ['canon'], ['nikon', 'nikkor'], ['minolta', 'rokkor', 'chiyoko'],
+    ['pentax', 'takumar', 'asahi'], ['olympus', 'zuiko', 'om'], ['yashica', 'yashinon'],
+    ['konica', 'hexanon'], ['vivitar', 'komine', 'kino', 'kiron'], // Vivitar OEMs (Komine/Kino) appear together in seller titles
+    ['tamron'], ['tokina'], ['sigma'],
+    ['soligor'], ['osawa'], ['chinon', 'chinar'], ['ricoh', 'rikenon'],
+    ['fuji', 'fujica', 'fujinon', 'fujifilm'], ['leica', 'leitz'], ['zeiss', 'opton', 'jena'],
+    ['voigtlander'], ['mamiya', 'sekor'], ['topcon', 'topcor'], ['promaster'],
+    ['quantaray'], ['hanimex'], ['makinon'], ['albinar'], ['cosina', 'cosinon'],
+    ['samyang', 'rokinon', 'walimex', 'bower'], ['kalimar'], ['sears'], ['sun'],
+    ['pentacon', 'meyer'], ['oshiro'], ['panagor'], ['promura'], ['ttartisan'], ['7artisans'],
+    ['meike'], ['laowa'], ['zenitar', 'kmz', 'jupiter', 'helios', 'industar', 'mir', 'tair'],
+    ['miranda'], ['spiratone'], ['jcpenney'], ['dejur'], ['elicar'], ['kilfitt'], ['enna'],
+    ['schneider', 'kreuznach', 'kodak'], ['rodenstock'], ['angenieux'], ['kern'], ['wollensak'],
+    ['goerz'], ['ilex'], ['cooke', 'taylor', 'hobson'], ['steinheil'], ['isco'], ['komura', 'sankyo'],
+    ['lentar'], ['toyoview', 'toyo'], ['atlas'], ['berthiot'], ['mitsuki'], ['mitakon'],
+    ['revue', 'revuenon'], ['porst'], ['beroflex'], ['carenar', 'carena'], ['sakar'],
+    ['phoenix'], ['hoya'], ['presenta'], ['petri'], ['hasselblad'], ['bronica', 'zenzanon'],
+    ['rollei'], ['exakta'], ['kowa'], ['sinar'], ['calumet', 'caltar'], ['sony'], ['panasonic', 'lumix'],
+    ['zuiho', 'honor'],
+];
+// Note: Vivitar vs Kiron/Komine — a Vivitar query shouldn't auto-link a Kiron
+// record when the query didn't mention Kiron, and vice versa! Keep Kiron/Komine
+// distinct from Vivitar unless the query mentions BOTH (e.g. "Kiron Vivitar").
+const LENS_MAKER_GROUP = new Map();
+LENS_MAKER_GROUPS.forEach((g, i) => g.forEach((t) => LENS_MAKER_GROUP.set(t, i)));
+// Override: Kiron/Kino and Komine get their own groups so "Vivitar 28/2.8" ≠ "Kiron 28/2.8",
+// while "Kiron Vivitar Series 1" contains BOTH groups so it overlaps either!
+const NEXT_G = LENS_MAKER_GROUPS.length;
+LENS_MAKER_GROUP.set('kiron', NEXT_G);
+LENS_MAKER_GROUP.set('kino', NEXT_G);
+LENS_MAKER_GROUP.set('komine', NEXT_G + 1);
+LENS_MAKER_GROUP.set('kodak', NEXT_G + 2);
+function lensMakerConflict(rawQuery, entry) {
+    const qToks = tokens(rawQuery);
+    const cTitleToks = tokens(entry.title);
+    const cMfrToks = entry.manufacturer ? tokens(entry.manufacturer) : [];
+    const cAllToks = [...cTitleToks, ...cMfrToks];
+    const qGroups = new Set(qToks.filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)));
+    const cGroups = new Set(cAllToks.filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)));
+    if (qGroups.size > 0 && cGroups.size > 0 && ![...qGroups].some((g) => cGroups.has(g)))
+        return true;
+    // Long-tail guard: query names a known maker, candidate has a manufacturer
+    // whose primary token is NOT in the query and NOT in LENS_MAKER_GROUP (e.g.
+    // "Kalimar 28mm f/2.8 MC" vs candidate manufacturer "Mitsuki" or "Access").
+    if (qGroups.size > 0 && cGroups.size === 0 && cMfrToks.length > 0) {
+        const qSet = new Set(qToks);
+        const mfrShared = cMfrToks.some((t) => t.length >= 3 && qSet.has(t));
+        if (!mfrShared)
+            return true;
+    }
+    return false;
+}
 export function matchOne(query, catalog, kind, policy, depth = 0) {
     const { weights: w, auto: AUTO_T, review: REVIEW_T } = resolvePolicy(policy);
     // For cameras, also try US/EU/marketing-name aliases + glued-suffix spacing
@@ -357,11 +422,15 @@ export function matchOne(query, catalog, kind, policy, depth = 0) {
         if (band[0] && band[0] !== scored[0])
             scored = [band[0], ...scored.filter((c) => c !== band[0])];
     }
-    // RF/SLR + generation qualifier conflict: cap conflicting candidates below
-    // the review band so no downstream confidence path can promote them.
-    for (const c of scored)
+    // RF/SLR + generation qualifier conflict AND lens cross-maker conflict: cap
+    // conflicting candidates below the review band so no downstream confidence
+    // path can promote them.
+    for (const c of scored) {
         if (qualConflict(query, c.entry.title))
             c.s = Math.min(c.s, 0.4);
+        if (kind === 'lens' && lensMakerConflict(query, c.entry))
+            c.s = Math.min(c.s, 0.4);
+    }
     scored.sort((a, b) => b.s - a.s);
     let best = scored[0] ?? null;
     // same-core override: brand + all model-distinguishing tokens are identical, so
@@ -369,7 +438,9 @@ export function matchOne(query, catalog, kind, policy, depth = 0) {
     // Polaroid "Land", a duplicated brand word) drags the weighted score below AUTO.
     // sameCore across ALL variants — the original may carry a doubled brand or
     // cruft that a variant already cleaned ("Minolta Minolta-35 Model II")
-    const core = scored.filter((c) => !qualConflict(query, c.entry.title) && queries.some((q) => sameCore(q, c.entry.title)));
+    const core = scored.filter((c) => !qualConflict(query, c.entry.title)
+        && !(kind === 'lens' && lensMakerConflict(query, c.entry))
+        && queries.some((q) => sameCore(q, c.entry.title)));
     if (core.length) {
         core.sort((a, b) => b.s - a.s);
         core[0].s = Math.max(core[0].s, AUTO_T);
@@ -407,6 +478,8 @@ export function matchOne(query, catalog, kind, policy, depth = 0) {
             // exists precisely to promote low-raw-score family matches
             if (qualConflict(query, c.entry.title))
                 return false;
+            if (lensMakerConflict(query, c.entry))
+                return false;
             // a trailing "V" on a lens title is a vintage/version marker, not a
             // numeral — normalize romanizes it to a phantom "5" that would block
             // the family match ("Trioplan 50 mm f/ 2.9 V")
@@ -414,8 +487,8 @@ export function matchOne(query, catalog, kind, policy, depth = 0) {
                 return false;
             const cCore = tokens(c.entry.title).filter((t) => !/^\d/.test(t) && t.length > 1);
             const brandShared = cCore.some((t) => qCore.has(t) && !GENERIC.has(t));
-            const qGroups = new Set([...qCore].filter((t) => MAKERS.has(t)).map((t) => MAKER_GROUP.get(t)));
-            const cGroups = new Set(cCore.filter((t) => MAKERS.has(t)).map((t) => MAKER_GROUP.get(t)));
+            const qGroups = new Set([...qCore].filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)));
+            const cGroups = new Set(cCore.filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)));
             const makerConflict = qGroups.size > 0 && cGroups.size > 0 && ![...qGroups].some((g) => cGroups.has(g));
             const typeConflict = cCore.some((t) => TYPE.test(t) && !qCore.has(t)) || [...qCore].some((t) => TYPE.test(t) && !cCore.includes(t));
             return brandShared && !makerConflict && !typeConflict;
@@ -454,7 +527,9 @@ export function matchOne(query, catalog, kind, policy, depth = 0) {
     // Canonet rename (v3.25.0), the record's superseded old title normalized to
     // a plain-name alias and this promotion pushed the capped record to AUTO
     // ("Canonet QL17" auto-linked "Canon New Canonet QL 17").
-    const aliasExact = scored.filter((c) => !qualConflict(query, c.entry.title) && c.entry.aliases.some((a) => qns.has(normalize(a))));
+    const aliasExact = scored.filter((c) => !qualConflict(query, c.entry.title)
+        && !(kind === 'lens' && lensMakerConflict(query, c.entry))
+        && c.entry.aliases.some((a) => qns.has(normalize(a))));
     if (aliasExact.length === 1) {
         aliasExact[0].s = Math.max(aliasExact[0].s, AUTO_T);
         if (!best || aliasExact[0].s >= best.s)
