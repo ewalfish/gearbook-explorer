@@ -15,10 +15,10 @@ package is the product.
 
 ```bash
 # Pin an exact tag (deterministic):
-npm install github:ewalfish/gearbook-explorer#v6.0.0
+npm install github:ewalfish/gearbook-explorer#v6.1.0
 
 # …or float within the major (data refreshes arrive without a bump):
-npm install github:ewalfish/gearbook-explorer#semver:^6.0.0
+npm install github:ewalfish/gearbook-explorer#semver:^6.1.0
 ```
 
 Never track `main` — releases exist only as tags (see
