@@ -21,7 +21,7 @@
 {"name":"Tekinha","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'simple plastic frame-finder'. Was body_type=compact; finder type specified."}
 {"name":"Tele-Ektralite 600 Camera","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'LED in the viewfinder indicate if there's enough light'. Was body_type=compact; viewfinder confirmed."}
 {"name":"Traveler","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'reverse Galilean zoom viewfinder/finder'. Was body_type=compact; finder type explicitly named."}
-{"name":"Vitoret 110 EL","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'shifting switch to open and close the metal cover of lens and viewfinder'. Was body_type=compact; viewfinder confirmed."}
+{"name":"Voigtlander Vitoret 110 EL","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'shifting switch to open and close the metal cover of lens and viewfinder'. Was body_type=compact; viewfinder confirmed."}
 {"name":"Vivitar PS:135","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'Viewfinder: eye level'. Was body_type=compact; finder placement specified."}
 {"name":"Vivitar Big View BV35","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'large viewfinder'. Was body_type=compact; viewfinder confirmed as feature."}
 {"name":"Vivitar TW 35","kind":"camera","set":{"body_type":"viewfinder"},"note":"camera-wiki: 'viewfinder is adapted according to which lens is selected'. Was body_type=compact; viewfinder confirmed."}

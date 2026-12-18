@@ -15,10 +15,10 @@ package is the product.
 
 ```bash
 # Pin an exact tag (deterministic):
-npm install github:ewalfish/gearbook-explorer#v5.3.0
+npm install github:ewalfish/gearbook-explorer#v6.0.0
 
 # …or float within the major (data refreshes arrive without a bump):
-npm install github:ewalfish/gearbook-explorer#semver:^5.0.0
+npm install github:ewalfish/gearbook-explorer#semver:^6.0.0
 ```
 
 Never track `main` — releases exist only as tags (see
@@ -32,7 +32,7 @@ compiles from source on your machine.
   subpath (`gearbook/data/cameras.jsonl` etc.): camera records, lens records,
   an alias table (every string that should resolve to a record), and redirects
   (merged-away ids → the surviving record, so stale links never rot). Current
-  scale is roughly 17k cameras, 5k lenses, 65k aliases — `npm run validate`
+  scale is roughly 18k cameras, 5k lenses, 80k aliases — `npm run validate`
   prints the exact counts for the copy you installed.
 - **Two engines** — interactive typeahead and batch matching (below).
 - **Derivation helpers** — names, redirects, match explanations, buyer hazards.
@@ -98,10 +98,10 @@ explain(matchResult)            // why did that match?
 These work because aliases are not one thing: each alias row carries a `via`
 field saying which kind it is — a genuine alternative name, a maker-dropped
 shorthand, a machine-generated punctuation variant, a maker prepended to a
-name that never carried one, a corrections-overlay entry, another market's
-name, or a superseded former name. The full vocabulary ships as `ALIAS_VIA`;
-`names()` is the reference reading of it (a person's "also known as" list
-should never contain spelling variants).
+name that never carried one, a lens front ring's engraved wording (`ring`), a
+corrections-overlay entry, another market's name, or a superseded former name.
+The full vocabulary ships as `ALIAS_VIA`; `names()` is the reference reading of
+it (a person's "also known as" list should never contain spelling variants).
 
 ## Hazards — derivation, not assertion
 

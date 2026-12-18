@@ -2,7 +2,7 @@
 {"name":"Sanderson Hand Camera","kind":"camera","set":{"medium":"plate"},"note":"view camera with plate format frame sizes."}
 {"name":"Rochester Optical Tele-photo Poco","kind":"camera","set":{"medium":"plate"},"note":"view camera, frame_size 127×178 mm indicates glass plate format."}
 {"name":"Auto Graflex","kind":"camera","set":{"medium":"plate"},"note":"SLR with plate format frame_size 3.25×4.25 in."}
-{"name":"Auto Press Minolta","kind":"camera","set":{"medium":"plate"},"note":"press camera with frame_size 6.5×9 cm indicates plate format."}
+{"name":"Minolta Auto-Press","kind":"camera","set":{"medium":"plate"},"note":"press camera with frame_size 6.5×9 cm indicates plate format."}
 {"name":"Balcar Instant 4 portrait camera","kind":"camera","set":{"medium":"instant","format":"Polaroid pack film (100)"},"note":"camera-wiki states it takes instant pack film sheets (Polaroid pack film)."}
 {"name":"Citoskop","kind":"camera","set":{"format":"plate"},"note":"camera-wiki describes as stereo plate camera, not roll film. frame_size 4×4 cm is plate format."}
 {"name":"Convex Reflex","kind":"camera","set":{"format":"plate"},"note":"frame_size 6.5×9 cm is plate format, not 35mm film."}
@@ -16,7 +16,7 @@
 {"name":"Ernemann Ernoflex Model I","kind":"camera","set":{"format":"plate"},"note":"frame_size 6.5×9 cm is plate format, not 35mm."}
 {"name":"Ernemann Heag III Stereo","kind":"camera","set":{"medium":"plate"},"note":"stereo camera with frame_size 58×85 mm indicates plate format."}
 {"name":"Fiduca","kind":"camera","set":{"medium":"plate"},"note":"folder with frame_size 6.5×9 cm indicates plate format."}
-{"name":"Folding Block-System","kind":"camera","set":{"medium":"plate"},"note":"view camera with frame_size 13×18 cm indicates plate format."}
+{"name":"Gaumont Folding Block-System","kind":"camera","set":{"medium":"plate"},"note":"view camera with frame_size 13×18 cm indicates plate format."}
 {"name":"Folding Cyclone","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1890, plate format."}
 {"name":"La Francia","kind":"camera","set":{"medium":"plate"},"note":"folder with multiple plate frame sizes listed (9×12 cm, 4.5×10.7 cm, etc.)."}
 {"name":"Foldette","kind":"camera","set":{"medium":"plate"},"note":"detective camera with frame_size 9×12 cm indicates plate format."}
@@ -32,7 +32,7 @@
 {"name":"Hayatori Renshūyō","kind":"camera","set":{"medium":"plate"},"note":"box camera with frame_size 4×5 cm indicates plate format."}
 {"name":"Hippographe","kind":"camera","set":{"medium":"plate"},"note":"detective camera with focal-plane shutter, plate format."}
 {"name":"Idea (metal)","kind":"camera","set":{"medium":"plate"},"note":"view camera with frame_size 6.5×9 cm indicates plate format."}
-{"name":"Idea A","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1920-1923, plate format."}
+{"name":"Konica Idea A","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1920-1923, plate format."}
 {"name":"Idea B","kind":"camera","set":{"medium":"plate"},"note":"folder from 1909-1923, plate format."}
 {"name":"Idea No.1","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1923, plate format."}
 {"name":"Idea Spring","kind":"camera","set":{"medium":"plate"},"note":"view camera from 1926, plate format."}
@@ -59,7 +59,7 @@
 {"name":"Polaroid CR-9","kind":"camera","set":{"medium":"instant"},"note":"uses Polaroid pack film (100), which is instant film medium."}
 {"name":"Polaroid izone200","kind":"camera","set":{"format":"other"},"note":"izone200 is a variant using I-Zone miniature instant film, not 35mm."}
 {"name":"Presto (Koopman)","kind":"camera","set":{"medium":"plate"},"note":"subminiature camera from 1895, plate format."}
-{"name":"Reflex-Ango","kind":"camera","set":{"format":"plate"},"note":"frame_size 9×12 cm is plate format, not 35mm."}
+{"name":"Goerz Reflex Ango","kind":"camera","set":{"format":"plate"},"note":"frame_size 9×12 cm is plate format, not 35mm."}
 {"name":"Reflex-Jagd-Ango","kind":"camera","set":{"format":"plate"},"note":"frame_size 9×12 cm is plate format, not 35mm."}
 {"name":"Rubyette","kind":"camera","set":{"format":"plate"},"note":"frame_size 6.5×9 cm is plate format, not 35mm."}
 {"name":"Taishō-shiki","kind":"camera","set":{"medium":"plate"},"note":"folder with frame_size 4×5 cm indicates plate format."}

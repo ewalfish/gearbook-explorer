@@ -30,8 +30,18 @@ export type Market = (typeof MARKETS)[number]
  * seller types the maker because it is engraved on the camera. Unlike
  * shorthand, it is a name a person genuinely says, so it counts as spoken
  * (names.ts HUMAN_VIA).
+ *
+ * `ring` (schema 1.1.0, 2026-12-17) is the wording ENGRAVED ON A LENS FRONT
+ * RING, where it differs from the catalogue name by wording rather than by
+ * numbers: the maker in front ("Asahi", "Asahi Pentax"), "Auto", "Lens" /
+ * "Zoom Lens", a coating word placed first ("RMC"), a series word
+ * ("Zoom+Macro", "AR"), and the ring's own numeral habit (`1:2.8`, `f=105mm`,
+ * `1:1.8/55`). The catalogue names a lens by its optical facts
+ * ("Rikenon P 50mm f/1.7"); a ring is read as "1:1.7 50mm". It is a SEARCH
+ * key, not a name to display in an "also known as" list, so it is not spoken
+ * (names.ts HUMAN_VIA).
  */
-export const ALIAS_VIA = ['name', 'market', 'superseded', 'shorthand', 'punctuation', 'correction', 'maker'] as const
+export const ALIAS_VIA = ['name', 'market', 'superseded', 'shorthand', 'punctuation', 'correction', 'maker', 'ring'] as const
 export type AliasVia = (typeof ALIAS_VIA)[number]
 
 export const CONFIDENCE = ['high', 'medium', 'low'] as const
@@ -397,10 +407,10 @@ export const ASSET_CONTRACT = 1
  * Every value this has ever held is listed, dated, in schema/CHANGELOG.md, and
  * a test fails if this one is not.
  */
-export const SCHEMA_VERSION = '1.0.0'
+export const SCHEMA_VERSION = '1.1.0'
 
 /** Release date of SCHEMA_VERSION, ISO 8601. Must match its CHANGELOG entry. */
-export const SCHEMA_RELEASED = '2026-08-14'
+export const SCHEMA_RELEASED = '2026-12-17'
 
 /** Where the published schema is served. The `$id` of the generated document. */
 export const SCHEMA_BASE_URL = 'https://ewalfish.github.io/gearbook-explorer/schema'
@@ -818,7 +828,10 @@ export function buildAssetSchema() {
               'name (the record name) · market (a name it was genuinely sold under) · maker (the maker ' +
               'prepended — 15% of cameras are made by a company their name never mentions) · shorthand ' +
               '(a leading maker dropped) · superseded (a former name) · correction (hand-added) · ' +
-              'punctuation (a spelling key like "MjuII" — a SEARCH key, never another name for the camera).',
+              'punctuation (a spelling key like "MjuII" — a SEARCH key, never another name for the camera) · ' +
+              'ring (a lens front ring\'s engraved wording — the maker in front, "Auto", "Lens"/"Zoom Lens", ' +
+              'a coating word first, a series word, and the ring\'s own numeral habit like "1:1.7 50mm" — ' +
+              'a SEARCH key, not another name for the lens).',
           },
           market: {
             enum: [...MARKETS],
