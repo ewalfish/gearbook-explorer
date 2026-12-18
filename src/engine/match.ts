@@ -475,12 +475,6 @@ export function matchOne(
   if (kind === 'lens' && scored.length) {
     const TYPE = /macro|micro|fisheye|soft|shift|tilt|mirror|reflex|zoom/i
     const GENERIC = new Set(['auto', 'mc', 'smc', 'zoom', 'macro', 'micro', 'tele', 'wide', 'af', 'mf', 'ed', 'if', 'os', 'vr', 'is', 'dg', 'di', 'hsm', 'usm', 'ii', 'iii', 'iv', 'new', 'super', 'pro', 'lens', 'compact', 'close', 'focus', 'focusing', 'multi', 'coated'])
-    // maker tokens grouped by EQUIVALENCE — Leica≡Leitz, Nikon≡Nikkor,
-    // Pentax≡Takumar≡Asahi… a conflict exists only between different GROUPS.
-    const MAKER_GROUPS = [['canon'], ['nikon', 'nikkor'], ['minolta', 'rokkor'], ['pentax', 'takumar', 'asahi'], ['olympus', 'zuiko'], ['yashica'], ['konica', 'hexanon'], ['vivitar'], ['tamron'], ['tokina'], ['sigma'], ['soligor'], ['kiron'], ['osawa'], ['chinon'], ['chinar'], ['ricoh'], ['fuji', 'fujica', 'fujinon', 'fujifilm'], ['leica', 'leitz'], ['zeiss'], ['voigtlander'], ['mamiya', 'sekor'], ['topcon', 'topcor'], ['promaster'], ['quantaray'], ['hanimex'], ['makinon'], ['albinar'], ['cosina'], ['samyang'], ['rokinon'], ['kalimar'], ['komine']]
-    const MAKER_GROUP = new Map<string, number>()
-    MAKER_GROUPS.forEach((g, i) => g.forEach((t) => MAKER_GROUP.set(t, i)))
-    const MAKERS = new Set(MAKER_GROUP.keys())
     // number-sets from the original query AND every variant — an inference
     // variant ("Helios 58/2" → "Helios-44 58/2") legitimately ADDS the model
     // number, and the confident rule must see it
