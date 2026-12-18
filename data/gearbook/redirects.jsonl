@@ -82,6 +82,7 @@
 {"from_id":"b53d608af73e4f1e","from_name":"Asahi Pentax 6×7 with grip","gearbook_kind":"camera","to_id":"480a2cc943fcd0d4","to_name":"Pentax 6x7"}
 {"from_id":"9ed3e6f1a0d0fb81","from_name":"Pentax ZX-L","gearbook_kind":"camera","to_id":"a637a34f3d3ebc9f","to_name":"Pentax MZ-6"}
 {"from_id":"69908b4abff26305","from_name":"Pentax MZ-6/ZX-L","gearbook_kind":"camera","to_id":"a637a34f3d3ebc9f","to_name":"Pentax MZ-6"}
+{"from_id":"0974919df4f47bc6","from_name":"Panasonic Lumix DMC-TZ6","gearbook_kind":"camera","to_id":"54a374b9858466d5","to_name":"Panasonic Lumix DMC-ZS1"}
 {"from_id":"6c77a198db03a4eb","from_name":"Kine Exakta (1936–1948)","gearbook_kind":"camera","to_id":"7eafba060b04fd0c","to_name":"Ihagee Kine Exakta"}
 {"from_id":"5ef0777748a745aa","from_name":"Sony α NEX-5","gearbook_kind":"camera","to_id":"25c7d2cadb01f858","to_name":"Sony Alpha NEX-5"}
 {"from_id":"5da34298aec08a7d","from_name":"Sony NEX-6","gearbook_kind":"camera","to_id":"9ba20b75680f7252","to_name":"Sony Alpha NEX-6"}
@@ -361,7 +362,6 @@
 {"from_id":"ce67c7c8561270f4","from_name":"Olympus Mju-II zoom 80 Deluxe Edition","gearbook_kind":"camera","to_id":"88ac3318c27f75e8","to_name":"Olympus Mju-II Zoom 80"}
 {"from_id":"9abfbd5d5c3fd3dd","from_name":"Olympus IZoom 2000","gearbook_kind":"camera","to_id":"1a9f607bebe832d6","to_name":"Olympus i Zoom 2000"}
 {"from_id":"118013a4505b03b5","from_name":"Panasonic C-900 ZM","gearbook_kind":"camera","to_id":"0352887dd88e20bb","to_name":"Panasonic C-900ZM"}
-{"from_id":"0974919df4f47bc6","from_name":"Panasonic Lumix DMC-TZ6","gearbook_kind":"camera","to_id":"54a374b9858466d5","to_name":"Panasonic Lumix DMC-ZS1"}
 {"from_id":"de377c6bbea6c738","from_name":"Pentacon Pentacon Six","gearbook_kind":"camera","to_id":"2fb34088fc9304e8","to_name":"Pentacon Six"}
 {"from_id":"8605e42f9f2e7ba2","from_name":"Pentax ESII","gearbook_kind":"camera","to_id":"8b86b5819997aa21","to_name":"Pentax ES II"}
 {"from_id":"1cae05d674633e59","from_name":"Pentax Espio 140","gearbook_kind":"camera","to_id":"62b6d049e6330d44","to_name":"Pentax IQZoom 140"}
