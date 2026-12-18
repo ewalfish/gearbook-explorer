@@ -24,6 +24,28 @@ stamped on every row.
 
 ---
 
+## 1.1.0 — 2026-12-17
+
+**Added**
+
+- `via: "ring"` in the alias vocabulary — the wording engraved on a lens front
+  ring, where it differs from the catalogue name by more than the numbers: the
+  maker in front (`Asahi`, `Asahi Pentax`), `Auto`, `Lens` / `Zoom Lens`, a
+  coating word placed first (`RMC`), a series word (`Zoom+Macro`, `AR`), and
+  the ring's own numeral habit (`1:2.8`, `f=105mm`, `1:1.8/55`). A lens is
+  named in the catalogue by its optical facts (`Rikenon P 50mm f/1.7`); a ring
+  is read as `1:1.7 50mm`. It is a SEARCH key — not a name to show in an
+  "also known as" list (`names()` excludes it from `spoken`).
+- Issued as minor: an added vocabulary value. Every 1.0.0 document stays valid.
+
+**Notes for integrators**
+
+- Treat `via: "ring"` aliases as search keys. If you build a "names" display
+  from `ALIAS_VIA`, filter to the spoken kinds (`name`, `market`, `superseded`,
+  `correction`, `maker`) or call `names(record, aliases)`.
+
+---
+
 ## 1.0.0 — 2026-08-14
 
 First published schema. The asset has shipped since contract v1; what is new is

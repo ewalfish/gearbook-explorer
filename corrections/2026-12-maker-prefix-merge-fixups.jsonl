@@ -1,0 +1,3 @@
+{"name":"Voigtlander Bessamatic","kind":"camera","set":{"fixed_lens":null},"note":"after issue #3's Bessamatic merge: the Bessamatic is an SLR with interchangeable DKL lenses (camera-wiki) — the Color-Skopar was the kit lens, not a permanent one"}
+{"name":"Braun Paxette","kind":"camera","set":{"fixed_lens":null},"note":"after issue #3's Paxette merge: the Paxette carries an M39 lens mount — the 45mm Staeble was its standard lens, not a fixed one"}
+{"name":"Voigtlander Vito C","kind":"camera","set":{"meter_type":null},"note":"after issue #3's Vito C merge: the base Vito C is the unmetered body (camera-wiki Vito C family — CL/CLR/CD are the metered/rangefinder siblings); metered=false stands, the selenium cell belonged to the twin's record"}

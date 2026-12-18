@@ -108,6 +108,146 @@ export function lensVariants(query) {
     // aperture notation → canonical "f/N": "f1.8"→"f/1.8", "1:1.8"→"f/1.8", "F1.8"
     if (/\bf\d|1:\d|\bf\/\s/i.test(base))
         add(base.replace(/\bf(\d)/gi, 'f/$1').replace(/\b1:(\d)/g, 'f/$1').replace(/f\/\s+/g, 'f/'));
+    // ── ring engraving → catalogue shape ─────────────────────────────────────
+    // A lens front ring prints the aperture BEFORE the focal length and in its
+    // own notation: "1:1.7 50mm", "1:1.8 f=38mm", "1:1.8/55", "f=10.5cm". The
+    // catalogue name ALWAYS reads "<focal> f/<aperture>" ("50mm f/1.7"), and it
+    // carries the maker once where the engraving repeats it ("Pentax SMC
+    // Pentax-M", "Asahi Optical Co. SMC Pentax-M"). Reading the numbers out and
+    // re-emitting them in the catalogue's shape — IN PLACE, so suffix words
+    // ("… IS II") stay where they were — makes order and notation stop mattering
+    // to the scorer. Issued 2026-12 (explorer issue #4), where a ring read
+    // reached its own record at 0.90 but not above it purely on word order
+    // ("Rikenon P 1:1.7 50mm"). The two transforms below are applied to every
+    // variant to a fixed point just before this function returns, so they
+    // compose ("Asahi SMC Pentax-M 1:2 50mm" needs BOTH).
+    const numPat = '(\\d+(?:[.,]\\d+)?(?:\\s*-\\s*\\d+(?:[.,]\\d+)?)?)';
+    const ringOrderForms = (s) => {
+        const out2 = [];
+        const src = s.replace(/\([^)]*\)/g, ' ');
+        const slashForm = src.match(new RegExp(`\\b1\\s*:\\s*${numPat}\\s*/\\s*(\\d{2,3}(?:\\.\\d+)?)`, 'i'));
+        const apMatch = slashForm ?? src.match(new RegExp(`\\b1\\s*:\\s*${numPat}`, 'i'))
+            ?? src.match(new RegExp(`\\bf\\s*/?\\s*${numPat}(?!\\s*(?:=|mm|cm)\\b)`, 'i'));
+        // "f=38mm" / "f = 38 mm" states the FOCAL length, not the aperture
+        const eqFocal = src.match(/\bf\s*=\s*(\d{1,3}(?:\.\d+)?)\s*(mm|cm)?\b/i);
+        const mmFocal = src.match(/\b(\d{1,3}(?:\.\d+)?(?:\s*-\s*\d{1,3}(?:\.\d+)?)?)\s*mm\b/i);
+        const cmFocal = src.match(/\b(\d{1,2}(?:\.\d+)?)\s*cm\b/i);
+        if (!apMatch)
+            return out2;
+        const apRaw = (slashForm ? slashForm[1] : apMatch[1]).replace(/,/g, '.').replace(/\s+/g, '');
+        const focalMatch = eqFocal ?? mmFocal ?? cmFocal;
+        const flRaw = slashForm
+            ? slashForm[2]
+            : eqFocal
+                ? (eqFocal[2]?.toLowerCase() === 'cm' ? String(Number(eqFocal[1]) * 10) : eqFocal[1])
+                : mmFocal
+                    ? mmFocal[1].replace(/\s+/g, '')
+                    : cmFocal ? String(Number(cmFocal[1]) * 10) : null;
+        if (!flRaw)
+            return out2;
+        const canonical = `${flRaw}mm f/${apRaw}`;
+        let ordered;
+        if (slashForm) {
+            ordered = src.replace(slashForm[0], canonical);
+        }
+        else {
+            // substitute at the EARLIER of the two number positions and drop the
+            // later one — the catalogue keeps the numbers where the ring put them
+            const apIdx = src.indexOf(apMatch[0]);
+            const flIdx = focalMatch ? src.indexOf(focalMatch[0]) : -1;
+            if (focalMatch && flIdx >= 0 && flIdx < apIdx) {
+                ordered = src.replace(focalMatch[0], canonical);
+                const at = ordered.indexOf(canonical) + canonical.length;
+                ordered = ordered.slice(0, at) + ordered.slice(at).replace(apMatch[0], ' ');
+            }
+            else {
+                ordered = src.replace(apMatch[0], canonical);
+                if (focalMatch && flIdx >= 0) {
+                    const at = ordered.indexOf(canonical) + canonical.length;
+                    ordered = ordered.slice(0, at) + ordered.slice(at).replace(focalMatch[0], ' ');
+                }
+            }
+        }
+        ordered = ordered.replace(/\s+/g, ' ').replace(/^[\s,/-]+|[\s,/-]+$/g, '').trim();
+        out2.push(ordered);
+        // "Zoom Lens EF-S 18-55mm …" / "Zoom Lens FD 100-200mm …": the ring's own
+        // product phrase, not part of the record's name. Only the two-word "Zoom
+        // Lens" phrase — a bare "Lens" is deliberately KEPT, because "Lens FD 50mm
+        // 1:1.8" must stay undecided between the FD and FDn bodies (they are
+        // engraved alike and the catalogue holds both).
+        const noZoomLens = ordered.replace(/\bzoom\s+lens\b\s*/gi, ' ').replace(/\s+/g, ' ').trim();
+        if (noZoomLens !== ordered)
+            out2.push(noZoomLens);
+        return out2;
+    };
+    // the reverse direction: a catalogue-order query ("… 135mm f/2.8") also
+    // emits the ring-order spellings ("… 1:2.8 f=135mm"), so the two ways of
+    // writing one lens produce the SAME variant pool and the answer cannot
+    // change with the word order (issue #4: "the answer should not change with
+    // the word order" — "MC TELE ROKKOR-PF 1:2.8 f=135mm" vs the same lens in
+    // catalogue order used to land on different records at the 0.90 floor)
+    const catalogueToRingForms = (s) => {
+        const m = s.match(/\b(\d{1,3}(?:\.\d+)?(?:\s*-\s*\d{1,3}(?:\.\d+)?)?)\s*mm\s+f\/(\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?)\b/i);
+        if (!m)
+            return [];
+        const focal = m[1].replace(/\s+/g, '');
+        const ap = m[2];
+        const forms = [
+            s.replace(m[0], `1:${ap} ${focal}mm`),
+            s.replace(m[0], `1:${ap} f=${focal}mm`),
+        ];
+        if (!/-/.test(focal))
+            forms.push(s.replace(m[0], `1:${ap}/${focal}`));
+        return forms;
+    };
+    const MAKER_WORDS = new Set([
+        'nikon', 'nikkor', 'canon', 'pentax', 'asahi', 'takumar', 'olympus', 'zuiko', 'minolta', 'rokkor',
+        'konica', 'hexanon', 'ricoh', 'rikenon', 'yashica', 'mamiya', 'sekor', 'leica', 'leitz', 'zeiss',
+        'fuji', 'fujica', 'fujinon', 'fujifilm', 'tokina', 'soligor', 'vivitar', 'tamron', 'sigma',
+        'samsung', 'kiron', 'osawa', 'chinon', 'chinar', 'cosina', 'topcon', 'topcor', 'contax', 'rollei',
+        'schneider', 'schneider-kreuznach', 'rodenstock', 'enlarging', 'promaster', 'quantaray', 'hanimex',
+        'makinon', 'albinar', 'kalimar', 'komine', 'samyang', 'rokinon', 'optical', 'co', 'co.', 'ltd',
+        'inc', 'company', 'kogaku', 'works', 'optics',
+    ]);
+    const engravingWordForms = (s) => {
+        const out2 = [];
+        // drop leading maker/corporate words: "Pentax SMC Pentax-M …", "Asahi
+        // Pentax …", "Asahi Optical Co. …" → the model the catalogue files. Stops
+        // at a maker-PREFIXED line word ("NIKKOR-P", "Auto-Takumar"): that is the
+        // lens line itself, not a repeated brand — stripping it left "NIKKOR-P
+        // Auto 105mm f/2.5", which is an alias of the F-mount twin (Sonnar type)
+        // and dragged that twin to within 0.03 of the rangefinder 105mm.
+        let stripped = s.trim();
+        let changed = false;
+        for (let guard = 0; guard < 3; guard++) {
+            const m = stripped.match(/^([^\s]+)\s+/);
+            if (!m)
+                break;
+            const word = m[1].toLowerCase().replace(/[.,]/g, '');
+            if (!MAKER_WORDS.has(word))
+                break;
+            stripped = stripped.slice(m[0].length);
+            changed = true;
+        }
+        const firstWord = (stripped.match(/^([^\s]+)/)?.[1] ?? '').toLowerCase().replace(/[.,]/g, '');
+        const startsWithMaker = MAKER_WORDS.has(firstWord) || MAKER_WORDS.has(firstWord.split('-')[0]);
+        // only when a MODEL word survives and the remainder no longer LEADS with a
+        // maker word (the "Konica Hexanon 50mm f/1.7" → "50mm f/1.7" case turned
+        // the maker's own lens into a generic query every third-party 50mm f/1.7
+        // outscored; the "NIKKOR-P …" case is the line word, not a repeated brand)
+        if (changed && stripped && !startsWithMaker && /\b(?![fF]\b|mm\b|cm\b)[a-z][a-z0-9-]+/i.test(stripped.replace(/\b\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?mm\b/gi, ' ')))
+            out2.push(stripped);
+        // the engraved standalone word "Auto" ("NIKKOR-P Auto 1:2.5") is an
+        // engraving word, not a model token — never glued/hyphenated ones:
+        // "Auto-S", "Autoboy", "Auto-Topcor" are line names
+        if (/\bauto\b(?![-a-z0-9])/i.test(s))
+            out2.push(s.replace(/\bauto\b(?![-a-z0-9])/gi, ' ').replace(/\s+/g, ' ').trim());
+        // "F. Zuiko" vs the catalogue's "F.Zuiko": a typesetting space after a
+        // single initial (engraving reads "F. ZUIKO") must not split the token
+        if (/\b[a-z]\.\s+[a-z]/i.test(s))
+            out2.push(s.replace(/\b([a-z])\.\s+(?=[a-z])/gi, '$1.'));
+        return out2;
+    };
     // "aus Jena" export engraving = Carl Zeiss Jena (post-war trademark-dispute marking)
     if (/\baus\s+jena\b/i.test(low))
         add(base.replace(/\b(carl\s+zeiss\s+)?aus\s+jena\b/i, 'Carl Zeiss Jena'));
@@ -135,11 +275,15 @@ export function lensVariants(query) {
     // name "Helios-44M" (the letter-digit direction is handled in queryVariants)
     add(base.replace(/\b(\d{1,4})[- ]([a-zA-Z]{1,2})\b/g, '$1$2'));
     // Canon series inference: sellers drop the series token ("Canon 75-300mm
-    // III"). Emit EF and FD variants when none is present — candidates only;
-    // the nums/type/maker gates still decide confidence.
+    // III"). Emit EF, FD and FDn variants when none is present — candidates only;
+    // the nums/type/maker gates still decide confidence. FDn is emitted AS WELL
+    // AS FD because the two are engraved alike ("FD") and the catalogue holds
+    // both: without it a bare "Canon 50mm 1:1.4" landed on the FD record alone
+    // (issue #4's "both should come back close together").
     if (/\bcanon\b/i.test(low) && !/\b(ef-?[sm]?|fd|fl|fdn|rf)\b/i.test(low)) {
         add(base.replace(/\bcanon\b/i, 'Canon EF'));
         add(base.replace(/\bcanon\b/i, 'Canon FD'));
+        add(base.replace(/\bcanon\b/i, 'Canon FDn'));
     }
     // Soviet optics are recorded by LINE name only ("Helios-44", "Jupiter-8",
     // "Tair-11A") — sellers prepend the factory (KMZ/LZOS/ZOMZ/MMZ/KOMZ). Strip it.
@@ -195,7 +339,26 @@ export function lensVariants(query) {
         .replace(/\s+/g, ' ').trim();
     if (dn.toLowerCase() !== low)
         add(dn);
-    return [...out].slice(0, 18);
+    // apply the ring/engraving transforms to every variant to a fixed point, so
+    // they compose ("Asahi SMC Pentax-M 1:2 50mm" needs the maker strip AND the
+    // number rewrite). Bounded: each round only adds strings not already present.
+    for (let round = 0; round < 3; round++) {
+        let grew = false;
+        for (const v of [...out]) {
+            for (const t of [...ringOrderForms(v), ...engravingWordForms(v), ...catalogueToRingForms(v)]) {
+                if (t && t !== v && !out.has(t)) {
+                    add(t);
+                    grew = true;
+                }
+            }
+        }
+        if (!grew)
+            break;
+    }
+    // 40, not 18: the ring/engraving passes append composed variants after the
+    // base rules, and an 18-slot cap truncated them ("Nikon NIKKOR-P Auto …"
+    // needed the number rewrite AND the Auto strip, and only the first landed)
+    return [...out].slice(0, 40);
 }
 export function queryVariants(brand, model) {
     const base = `${brand || ''} ${model || ''}`.trim();

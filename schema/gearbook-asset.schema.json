@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ewalfish.github.io/gearbook-explorer/schema/1.0.0/gearbook-asset.schema.json",
+  "$id": "https://ewalfish.github.io/gearbook-explorer/schema/1.1.0/gearbook-asset.schema.json",
   "title": "Gearbook asset",
   "description": "The Gearbook is a fact-only spec index of vintage cameras and lenses, published as four JSONL files. This document describes one LINE of each file — there is no root object, so validate each parsed line against the $def named for its file (see x-gearbook.files). Records are facts only: the asset carries no source names, no URLs beyond `manual_url`, and no per-field provenance.",
   "x-gearbook": {
-    "schemaVersion": "1.0.0",
-    "released": "2026-08-14",
+    "schemaVersion": "1.1.0",
+    "released": "2026-12-17",
     "assetContract": 1,
     "changelog": "https://github.com/ewalfish/gearbook-explorer/blob/main/schema/CHANGELOG.md",
     "versioning": "MAJOR equals the asset contract and changes only when a consumer must change code. MINOR adds a field or a vocabulary value. PATCH is documentation only.",
@@ -871,9 +871,10 @@
             "shorthand",
             "punctuation",
             "correction",
-            "maker"
+            "maker",
+            "ring"
           ],
-          "description": "WHY this alias exists, which decides whether it may be shown to a person. name (the record name) · market (a name it was genuinely sold under) · maker (the maker prepended — 15% of cameras are made by a company their name never mentions) · shorthand (a leading maker dropped) · superseded (a former name) · correction (hand-added) · punctuation (a spelling key like \"MjuII\" — a SEARCH key, never another name for the camera)."
+          "description": "WHY this alias exists, which decides whether it may be shown to a person. name (the record name) · market (a name it was genuinely sold under) · maker (the maker prepended — 15% of cameras are made by a company their name never mentions) · shorthand (a leading maker dropped) · superseded (a former name) · correction (hand-added) · punctuation (a spelling key like \"MjuII\" — a SEARCH key, never another name for the camera) · ring (a lens front ring's engraved wording — the maker in front, \"Auto\", \"Lens\"/\"Zoom Lens\", a coating word first, a series word, and the ring's own numeral habit like \"1:1.7 50mm\" — a SEARCH key, not another name for the lens)."
         },
         "market": {
           "enum": [

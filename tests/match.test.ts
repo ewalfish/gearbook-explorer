@@ -154,3 +154,68 @@ describe('refusals', () => {
     expect(r.decision).toBe('no-match')
   })
 })
+
+// Lens front-ring readings (issue #4, 2026-12). A ring prints the aperture
+// BEFORE the focal length in its own notation ("1:1.7 50mm", "f=105mm",
+// "1:1.8/55") and carries words the catalogue name orders differently
+// ("Zoom Lens", "RMC" first, "Zoom+Macro", "Auto", the maker in front). A ring
+// read must clear its own record (above the 0.90 floor, nothing else within
+// 0.05); the cases the ring cannot decide must stay undecided.
+describe('lens front-ring readings (issue #4)', () => {
+  const clear: [string, string][] = [
+    ['Ricoh Rikenon P 1:1.7 50mm', 'Ricoh Rikenon P 50mm f/1.7'],
+    ['Pentax SMC Pentax-M 1:2 50mm', 'SMC Pentax-M 50mm f/2'],
+    ['Asahi Pentax SMC Pentax-M 1:2 50mm', 'SMC Pentax-M 50mm f/2'],
+    ['Super-Takumar 1:1.8/55', 'Super-Takumar 55mm f/1.8'],
+    ['Olympus F.Zuiko Auto-S 1:1.8 f=38mm', 'Olympus F.Zuiko Auto-S 38mm f/1.8'],
+    ['Olympus F.Zuiko Auto-S f=38mm 1:1.8', 'Olympus F.Zuiko Auto-S 38mm f/1.8'],
+    ['Olympus F.Zuiko Auto-S 1:1,8 f=38mm', 'Olympus F.Zuiko Auto-S 38mm f/1.8'],
+    ['Olympus F. Zuiko Auto-S 1:1.8 f=38mm', 'Olympus F.Zuiko Auto-S 38mm f/1.8'],
+    ['Nikon NIKKOR-P Auto 1:2.5 f=105mm', 'Nikon Nikkor-P 105mm f/2.5'],
+    ['Canon Zoom Lens EF-S 18-55mm 1:3.5-5.6 IS II', 'Canon EF-S 18-55mm f/3.5-5.6 IS II'],
+    ['Canon Zoom Lens FD 100-200mm 1:5.6', 'Canon FD 100-200mm f/5.6'],
+    ['Tokina RMC 80-200mm 1:4', 'Tokina 80-200mm f/4 RMC'],
+    ['Soligor C/D Zoom+Macro 80-200mm 1:4.5', 'Soligor C/D 80-200mm f/4.5'],
+    ['Konica Hexanon 50mm f/1.7', 'Konica Hexanon AR 50mm f/1.7'],
+    ['Pentax DA 16-50mm f2.8', 'Pentax SMC DA 16-50mm f/2.8 ED AL (IF) SDM'],
+  ]
+  for (const [query, expected] of clear) {
+    it(`${query} → ${expected}`, () => {
+      const r = matchOne(query, catalog, 'lens')
+      expect(r.decision).toBe('auto')
+      expect(r.best?.entry.title).toBe(expected)
+      expect(r.best!.s).toBeGreaterThan(AUTO) // clear-cut: above the floor…
+      const second = r.scored[1]
+      expect(second ? r.best!.s - second.s : 1).toBeGreaterThanOrEqual(0.05) // …nothing within 0.05
+    })
+  }
+
+  it('the mount/series word still has to agree — MC W.ROKKOR is not the MD record', () => {
+    const r = matchOne('Minolta MC W.ROKKOR 1:3.5 f=28mm', catalog, 'lens')
+    expect(r.best!.s).toBeLessThanOrEqual(AUTO) // the floor is the most it gets
+  })
+
+  it('FD and FDn cannot be told apart from the ring — both come back together', () => {
+    const r = matchOne('Canon 50mm 1:1.4', catalog, 'lens')
+    const fd = r.scored.find((c) => c.entry.title === 'Canon FD 50mm f/1.4')
+    const fdn = r.scored.find((c) => c.entry.title === 'Canon FDn 50mm f/1.4')
+    expect(fd).toBeTruthy()
+    expect(fdn).toBeTruthy()
+    expect(Math.abs(fd!.s - fdn!.s)).toBeLessThan(0.05)
+    const second = r.scored[1]
+    expect(second ? r.best!.s - second.s : 1).toBeLessThan(0.05) // not clear-cut
+  })
+
+  it('"Lens FD 50mm 1:1.8" stays undecided between FD and FDn', () => {
+    const r = matchOne('Canon Lens FD 50mm 1:1.8', catalog, 'lens')
+    expect(r.best!.s).toBeLessThanOrEqual(AUTO)
+  })
+
+  it('word order does not change the answer for the Minolta 135mm', () => {
+    const a = matchOne('Minolta MC TELE ROKKOR-PF 1:2.8 f=135mm', catalog, 'lens')
+    const b = matchOne('Minolta MC TELE ROKKOR-PF 135mm F2.8', catalog, 'lens')
+    expect(b.best?.entry.id).toBe(a.best?.entry.id)
+    expect(a.best!.s).toBeLessThanOrEqual(AUTO) // and never clear-cut either way
+    expect(b.best!.s).toBeLessThanOrEqual(AUTO)
+  })
+})
