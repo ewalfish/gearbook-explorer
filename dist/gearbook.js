@@ -48,6 +48,18 @@ export function buildMatchCatalog(cameras, lenses, aliases = []) {
                 ...(typeof r.data?.manufacturer === 'string' && r.data.manufacturer.trim()
                     ? { manufacturer: r.data.manufacturer.trim() }
                     : {}),
+                ...(kind === 'lens' && Array.isArray(r.data?.mounts) && r.data.mounts.length
+                    ? { mounts: r.data.mounts.filter((m) => typeof m === 'string' && m.trim().length > 0) }
+                    : {}),
+                ...(kind === 'lens' && typeof r.data?.focal_min_mm === 'number'
+                    ? { focalMinMm: r.data.focal_min_mm }
+                    : {}),
+                ...(kind === 'lens' && typeof r.data?.focal_max_mm === 'number'
+                    ? { focalMaxMm: r.data.focal_max_mm }
+                    : {}),
+                ...(kind === 'lens' && typeof r.data?.max_aperture === 'string' && r.data.max_aperture.trim()
+                    ? { maxAperture: r.data.max_aperture.trim() }
+                    : {}),
                 aliases: aliasList.map((a) => a.alias),
                 aliasNorms: aliasList.map((a) => matchNormalize(a.alias)),
                 aliasMeta: aliasList.map((a) => a.meta),
@@ -89,7 +101,22 @@ export function buildMatchCatalog(cameras, lenses, aliases = []) {
                 vocab.set(t, (vocab.get(t) ?? 0) + 1);
         }
     }
-    return { entries, byNorm, tokenIndex, vocab };
+    // Canonicalize lens spec keys so "f/2.0" === "f/2", "18mm - 55mm" ===
+    // "18-55mm", and numeric focal_min_mm/focal_max_mm join cleanly.
+    const normAp = (ap) => ap.toLowerCase().replace(/^f\/?\s*/, '').replace(/(\d)\.0\b/g, '$1').replace(/\s+/g, '');
+    const lensBySpec = new Map();
+    for (const e of entries) {
+        if (e.kind !== 'lens' || e.focalMinMm == null || e.focalMaxMm == null || !e.maxAperture)
+            continue;
+        const k = `${e.focalMinMm}-${e.focalMaxMm}|${normAp(e.maxAperture)}`;
+        let list = lensBySpec.get(k);
+        if (!list) {
+            list = [];
+            lensBySpec.set(k, list);
+        }
+        list.push(e);
+    }
+    return { entries, byNorm, tokenIndex, vocab, lensBySpec };
 }
 /** Convenience: build the catalog straight from the three JSONL file contents. */
 export function catalogFromJsonl(input) {

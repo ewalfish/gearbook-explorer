@@ -55,6 +55,12 @@ export interface MatchEntry {
     norm: string;
     /** manufacturer from row.data.manufacturer (if present) */
     manufacturer?: string;
+    /** lens optical/mount identity for under-specification ambiguity checks */
+    mounts?: string[];
+    /** normalized focal/aperture key for lensBySpec lookup */
+    focalMinMm?: number;
+    focalMaxMm?: number;
+    maxAperture?: string;
     aliases: string[];
     /** normalized aliases, precomputed at build time */
     aliasNorms: string[];
@@ -81,6 +87,14 @@ export interface MatchCatalog {
     tokenIndex: Map<string, number[]>;
     /** title-token vocabulary with frequencies, for typo correction */
     vocab: Map<string, number>;
+    /**
+     * Lens spec index: normalized `(manufacturer|focalLength|maxAperture)` →
+     * entries sharing those exact optics from the same maker. Used by `matchOne`
+     * to detect when an under-specified lens query ("Minolta 50mm 1:1.7",
+     * "Canon 100mm f/4 Macro", "Nikon 28mm f/2.8") matches a multi-record family
+     * without naming the mount, series, or version that tells them apart.
+     */
+    lensBySpec?: Map<string, MatchEntry[]>;
 }
 /** Parse a JSONL string, skipping blank/malformed lines. */
 export declare function parseJsonl<T>(text: string): T[];

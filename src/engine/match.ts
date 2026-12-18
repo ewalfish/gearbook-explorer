@@ -541,9 +541,118 @@ export function matchOne(
     aliasExact[0].s = Math.max(aliasExact[0].s, AUTO_T)
     if (!best || aliasExact[0].s >= best.s) best = aliasExact[0]
   }
+  // ── under-specified lens guard (every maker, not just Canon FD/FDn) ───────
+  // A query that states ONLY maker + focal + aperture (+ optional type word
+  // like "Macro") — e.g. "Minolta 50mm 1:1.7", "Canon 100mm f/4 Macro",
+  // "Nikon 28mm f/2.8" — cannot distinguish between 2+ same-maker records with
+  // those exact optics (AF vs MD vs MC, FD vs FDn vs EF, Ai vs Ai-S vs Z).
+  // When >= 1 same-class peer remains indistinguishable from `best` using the
+  // ORIGINAL raw query tokens (excluding maker words, numbers, and generic
+  // class words, and treating FD/FDn as ring-identical):
+  //   - cap `best.s` at `AUTO_T` (0.900) so clear-cut (`s > 0.90 && gap >= 0.05`)
+  //     is FALSE,
+  //   - surface the competing sibling beside `best` in `scored`, and
+  //   - set `ambiguous = true`.
+  // Exception: if the query explicitly matches `best`'s exact full canonical
+  // name AND `best` is a distinct versionless base while peers carry extra
+  // generation/coating tokens (e.g. "Canon EF-S 18-55mm f/3.5-5.6 IS II" vs
+  // "IS", or "Canon FD 100-200mm f/5.6" vs "S.C."), see `extraPeerTokens` check:
+  // only treat a peer as indistinguishable if the query did NOT already match a
+  // specific series/mount line that excludes it — or if the query is genuinely
+  // bare/under-specified (no series/mount/line token beyond maker+specs).
+  let underSpecifiedLens = false
+  if (kind === 'lens' && best && catalog.lensBySpec) {
+    const e = best.entry
+    if (e.focalMinMm != null && e.focalMaxMm != null && e.maxAperture) {
+      const normAp = (ap: string): string =>
+        ap.toLowerCase().replace(/^f\/?\s*/, '').replace(/(\d)\.0\b/g, '$1').replace(/\s+/g, '')
+      const specKey = `${e.focalMinMm}-${e.focalMaxMm}|${normAp(e.maxAperture)}`
+      const allSpecPeers = catalog.lensBySpec.get(specKey)
+      if (allSpecPeers && allSpecPeers.length >= 2) {
+        // Filter to peers from the SAME maker (exact manufacturer match OR same
+        // LENS_MAKER_GROUP — so Carl Zeiss + Carl Zeiss Jena, Vivitar + Komine
+        // OEM, Chinon + Chinar are all seen together as peers of one maker!)
+        const makerGroupsOf = (ent: MatchEntry): Set<number> => {
+          const toks = [...(ent.manufacturer ? tokens(ent.manufacturer) : []), ...tokens(ent.title)]
+          return new Set(toks.filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)!))
+        }
+        const qMakerGroups = new Set(tokens(query).filter((t) => LENS_MAKER_GROUP.has(t)).map((t) => LENS_MAKER_GROUP.get(t)!))
+        const eGroups = makerGroupsOf(e)
+        const eMfrNorm = e.manufacturer ? normalize(e.manufacturer) : ''
+        const peers = allSpecPeers.filter((p) => {
+          if (p.id === e.id) return true
+          if (eMfrNorm && p.manufacturer && normalize(p.manufacturer) === eMfrNorm) return true
+          const pGroups = makerGroupsOf(p)
+          if (qMakerGroups.size > 0 && [...qMakerGroups].some((g) => pGroups.has(g))) return true
+          if (eGroups.size > 0 && [...eGroups].some((g) => pGroups.has(g))) return true
+          return false
+        })
+        if (peers.length >= 2) {
+          const qMacro = /\b(macro|micro)\b/i.test(query)
+          const qFish = /\bfish-?eye\b/i.test(query)
+          const qMirror = /\b(mirror|reflex)\b/i.test(query)
+          const qShift = /\b(shift|tilt|pc|ts)\b/i.test(query)
+          const sameClassPeers = peers.filter((p) =>
+            /\b(macro|micro)\b/i.test(p.title) === qMacro
+            && /\bfish-?eye\b/i.test(p.title) === qFish
+            && /\b(mirror|reflex)\b/i.test(p.title) === qMirror
+            && /\b(shift|tilt|pc|ts)\b/i.test(p.title) === qShift,
+          )
+          if (sameClassPeers.length >= 2) {
+            const NON_DIST = new Set([
+              'f', 'mm', 'cm', 't', 'lens', 'zoom', 'macro', 'micro', 'fisheye',
+              'mirror', 'reflex', 'shift', 'tilt', 'prime', 'tele', 'wide', 'angle',
+              'telephoto', 'camera', 'for', 'mount', 'w', 'with',
+              ...(e.manufacturer ? tokens(e.manufacturer) : []),
+            ])
+            const rawQToks = tokens(query).filter((t) => !/^\d/.test(t) && !NON_DIST.has(t))
+            const bestToks = new Set(tokens(e.title))
+            const nonMakerQToks = rawQToks.filter((t) => !LENS_MAKER_GROUP.has(t))
+            const isBareQuery = nonMakerQToks.length === 0
+            const sameMountSet = (a?: string[], b?: string[]): boolean =>
+              Boolean(a?.length && b?.length && a.length === b.length && a.every((m) => b.includes(m)))
+            const peerIndistinguishable = (p: MatchEntry): boolean => {
+              if (p.id === e.id) return false
+              const pToks = new Set(tokens(p.title))
+              if (isBareQuery) return true
+              const separatedByQ = rawQToks.some((t) => {
+                if (t === 'fd' && /\bfdn?\b/i.test(p.title) && /\bfdn?\b/i.test(e.title)) return false
+                return bestToks.has(t) && !pToks.has(t)
+              })
+              if (separatedByQ) return false
+              const bothFdFdn = /\bfd\b/i.test(e.title) && /\bfdn\b/i.test(p.title)
+                || /\bfdn\b/i.test(e.title) && /\bfd\b/i.test(p.title)
+              if (bothFdFdn) return true
+              const qExactBest = queries.some((q) => normalize(q) === e.norm)
+              if (qExactBest) {
+                const eExtras = [...bestToks].filter((t) => !pToks.has(t))
+                const pExtras = [...pToks].filter((t) => !bestToks.has(t))
+                if (eExtras.length === 0 && pExtras.length > 0) return false
+                if (sameMountSet(e.mounts, p.mounts)) return false
+              }
+              return true
+            }
+            const competing = sameClassPeers.filter(peerIndistinguishable)
+            if (competing.length >= 1) {
+              underSpecifiedLens = true
+              best.s = Math.min(best.s, AUTO_T)
+              const compIds = new Set(competing.map((p) => p.id))
+              const existingPeer = scored.find((c) => c !== best && compIds.has(c.entry.id))
+              if (existingPeer) {
+                existingPeer.s = Math.min(AUTO_T, Math.max(existingPeer.s, best.s))
+                scored.sort((a, b) => (a === best ? -1 : b === best ? 1 : b.s - a.s))
+              } else {
+                scored.splice(1, 0, { entry: competing[0], s: best.s })
+              }
+            }
+          }
+        }
+      }
+    }
+  }
   const runnerUp = scored.find((c) => c !== best)
-  // ambiguity guard: two near-identical scores → force review
-  const ambiguous = Boolean(best && runnerUp && best.s - runnerUp.s < 0.05 && runnerUp.s > REVIEW_T && !core.length)
+  // ambiguity guard: two near-identical scores → force review (or under-specified lens)
+  const ambiguous = underSpecifiedLens || Boolean(best && runnerUp && best.s - runnerUp.s < 0.05 && runnerUp.s > REVIEW_T && !core.length)
   const s = best?.s ?? 0
   const decision: MatchDecision = !best || s < REVIEW_T ? 'no-match' : s >= AUTO_T ? 'auto' : 'review'
   // ── market-compound fallback ──────────────────────────────────────────────

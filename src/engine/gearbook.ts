@@ -65,6 +65,12 @@ export interface MatchEntry {
   norm: string
   /** manufacturer from row.data.manufacturer (if present) */
   manufacturer?: string
+  /** lens optical/mount identity for under-specification ambiguity checks */
+  mounts?: string[]
+  /** normalized focal/aperture key for lensBySpec lookup */
+  focalMinMm?: number
+  focalMaxMm?: number
+  maxAperture?: string
   aliases: string[]
   /** normalized aliases, precomputed at build time */
   aliasNorms: string[]
@@ -93,6 +99,14 @@ export interface MatchCatalog {
   tokenIndex: Map<string, number[]>
   /** title-token vocabulary with frequencies, for typo correction */
   vocab: Map<string, number>
+  /**
+   * Lens spec index: normalized `(manufacturer|focalLength|maxAperture)` →
+   * entries sharing those exact optics from the same maker. Used by `matchOne`
+   * to detect when an under-specified lens query ("Minolta 50mm 1:1.7",
+   * "Canon 100mm f/4 Macro", "Nikon 28mm f/2.8") matches a multi-record family
+   * without naming the mount, series, or version that tells them apart.
+   */
+  lensBySpec?: Map<string, MatchEntry[]>
 }
 
 /** Parse a JSONL string, skipping blank/malformed lines. */
@@ -143,6 +157,18 @@ export function buildMatchCatalog(
         ...(typeof r.data?.manufacturer === 'string' && r.data.manufacturer.trim()
           ? { manufacturer: r.data.manufacturer.trim() }
           : {}),
+        ...(kind === 'lens' && Array.isArray(r.data?.mounts) && r.data.mounts.length
+          ? { mounts: (r.data.mounts as unknown[]).filter((m): m is string => typeof m === 'string' && m.trim().length > 0) }
+          : {}),
+        ...(kind === 'lens' && typeof r.data?.focal_min_mm === 'number'
+          ? { focalMinMm: r.data.focal_min_mm }
+          : {}),
+        ...(kind === 'lens' && typeof r.data?.focal_max_mm === 'number'
+          ? { focalMaxMm: r.data.focal_max_mm }
+          : {}),
+        ...(kind === 'lens' && typeof r.data?.max_aperture === 'string' && r.data.max_aperture.trim()
+          ? { maxAperture: r.data.max_aperture.trim() }
+          : {}),
         aliases: aliasList.map((a) => a.alias),
         aliasNorms: aliasList.map((a) => matchNormalize(a.alias)),
         aliasMeta: aliasList.map((a) => a.meta),
@@ -181,7 +207,20 @@ export function buildMatchCatalog(
     }
   }
 
-  return { entries, byNorm, tokenIndex, vocab }
+  // Canonicalize lens spec keys so "f/2.0" === "f/2", "18mm - 55mm" ===
+  // "18-55mm", and numeric focal_min_mm/focal_max_mm join cleanly.
+  const normAp = (ap: string): string =>
+    ap.toLowerCase().replace(/^f\/?\s*/, '').replace(/(\d)\.0\b/g, '$1').replace(/\s+/g, '')
+  const lensBySpec = new Map<string, MatchEntry[]>()
+  for (const e of entries) {
+    if (e.kind !== 'lens' || e.focalMinMm == null || e.focalMaxMm == null || !e.maxAperture) continue
+    const k = `${e.focalMinMm}-${e.focalMaxMm}|${normAp(e.maxAperture)}`
+    let list = lensBySpec.get(k)
+    if (!list) { list = []; lensBySpec.set(k, list) }
+    list.push(e)
+  }
+
+  return { entries, byNorm, tokenIndex, vocab, lensBySpec }
 }
 
 /** Convenience: build the catalog straight from the three JSONL file contents. */
