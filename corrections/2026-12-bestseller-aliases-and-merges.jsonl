@@ -1,0 +1,17 @@
+{"name":"Sony Cyber-shot RX100","kind":"camera","merge_into":"Sony Cyber-shot DSC-RX100","note":"duplicate without DSC- prefix"}
+{"name":"Sony Cyber-shot ZV-1","kind":"camera","merge_into":"Sony ZV-1","note":"duplicate with Cyber-shot prefix"}
+{"name":"Panasonic DMC-LX5","kind":"camera","merge_into":"Panasonic Lumix DMC-LX5","note":"duplicate without Lumix line name"}
+{"name":"Panasonic DMC-LX1","kind":"camera","merge_into":"Panasonic Lumix DMC-LX1","note":"duplicate without Lumix line name"}
+{"name":"Panasonic DMC-FZ30","kind":"camera","merge_into":"Panasonic Lumix DMC-FZ30","note":"duplicate without Lumix line name"}
+{"name":"Panasonic DMC-FZ10","kind":"camera","merge_into":"Panasonic Lumix DMC-FZ10","note":"duplicate without Lumix line name"}
+{"name":"Sony Cyber-shot RX100 III","kind":"camera","aliases":["Sony Cyber-shot DSC-RX100 III","Sony RX100 III","Sony RX100M3","Sony DSC-RX100M3"],"note":"DSC- and M3 model designations"}
+{"name":"Sony Cyber-shot RX100 VII","kind":"camera","aliases":["Sony Cyber-shot DSC-RX100 VII","Sony RX100 VII","Sony RX100M7","Sony DSC-RX100M7"],"note":"DSC- and M7 model designations"}
+{"name":"Mamiya 7II","kind":"camera","aliases":["Mamiya 7 II","Mamiya 7-II"],"note":"spaced roman numeral"}
+{"name":"Contax T VS III","kind":"camera","aliases":["Contax TVS III"],"note":"closed TVS spelling"}
+{"name":"Olympus XA4 Macro","kind":"camera","aliases":["Olympus XA4"],"note":"short name without Macro"}
+{"name":"Polaroid SX-70 Sonar Autofocus","kind":"camera","aliases":["Polaroid SX-70 Sonar","Polaroid SX-70 Sonar OneStep"],"note":"common short names"}
+{"name":"Casio Exilim Card EX-S10","kind":"camera","aliases":["Casio Exilim EX-S10"],"note":"Card omitted"}
+{"name":"Fujifilm FinePix Z100 fd","kind":"camera","aliases":["Fujifilm FinePix Z100fd","Fuji FinePix Z100fd"],"note":"closed fd suffix"}
+{"name":"Mamiya N 80mm f/4 L","kind":"lens","aliases":["Mamiya 7 80mm f/4 L","Mamiya 7 80mm f/4"],"note":"system-named Mamiya 7 lens"}
+{"name":"Mamiya N 65mm f/4 L","kind":"lens","aliases":["Mamiya 7 65mm f/4 L","Mamiya 7 65mm f/4"],"note":"system-named Mamiya 7 lens"}
+{"name":"Panasonic Lumix G 20mm f/1.7 II","kind":"lens","aliases":["Panasonic Lumix G 20mm f/1.7 II ASPH"],"note":"ASPH suffix"}
