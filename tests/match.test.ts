@@ -219,3 +219,63 @@ describe('lens front-ring readings (issue #4)', () => {
     expect(b.best!.s).toBeLessThanOrEqual(AUTO)
   })
 })
+
+describe('precision guards — no cross-maker lens links or false camera auto-links', () => {
+  it('Nikon lens queries never auto-link third-party lenses (Kiron/Oshiro/Pentacon/Sun/Sears/TTArtisan)', () => {
+    const cases: [string, RegExp][] = [
+      ['Nikon Nikkor 28mm f2.8', /nikon|nikkor/i],
+      ['Nikon Nikkor-O Auto 35mm f2', /nikon|nikkor/i],
+      ['Nikon Nikkor-Q Auto 20cm f/4', /nikon|nikkor/i],
+      ['Nikon Nikkor 50mm f/1.4 (non-AI)', /nikon|nikkor/i],
+      ['Nikon Nikkor-H.C 5cm f/2 (Black band)', /nikon|nikkor/i],
+      ['Nikon Nikkor-Q.C 13.5cm f/3.5 BLACK', /nikon|nikkor/i],
+      ['Nikon Nikkor-N Auto 24mm f/2.8', /nikon|nikkor/i],
+      ['Nikon Nikkor-S Auto 35mm f/2.8', /nikon|nikkor/i],
+    ]
+    for (const [q, re] of cases) {
+      const r = matchOne(q, catalog, 'lens')
+      expect(r.decision).toBe('auto')
+      expect(r.best?.entry.title).toMatch(re)
+    }
+  })
+
+  it('third-party lens queries never auto-link a DIFFERENT manufacturer', () => {
+    const forbidden: [string, RegExp][] = [
+      ['Kalimar 28mm f/2.8 MC', /zenitar|mitsuki|kiron|tokina/i],
+      ['Osawa MC 28mm f/2.8', /makinon|mitakon|kiron/i],
+      ['Quantaray 50mm f/2.8 Macro', /sigma/i],
+      ['DeJur Automatic 135mm f/2.8', /elicar|bushnell/i],
+      ['Zuiho Honor 135mm f/3.5 LTM', /olympus|zuiko/i],
+    ]
+    for (const [q, bad] of forbidden) {
+      const r = matchOne(q, catalog, 'lens')
+      if (r.decision === 'auto') expect(r.best?.entry.title).not.toMatch(bad)
+    }
+  })
+
+  it('Soligor Tele-auto 200mm f/3.5 links to Soligor, not Tokina', () => {
+    const r = matchOne('Soligor Tele-auto 200mm f/3.5', catalog, 'lens')
+    expect(r.decision).toBe('auto')
+    expect(r.best?.entry.title).toMatch(/soligor/i)
+  })
+
+  it('Hasselblad 500C w/ Planar 80mm f/2.8 links to 500 C, not 500C/M 25 Years', () => {
+    const r = matchOne('Hasselblad 500C w/ Planar 80mm f/2.8', catalog, 'camera')
+    expect(r.best?.entry.title).not.toMatch(/25 Years/i)
+  })
+
+  it('Zeiss Ikon catalog-number queries do not auto-link a DIFFERENT catalog number', () => {
+    for (const q of ['Zeiss Ikon Contessa 533/24', 'Zeiss Ikon Nettar 517/16', 'Zeiss Ikon Ikonta 520/18']) {
+      const r = matchOne(q, catalog, 'camera')
+      expect(r.decision).not.toBe('auto')
+    }
+  })
+
+  it('Canon PowerShot and Polaroid Land shorthand rules work systematically', () => {
+    expect(matchOne('Canon A530', catalog, 'camera').best?.entry.title).toBe('Canon Powershot A530')
+    expect(matchOne('Canon SX130 IS', catalog, 'camera').best?.entry.title).toBe('Canon Powershot SX130 IS')
+    expect(matchOne('Land 110', catalog, 'camera').best?.entry.title).toBe('Polaroid 110')
+    expect(matchOne('SX-70 Land', catalog, 'camera').best?.entry.title).toBe('Polaroid SX-70')
+    expect(matchOne('Shanghai 上海 Shanghai 58-II (4 screws) 上海', catalog, 'camera').best?.entry.title).toBe('Shanghai 58-II')
+  })
+})

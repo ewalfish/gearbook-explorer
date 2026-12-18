@@ -17,7 +17,7 @@
 {"name":"Braun Paxina","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
 {"name":"Canon Super Sure Shot","kind":"camera","set":{"meter_type":null},"note":"was 'CCD' — CCD is sensor technology, not meter sensor type"}
 {"name":"Cenette","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'everset'"}
-{"name":"Chinon 35F-EE","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical' — no specific mechanism identified"}
+{"name":"Chinon 35 F-EE","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical' — no specific mechanism identified"}
 {"name":"Chinon Auto GLX Tele Date","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
 {"name":"Chinon CE-3 Memotron","kind":"camera","set":{"meter_type":"CdS"},"note":"was 'TTL CdS' — CdS is the sensor type, TTL is metering mode"}
 {"name":"Chinon CM-3","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}
@@ -114,7 +114,7 @@
 {"name":"Oehler Infra","kind":"camera","set":{"meter_type":null},"note":"was 'extinction' — non-photoelectric meter type"}
 {"name":"Olympus 35 LC","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Copal-X' — Copal is a leaf-shutter maker"}
 {"name":"Olympus 35 SP","kind":"camera","set":{"meter_type":"other"},"note":"was 'dual metering (spot and center-weighted)' — metering pattern, not sensor type"}
-{"name":"Olympus AZ-330 Super Zoom","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted average or spot' — metering pattern"}
+{"name":"Olympus AZ-330 Superzoom","kind":"camera","set":{"meter_type":"other"},"note":"was 'center-weighted average or spot' — metering pattern"}
 {"name":"Olympus Auto","kind":"camera","set":{"shutter_type":"leaf"},"note":"was 'Seikosha-SLV' — Seikosha is a leaf-shutter maker"}
 {"name":"Olympus Mju Zoom 140","kind":"camera","set":{"meter_type":"other"},"note":"was 'multi-segment' — metering pattern, not sensor type"}
 {"name":"Olympus OM-3","kind":"camera","set":{"shutter_type":"other"},"note":"was 'mechanical'"}

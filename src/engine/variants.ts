@@ -206,6 +206,14 @@ export function lensVariants(query: string): string[] {
     'makinon', 'albinar', 'kalimar', 'komine', 'samyang', 'rokinon', 'optical', 'co', 'co.', 'ltd',
     'inc', 'company', 'kogaku', 'works', 'optics',
   ])
+  const GENERIC_NON_MODEL = new Set([
+    'auto', 'mc', 'smc', 'zoom', 'macro', 'micro', 'tele', 'wide', 'af', 'mf',
+    'ed', 'if', 'os', 'vr', 'is', 'dg', 'di', 'hsm', 'usm', 'ii', 'iii', 'iv',
+    'new', 'super', 'pro', 'lens', 'compact', 'close', 'focus', 'focusing',
+    'multi', 'coated', 'black', 'chrome', 'silver', 'angle', 'telephoto',
+    'automatic', 'preset', 'mirror', 'reflex', 'non', 'ai', 'ais', 'rare',
+    'band', 'ep', 'type', 'series', 'f', 'mm', 'cm', 't',
+  ])
   const engravingWordForms = (s: string): string[] => {
     const out2: string[] = []
     // drop leading maker/corporate words: "Pentax SMC Pentax-M …", "Asahi
@@ -226,11 +234,25 @@ export function lensVariants(query: string): string[] {
     }
     const firstWord = (stripped.match(/^([^\s]+)/)?.[1] ?? '').toLowerCase().replace(/[.,]/g, '')
     const startsWithMaker = MAKER_WORDS.has(firstWord) || MAKER_WORDS.has(firstWord.split('-')[0])
-    // only when a MODEL word survives and the remainder no longer LEADS with a
-    // maker word (the "Konica Hexanon 50mm f/1.7" → "50mm f/1.7" case turned
-    // the maker's own lens into a generic query every third-party 50mm f/1.7
-    // outscored; the "NIKKOR-P …" case is the line word, not a repeated brand)
-    if (changed && stripped && !startsWithMaker && /\b(?![fF]\b|mm\b|cm\b)[a-z][a-z0-9-]+/i.test(stripped.replace(/\b\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?mm\b/gi, ' '))) out2.push(stripped)
+    // Only emit the maker-stripped form when a REAL, SPECIFIC model/line word
+    // survives (not bare numbers/apertures like "f2.8" and not generic optics
+    // words like "Auto", "MC", "Zoom", "Macro", "Tele-Auto"). Without this,
+    // "Nikon Nikkor 28mm f2.8" stripped to "28mm f2.8" and "Nikon Nikkor-O Auto
+    // 35mm f2" stripped to "Auto 35mm f2", causing third-party lenses (Kiron,
+    // Oshiro, Pentacon, Sun, Sears) to outscore Nikon at 0.95+ AUTO.
+    const nonNumClean = stripped
+      .replace(/\b\d+(?:\.\d+)?(?:\s*-\s*\d+(?:\.\d+)?)?\s*(?:mm|cm)\b/gi, ' ')
+      .replace(/\b(?:1\s*:\s*|f\s*\/?\s*|t\s*\/?\s*)\d+(?:[.,]\d+)?(?:\s*-\s*\d+(?:[.,]\d+)?)?(?:\/\d+(?:\.\d+)?)?\b/gi, ' ')
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/<[^>]*>/g, ' ')
+    const remainingWords = nonNumClean.toLowerCase().split(/[^a-z0-9-]+/).filter((w) => w && /[a-z]/.test(w))
+    const hasSpecificModelWord = remainingWords.some((w) => {
+      if (GENERIC_NON_MODEL.has(w)) return false
+      const parts = w.split('-').filter(Boolean)
+      if (parts.length > 1 && parts.every((p) => GENERIC_NON_MODEL.has(p))) return false
+      return w.length >= 2
+    })
+    if (changed && stripped && !startsWithMaker && hasSpecificModelWord) out2.push(stripped)
     // the engraved standalone word "Auto" ("NIKKOR-P Auto 1:2.5") is an
     // engraving word, not a model token — never glued/hyphenated ones:
     // "Auto-S", "Autoboy", "Auto-Topcor" are line names
@@ -245,6 +267,12 @@ export function lensVariants(query: string): string[] {
   // cm-era focal notation → mm: "5cm f/2" is the 50mm, "13.5cm" the 135mm.
   // Rangefinder-era Nikkors/Zeiss are routinely listed in cm.
   if (/\d\s*cm\b/i.test(base)) add(base.replace(/(\d+(?:\.\d+)?)\s*cm\b/gi, (_m, n: string) => `${Math.round(parseFloat(n) * 10)}mm`))
+  // inch-era focal notation → mm (large-format & early US/UK optics):
+  // "3 inch" → "75mm" (or 76mm), "2 inch" → "50mm" (or 51mm), "10.5 inch" → "267mm".
+  if (/\b\d+(?:\.\d+)?\s*(?:inch(?:es)?|in\.?)\b/i.test(base)) {
+    add(base.replace(/\b(\d+(?:\.\d+)?)\s*(?:inch(?:es)?|in\.?)\b/gi, (_m, n: string) => `${Math.round(parseFloat(n) * 25.4)}mm`))
+    add(base.replace(/\b(\d+(?:\.\d+)?)\s*(?:inch(?:es)?|in\.?)\b/gi, (_m, n: string) => `${Math.round(parseFloat(n) * 25)}mm`))
+  }
   // zoom ranges typed with a dot ("70.200mm" for 70-200mm) — both bounds are
   // 2-3 digits, so a real decimal focal ("13.5cm", "42.5mm") never matches
   if (/\b\d{2,3}\.\d{2,3}\s*mm\b/i.test(base)) add(base.replace(/\b(\d{2,3})\.(\d{2,3})\s*mm\b/gi, '$1-$2mm'))
@@ -332,10 +360,22 @@ export function lensVariants(query: string): string[] {
 }
 
 export function queryVariants(brand: string, model: string): string[] {
-  const base = `${brand || ''} ${model || ''}`.trim()
+  let base = `${brand || ''} ${model || ''}`.trim()
+  // Leading placeholder brand ("Unknown Bell-14") and embedded CJK script
+  // alongside Latin text ("Shanghai 上海 Shanghai 58-II 上海") dilute overlap
+  // without carrying model identity. Keep the original as base, emit cleaned.
+  const cleanLeading = base
+    .replace(/^(?:unknown|uknown)\s+/i, '')
+    .replace(/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]+/g, ' ')
+    .replace(/\s+/g, ' ').trim()
   const out = new Set<string>([base])
   const add = (v: string | null | undefined): void => {
     if (v && v.trim()) out.add(v.replace(/\s+/g, ' ').trim())
+  }
+  if (cleanLeading && cleanLeading !== base) {
+    add(cleanLeading)
+    // Also collapse doubled brands after CJK strip ("Shanghai Shanghai 58-II")
+    if (/\b(\w[\w-]*)\s+\1\b/i.test(cleanLeading)) add(cleanLeading.replace(/\b(\w[\w-]*)\s+\1\b/gi, '$1'))
   }
   const low = base.toLowerCase()
   const flat = flatten(base)
@@ -398,9 +438,14 @@ export function queryVariants(brand: string, model: string): string[] {
   // sellers faithfully type it, but the records are filed without it
   // ("Polaroid SX-70 Land Alpha 1" vs record "Polaroid SX-70 Alpha 1"). The
   // word appears mid-name at any position, so no alias row can chase every
-  // phrasing — strip it as a variant.
+  // phrasing — strip it as a variant. Also, sellers often omit "Polaroid" when
+  // typing "Land 110", "800 Land Camera", "SX-70 Land", or "OneStep ...".
   if (/\bpolaroid\b/i.test(low) && /\bland\b/i.test(low)) {
     add(base.replace(/\bland( camera)?\b/gi, ' ').replace(/\s+/g, ' ').trim())
+  } else if (!/\bpolaroid\b/i.test(low) && /\b(land\s+camera|land\s+\d{2,3}|land\s+big\s+shot|sx-?70|onestep|one\s+step)\b/i.test(low)) {
+    const withPol = `Polaroid ${base.replace(/\bland( camera)?\b/gi, ' ').replace(/\s+/g, ' ').trim()}`
+    add(`Polaroid ${base}`)
+    add(withPol)
   }
   // Nikon's compact lines are recorded with a DOT ("Lite.Touch Zoom 105",
   // "Nice.Touch Zoom QD", "Tele.Touch 300" — print renders of the • mark);
@@ -439,15 +484,14 @@ export function queryVariants(brand: string, model: string): string[] {
     add(withLine.replace(/\bg-?iii\s+(ql\s?1[79])\b/i, '$1 GIII'))
   }
   // Zeiss Ikon: records drop the maker on sub-brand lines (Super Ikonta,
-  // Ikonta…) and hide catalog numbers in parentheses. Emit prefix-stripped and
-  // number-stripped variants (and both) so "Zeiss Ikon Super Ikonta 532/16"
-  // reaches the bare "Super Ikonta 532/16" record or the family cluster.
+  // Ikonta…) and hide catalog numbers in parentheses. Emit the brand-stripped
+  // form ONLY — never strip an explicit catalog number like 533/24 or 517/16
+  // from a query, because stripping it lets "Zeiss Ikon Contessa 533/24" auto-
+  // link to a different catalog number ("Zeiss Ikon Contessa (10.0632)") via
+  // sameCore()!
   if (/\bzeiss\s*ikon\b/i.test(low)) {
     const noBrand = base.replace(/\bzeiss\s*ikon\b\s*/i, '')
-    const noNum = base.replace(/\b\d{2,3}\s*\/\s*\d{1,2}\b/g, ' ').replace(/\s+/g, ' ').trim()
     add(noBrand)
-    add(noNum)
-    add(noBrand.replace(/\b\d{2,3}\s*\/\s*\d{1,2}\b/g, ' ').replace(/\s+/g, ' ').trim())
   }
   // Canonet suffix order: sellers write "G-III QL17"; records say "QL17 GIII"
   if (/\bg-?iii\b/i.test(low) && /\bql\s?1[79]\b/i.test(low)) {
@@ -602,15 +646,19 @@ export function queryVariants(brand: string, model: string): string[] {
     }
   }
 
-  // Canon EOS shorthand: sellers drop the EOS ("Canon 5D Mark II"). Insert/remove
-  // it for EOS-shaped bodies only — NNNd/NNNds digital, 1V film, R/RP/R# mirrorless
-  // — so "Canon P" or "Canonet" never grow an EOS. Runs after the Mark expansion so
-  // "Canon 5D Mk II" reaches "Canon EOS 5D Mark II".
+  // Canon EOS & PowerShot shorthand: sellers drop the EOS ("Canon 5D Mark II")
+  // or PowerShot ("Canon A530", "Canon SX130 IS", "Canon SD 1100IS"). Insert/
+  // remove it for shaped model codes only — so "Canon P" or "Canonet" never
+  // grow an EOS or PowerShot.
   if (bk === 'canon') {
     const eosBody = /\b(\d{1,4}ds?|1v|rp|r\d{0,2})\b/i
+    const psBody = /\b(a\d{2,4}|sd\s?\d{2,4}|sx\s?\d{2,3}|g\d{1,2}x?|s\d{2,3})\b/i
     for (const v of [...out]) {
       if (/\beos\b/i.test(v)) add(v.replace(/\beos\b\s*/i, ''))
       else if (eosBody.test(v)) add(v.replace(/\bcanon\b/i, 'Canon EOS'))
+      if (!/\b(powershot|eos|ixus|elph|canonet|sure\s?shot)\b/i.test(v) && psBody.test(v)) {
+        add(v.replace(/\bcanon\b/i, 'Canon PowerShot').replace(/\b(sd|sx)\s+(\d)/gi, '$1$2'))
+      }
     }
   }
 

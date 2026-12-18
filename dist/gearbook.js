@@ -45,6 +45,9 @@ export function buildMatchCatalog(cameras, lenses, aliases = []) {
                 kind,
                 title: r.name,
                 norm: matchNormalize(r.name),
+                ...(typeof r.data?.manufacturer === 'string' && r.data.manufacturer.trim()
+                    ? { manufacturer: r.data.manufacturer.trim() }
+                    : {}),
                 aliases: aliasList.map((a) => a.alias),
                 aliasNorms: aliasList.map((a) => matchNormalize(a.alias)),
                 aliasMeta: aliasList.map((a) => a.meta),

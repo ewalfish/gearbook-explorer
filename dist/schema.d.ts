@@ -486,7 +486,7 @@ export declare function buildAssetSchema(): {
                     minItems: number;
                     uniqueItems: boolean;
                     items: {
-                        enum: ("panoramic" | "compact" | "folding" | "subminiature" | "stereo" | "press" | "aerial" | "detective" | "movie" | "underwater" | "toy" | "magazine" | "instant-print" | "motorized" | "point-and-shoot")[];
+                        enum: ("compact" | "panoramic" | "folding" | "subminiature" | "stereo" | "press" | "aerial" | "detective" | "movie" | "underwater" | "toy" | "magazine" | "instant-print" | "motorized" | "point-and-shoot")[];
                     };
                     description: string;
                 };
@@ -1039,7 +1039,7 @@ export declare const ASSET_SCHEMA: {
                     minItems: number;
                     uniqueItems: boolean;
                     items: {
-                        enum: ("panoramic" | "compact" | "folding" | "subminiature" | "stereo" | "press" | "aerial" | "detective" | "movie" | "underwater" | "toy" | "magazine" | "instant-print" | "motorized" | "point-and-shoot")[];
+                        enum: ("compact" | "panoramic" | "folding" | "subminiature" | "stereo" | "press" | "aerial" | "detective" | "movie" | "underwater" | "toy" | "magazine" | "instant-print" | "motorized" | "point-and-shoot")[];
                     };
                     description: string;
                 };
