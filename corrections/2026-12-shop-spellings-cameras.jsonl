@@ -1,0 +1,87 @@
+{"name":"Robot II","kind":"camera","aliases":["Berning Robot II"],"note":"shop-inventory spelling: maker-prefixed name (Berning built the Robot)"}
+{"name":"Kristall 2a","kind":"camera","aliases":["Chinaglia Kristall 2a"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Debrie Sept","kind":"camera","aliases":["Debrie SEPT II"],"note":"shop-inventory spelling: caps and ornament"}
+{"name":"Guzzi","kind":"camera","aliases":["Earth Optics Guzzi"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Expo Camera Company Expo Watch","kind":"camera","aliases":["Expo Watch Camera"],"note":"shop-inventory spelling: short form"}
+{"name":"Heidoscop","kind":"camera","aliases":["Franke & Heidecke Heidoscop"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Krauss GA Rollette (klapp)","kind":"camera","aliases":["G.A. Krauss Stuttgart Rollette"],"note":"shop-inventory spelling: maker with city"}
+{"name":"Genos Rapid","kind":"camera","aliases":["Genos Rapid Box"],"note":"shop-inventory spelling: box body named"}
+{"name":"Horseman Convertible","kind":"camera","aliases":["Komamura Topcon Horseman Convertible"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Petri 2,8 Color Super","kind":"camera","aliases":["Kuribayashi Petri Color Corrected Super 28"],"note":"shop-inventory spelling: line name with aperture suffix"}
+{"name":"Petri 1,9 Color Super","kind":"camera","aliases":["Kuribayashi Shashin Petri 1.9 Color Corrected Super"],"note":"shop-inventory spelling: maker-prefixed line name"}
+{"name":"Polaroid 110","kind":"camera","aliases":["Land 110"],"note":"shop-inventory spelling: Land dropped from the Polaroid name"}
+{"name":"Polaroid 150","kind":"camera","aliases":["Land 150"],"note":"shop-inventory spelling: Land dropped from the Polaroid name"}
+{"name":"Polaroid Big shot","kind":"camera","aliases":["Land Big Shot"],"note":"shop-inventory spelling: Land dropped from the Polaroid name"}
+{"name":"Polaroid Automatic 100","kind":"camera","aliases":["Land One Hundred"],"note":"shop-inventory spelling: Land Camera Model 100"}
+{"name":"Lumière Scoutbox","kind":"camera","aliases":["Lumiere & Cie Scoutbox"],"note":"shop-inventory spelling: unaccented maker"}
+{"name":"Melcon","kind":"camera","aliases":["Meguro Optical Melcon"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Jem Jem Jr. 120 Girl Scout","kind":"camera","aliases":["Mergott Girl Guide Jem Jr 120"],"note":"shop-inventory spelling: Girl Guide (UK) for the Girl Scout Jem Jr"}
+{"name":"Lord 4D and 5D","kind":"camera","aliases":["Okaya Optical Works Lord 5D"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Polaroid 636 closeup","kind":"camera","aliases":["OneStep CloseUp"],"note":"shop-inventory spelling: OneStep CloseUp is the 636 CloseUp"}
+{"name":"Polaroid 636 Talking camera","kind":"camera","aliases":["OneStep Talking Camera"],"note":"shop-inventory spelling: OneStep Talking is the 636 Talking"}
+{"name":"Polaroid Pronto ! Sonar OneStep","kind":"camera","aliases":["Sonar Onestep Pronto Land"],"note":"shop-inventory spelling: reordered name"}
+{"name":"Spartus Spartaflex","kind":"camera","aliases":["Spartaflex Bakelite pseudo-TLR"],"note":"shop-inventory spelling: pseudo-TLR named"}
+{"name":"Polaroid SX-70","kind":"camera","aliases":["SX-70 Land"],"note":"shop-inventory spelling: Land suffix"}
+{"name":"Tanack 35 to IV-S","kind":"camera","aliases":["Tanack Tanack IV-S"],"note":"shop-inventory spelling: doubled brand, short model"}
+{"name":"Xing Fu","kind":"camera","aliases":["Tianjin Xingfu I Mod. 1","Tianjin Xingfu I"],"note":"shop-inventory spelling: maker and market name prefixed"}
+{"name":"Tom Thumb Camera Radio","kind":"camera","aliases":["Tom Thumb Tom Thumb"],"note":"shop-inventory spelling: doubled name"}
+{"name":"Tynar Corp Tynar","kind":"camera","aliases":["Tynar 16mm"],"note":"shop-inventory spelling: film gauge suffix"}
+{"name":"Ucaflex","kind":"camera","aliases":["UCA Flensburg Ucaflex"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Beauty Super L","kind":"camera","aliases":["Viclar (Beauty) Super L"],"note":"shop-inventory spelling: export brand in parentheses"}
+{"name":"Polaroid Sonar Onestep","kind":"camera","aliases":["X-70 Land Sonar OneStep"],"note":"shop-inventory spelling: reordered name"}
+{"name":"Yamato Koki Kogyo Co. Konair Ruby","kind":"camera","aliases":["Yamato Konair Ruby"],"note":"shop-inventory spelling: short maker name"}
+{"name":"Agfa Ansco Readyset Special","kind":"camera","aliases":["Agfa Readyset Special"],"note":"shop-inventory spelling: maker shortened"}
+{"name":"Alpa Prisma Reflex Série E","kind":"camera","aliases":["Alpa Prisma Reflex"],"note":"shop-inventory spelling: series suffix omitted"}
+{"name":"Ansco Memo Boy Scout","kind":"camera","aliases":["Ansco Boy Scout Memo"],"note":"shop-inventory spelling: reordered name"}
+{"name":"Argus C4 Geiss","kind":"camera","aliases":["Argus C-Four Geiss"],"note":"shop-inventory spelling: spelled-out numeral"}
+{"name":"Bell and Howell Stereo Vivid","kind":"camera","aliases":["Bell & Howell TDC Stereo Vivid"],"note":"shop-inventory spelling: TDC brand added"}
+{"name":"Combat Graflex","kind":"camera","aliases":["Graflex KE-4 Combat Graflex"],"note":"shop-inventory spelling: military code prefixed"}
+{"name":"Canon Powershot A1100 IS","kind":"camera","aliases":["Canon A1100 IS"],"note":"shop-inventory spelling: PowerShot omitted"}
+{"name":"Canon Powershot A530","kind":"camera","aliases":["Canon A530"],"note":"shop-inventory spelling: PowerShot omitted"}
+{"name":"Canon PowerShot A630","kind":"camera","aliases":["Canon A630"],"note":"shop-inventory spelling: PowerShot omitted"}
+{"name":"Canon PowerShot SD1100 IS","kind":"camera","aliases":["Canon SD 1100IS"],"note":"shop-inventory spelling: spaced model number"}
+{"name":"Canon Powershot SX130 IS","kind":"camera","aliases":["Canon SX130 IS"],"note":"shop-inventory spelling: PowerShot omitted"}
+{"name":"Canon New F-1","kind":"camera","aliases":["Canon F-1 New"],"note":"shop-inventory spelling: word order"}
+{"name":"Canon FTb","kind":"camera","aliases":["Canon FTb QL","Canon FTb QL Black"],"note":"shop-inventory spelling: QL suffix and colour"}
+{"name":"Canon II D","kind":"camera","aliases":["Canon II-D1"],"note":"shop-inventory spelling: punctuation"}
+{"name":"Ikkosha Co. Start 35 R","kind":"camera","aliases":["Ikkosha Start-R"],"note":"shop-inventory spelling: short form"}
+{"name":"Foth Folding de Luxe","kind":"camera","aliases":["Foth Folding Luxus"],"note":"shop-inventory spelling: Luxus for de Luxe"}
+{"name":"Iloca Stereo","kind":"camera","aliases":["Iloca Stereoview"],"note":"shop-inventory spelling: Stereoview for Stereo"}
+{"name":"Imperial Debonair","kind":"camera","aliases":["Imperial Debonair Box Set"],"note":"shop-inventory spelling: box set named"}
+{"name":"Imperial Reflex 620 Duo Lens","kind":"camera","aliases":["Imperial Reflex Duo Lens 620 pseudo-TLR"],"note":"shop-inventory spelling: pseudo-TLR named"}
+{"name":"Zenit Photosniper","kind":"camera","aliases":["KMZ Fotosniper"],"note":"shop-inventory spelling: factory prefix and transliteration"}
+{"name":"Leica CL","kind":"camera","aliases":["Leitz Minolta CL","Leica Letiz Minolta CL"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Ur-Leica","kind":"camera","aliases":["Leica UR-Leica duplicate"],"note":"shop-inventory spelling: replica marked duplicate"}
+{"name":"Leotax Special DIII","kind":"camera","aliases":["Leotax Special D III"],"note":"shop-inventory spelling: numeral spacing"}
+{"name":"Minolta Autocord","kind":"camera","aliases":["Minolta Autocord I"],"note":"shop-inventory spelling: first model numbered"}
+{"name":"Nicca Nicca III","kind":"camera","aliases":["Nicca Type-3","Nicca Type-III"],"note":"shop-inventory spelling: Type-N for the Nicca III"}
+{"name":"Nicca Nicca IIIa","kind":"camera","aliases":["Nicca Type-IIIA"],"note":"shop-inventory spelling: Type-N for the Nicca IIIa"}
+{"name":"Nikon F-601","kind":"camera","aliases":["Nikon AF N6006","Nikon N6006"],"note":"shop-inventory spelling: US market name N6006"}
+{"name":"Nikon F","kind":"camera","aliases":["Nikon F Eyelevel"],"note":"shop-inventory spelling: finder named"}
+{"name":"Olympus Chrome Six","kind":"camera","aliases":["Olympus Six I"],"note":"shop-inventory spelling: line name without Chrome"}
+{"name":"Olympus Mju Digital 9000","kind":"camera","aliases":["Olympus Stylus 9000"],"note":"shop-inventory spelling: US market name Stylus"}
+{"name":"Olympus OM20","kind":"camera","aliases":["Olympus OMG"],"note":"shop-inventory spelling: US market name OM-G"}
+{"name":"Pentax A3","kind":"camera","aliases":["Pentax A3000"],"note":"shop-inventory spelling: US market name A3000"}
+{"name":"Sears TLS","kind":"camera","aliases":["Pentax Sears TLS"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Sears Tower 23","kind":"camera","aliases":["Pentax Tower 23"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Candid Camera Corp of America Perfex de Luxe","kind":"camera","aliases":["Perfex de Luxe"],"note":"shop-inventory spelling: maker omitted"}
+{"name":"Candid Camera Corp of America Perfex One-O-One","kind":"camera","aliases":["Perfex One o One"],"note":"shop-inventory spelling: maker omitted, spaced numeral"}
+{"name":"Candid Camera Corp of America Perfex Speed Candid","kind":"camera","aliases":["Perfex Speed Candid"],"note":"shop-inventory spelling: maker omitted"}
+{"name":"Candid Camera Corp of America Perfex Thirty Three","kind":"camera","aliases":["Perfex Thirty-Three"],"note":"shop-inventory spelling: maker omitted"}
+{"name":"Petri 7S","kind":"camera","aliases":["Petri 7S Circle-Eye"],"note":"shop-inventory spelling: finder named"}
+{"name":"Premier Instrument Kardon","kind":"camera","aliases":["Premier Instruments BUHL OPTICAL US Military Kardon"],"note":"shop-inventory spelling: longer maker line"}
+{"name":"Rollei Rolleiflex 4 x 4 (K.1A 410)","kind":"camera","aliases":["Rollei Rolleiflex Baby Grey 4x4"],"note":"shop-inventory spelling: Baby Grey named"}
+{"name":"Rollei Rolleiflex SL35 E","kind":"camera","aliases":["Rollei SL35 E"],"note":"shop-inventory spelling: short form"}
+{"name":"Tone","kind":"camera","aliases":["Toko Tone"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Bell Bell-14","kind":"camera","aliases":["Unknown Bell-14"],"note":"shop-inventory spelling: unknown maker placeholder"}
+{"name":"Voigtlander Inos","kind":"camera","aliases":["Voigtlander Inos I"],"note":"shop-inventory spelling: first model numbered"}
+{"name":"Honor S1","kind":"camera","aliases":["Zuiho Honor S1"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Tomy","kind":"camera","aliases":["Zuiho TOMY"],"note":"shop-inventory spelling: maker-prefixed name"}
+{"name":"Polaroid 800","kind":"camera","aliases":["800 Land Camera"],"note":"shop-inventory spelling: Land Camera name"}
+{"name":"Kiev 3A","kind":"camera","aliases":["Arsenal Kiev IIIa","Arsenal Kiev IIIa (Ukrainian)"],"note":"shop-inventory spelling: factory prefix and roman numeral"}
+{"name":"Voss Diax II","kind":"camera","aliases":["Diax IIa"],"note":"shop-inventory spelling: short form with suffix"}
+{"name":"Welmy Six","kind":"camera","aliases":["Welmy 6x6"],"note":"shop-inventory spelling: numeral for Six"}
+{"name":"Ehira Six and Astoria Super Six","kind":"camera","aliases":["Ehira Ehira-Six"],"note":"shop-inventory spelling: doubled brand, short form"}
+{"name":"Holga 120S","kind":"camera","aliases":["Holga 120 S"],"note":"shop-inventory spelling: spacing"}
+{"name":"Kochmann Reflex-Korelle (pré-série)","kind":"camera","aliases":["Kochmann (pré-série)"],"note":"shop-inventory spelling: line name omitted"}
+{"name":"Automatic Radio Mfg Tom Thum Radio Camera","kind":"camera","aliases":["Automatic Radio Tom Thumb Radio Camera"],"note":"shop-inventory spelling: doubled b in Thum"}
