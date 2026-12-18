@@ -629,7 +629,7 @@ export declare function buildAssetSchema(): {
                     description: string;
                 };
                 lens_type: {
-                    enum: ("zoom" | "other" | "prime")[];
+                    enum: ("zoom" | "prime" | "other")[];
                 };
                 max_aperture: {
                     description: string;
@@ -687,7 +687,7 @@ export declare function buildAssetSchema(): {
                 };
                 lens_type: {
                     anyOf: ({
-                        enum: ("zoom" | "other" | "prime")[];
+                        enum: ("zoom" | "prime" | "other")[];
                         type?: undefined;
                     } | {
                         type: string;
@@ -1182,7 +1182,7 @@ export declare const ASSET_SCHEMA: {
                     description: string;
                 };
                 lens_type: {
-                    enum: ("zoom" | "other" | "prime")[];
+                    enum: ("zoom" | "prime" | "other")[];
                 };
                 max_aperture: {
                     description: string;
@@ -1240,7 +1240,7 @@ export declare const ASSET_SCHEMA: {
                 };
                 lens_type: {
                     anyOf: ({
-                        enum: ("zoom" | "other" | "prime")[];
+                        enum: ("zoom" | "prime" | "other")[];
                         type?: undefined;
                     } | {
                         type: string;

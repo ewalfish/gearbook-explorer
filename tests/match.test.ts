@@ -279,3 +279,54 @@ describe('precision guards — no cross-maker lens links or false camera auto-li
     expect(matchOne('Shanghai 上海 Shanghai 58-II (4 screws) 上海', catalog, 'camera').best?.entry.title).toBe('Shanghai 58-II')
   })
 })
+
+describe('under-specified lens names stay undecided for EVERY maker (not just Canon FD/FDn)', () => {
+  const underSpec = [
+    'Minolta 50mm 1:1.7',
+    'Minolta 50mm f/1.7',
+    'Minolta 1:1.7 50mm',
+    'Minolta 28mm f/2.8',
+    'Canon 100mm f/4 Macro',
+    'Canon 100mm 1:4 Macro',
+    'Canon 85mm f/1.8',
+    'Nikon 50mm f/1.4',
+    'Nikon 28mm f/2.8',
+    'Pentax 50mm f/1.7',
+    'Olympus 50mm f/1.8',
+    'Leica 50mm f/2',
+    'Sony 50mm f/1.8',
+    'Sigma 50mm f/1.4',
+    'Tamron 90mm f/2.8 Macro',
+    'Tokina 28mm f/2.8',
+    'Mamiya 80mm f/2.8',
+    'Carl Zeiss 50mm f/1.4',
+    'Vivitar 135mm f/2.8',
+    'Bronica 40mm f/4',
+    'Yashica 28mm f/2.8',
+  ]
+  for (const q of underSpec) {
+    it(`${q} is ambiguous and never clear-cut`, () => {
+      const r = matchOne(q, catalog, 'lens')
+      expect(r.ambiguous).toBe(true)
+      const second = r.scored[1]
+      const clear = Boolean(r.best && r.decision === 'auto' && r.best.s > AUTO && (!second || r.best.s - second.s >= 0.05))
+      expect(clear).toBe(false)
+    })
+  }
+
+  it('a specific lens query with its series/mount word STILL resolves clear-cut', () => {
+    for (const [q, expected] of [
+      ['Minolta AF 50mm f/1.7', 'Minolta AF 50mm f/1.7'],
+      ['Minolta MD Rokkor 50mm f/1.7', 'Minolta MD Rokkor 50mm f/1.7'],
+      ['Canon EF 85mm f/1.8 USM', 'Canon EF 85mm f/1.8 USM'],
+      ['Nikon Nikkor 50mm f/1.4 Ai-S', 'Nikon Nikkor 50mm f/1.4 Ai-S'],
+      ['SMC Pentax-M 50mm f/1.7', 'SMC Pentax-M 50mm f/1.7'],
+    ] as const) {
+      const r = matchOne(q, catalog, 'lens')
+      expect(r.decision, q).toBe('auto')
+      expect(r.ambiguous, q).toBe(false)
+      expect(r.best?.entry.title, q).toBe(expected)
+      expect(r.best!.s, q).toBeGreaterThan(AUTO)
+    }
+  })
+})

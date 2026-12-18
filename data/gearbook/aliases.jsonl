@@ -44860,7 +44860,6 @@
 {"alias":"Bronica MC 75mm f/2.8","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"correction"}
 {"alias":"Zenza Bronica Zenzanon 75mm f/2.8 MC","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"correction"}
 {"alias":"Zenzanon 75mm f/2.8 MC","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"correction"}
-{"alias":"Bronica 75mm f/2.8","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"correction"}
 {"alias":"Bronica Zenzanon 75mm f/2.8 MC","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"superseded"}
 {"alias":"Bronica Zenzanon MC 75mm f/28","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"punctuation"}
 {"alias":"Bronica Zenzanon MC 75mm f/2 8","gearbook_kind":"lens","gearbook_id":"630439c6c1f9f833","via":"punctuation"}
@@ -45352,14 +45351,12 @@
 {"alias":"Bronica Zenzanon 40mm f/4","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"name"}
 {"alias":"Zenza Bronica Zenzanon 40mm f/4","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"correction"}
 {"alias":"Zenzanon 40mm f/4","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"correction"}
-{"alias":"Bronica 40mm f/4","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"correction"}
 {"alias":"Bronica Zenzanon 1:4 40mm","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"ring"}
 {"alias":"Bronica Zenzanon 1:4 f=40mm","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"ring"}
 {"alias":"Bronica Zenzanon 1:4/40","gearbook_kind":"lens","gearbook_id":"b6fcf9cf675da0ec","via":"ring"}
 {"alias":"Bronica Zenzanon 50mm f/2.8","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"name"}
 {"alias":"Zenza Bronica Zenzanon 50mm f/2.8","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"correction"}
 {"alias":"Zenzanon 50mm f/2.8","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"correction"}
-{"alias":"Bronica 50mm f/2.8","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"correction"}
 {"alias":"Bronica Zenzanon 50mm f/28","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"punctuation"}
 {"alias":"Bronica Zenzanon 50mm f/2 8","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"punctuation"}
 {"alias":"Bronica Zenzanon 1:2.8 50mm","gearbook_kind":"lens","gearbook_id":"8a2f5a74f3722756","via":"ring"}
@@ -45386,7 +45383,6 @@
 {"alias":"Bronica Zenzanon 150mm f/3.5","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"name"}
 {"alias":"Zenza Bronica Zenzanon 150mm f/3.5","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"correction"}
 {"alias":"Zenzanon 150mm f/3.5","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"correction"}
-{"alias":"Bronica 150mm f/3.5","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"correction"}
 {"alias":"Bronica Zenzanon 150mm f/35","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"punctuation"}
 {"alias":"Bronica Zenzanon 150mm f/3 5","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"punctuation"}
 {"alias":"Bronica Zenzanon 1:3.5 150mm","gearbook_kind":"lens","gearbook_id":"3e175549663f9ecb","via":"ring"}
@@ -45562,8 +45558,7 @@
 {"alias":"Komura 1:2.8 f=100mm Bronica","gearbook_kind":"lens","gearbook_id":"aa3dbc427fdecd5f","via":"ring"}
 {"alias":"Komura 1:2.8/100 Bronica","gearbook_kind":"lens","gearbook_id":"aa3dbc427fdecd5f","via":"ring"}
 {"alias":"Komura 135mm f/2.8 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"name"}
-{"alias":"Komura 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"correction"}
-{"alias":"Sankyo Koki Komura 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"correction"}
+{"alias":"Sankyo Koki Komura 135mm f/2.8 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"correction"}
 {"alias":"135mm f/2.8 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"shorthand"}
 {"alias":"Komura 135mm f/28 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"punctuation"}
 {"alias":"Komura 135mm f/2 8 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"punctuation"}
@@ -45571,8 +45566,7 @@
 {"alias":"Komura 1:2.8 f=135mm Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"ring"}
 {"alias":"Komura 1:2.8/135 Bronica","gearbook_kind":"lens","gearbook_id":"a9de8136b9d02136","via":"ring"}
 {"alias":"Komura 135mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"name"}
-{"alias":"Komura 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"correction"}
-{"alias":"Sankyo Koki Komura 135mm f/3.5","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"correction"}
+{"alias":"Sankyo Koki Komura 135mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"correction"}
 {"alias":"135mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"shorthand"}
 {"alias":"Komura 135mm f/35 Bronica","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"punctuation"}
 {"alias":"Komura 135mm f/3 5 Bronica","gearbook_kind":"lens","gearbook_id":"8b0bce32e8c5ffde","via":"punctuation"}
@@ -45589,8 +45583,7 @@
 {"alias":"Komura 1:3.5 f=150mm Bronica","gearbook_kind":"lens","gearbook_id":"9980524f619f27ea","via":"ring"}
 {"alias":"Komura 1:3.5/150 Bronica","gearbook_kind":"lens","gearbook_id":"9980524f619f27ea","via":"ring"}
 {"alias":"Komura 200mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"name"}
-{"alias":"Komura 200mm f/3.5","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"correction"}
-{"alias":"Sankyo Koki Komura 200mm f/3.5","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"correction"}
+{"alias":"Sankyo Koki Komura 200mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"correction"}
 {"alias":"200mm f/3.5 Bronica","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"shorthand"}
 {"alias":"Komura 200mm f/35 Bronica","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"punctuation"}
 {"alias":"Komura 200mm f/3 5 Bronica","gearbook_kind":"lens","gearbook_id":"75ffbc5d1423cb9d","via":"punctuation"}
@@ -45632,7 +45625,6 @@
 {"alias":"Bronica Zenzanon-E 1:4.5/55 PCS Super-Angulon","gearbook_kind":"lens","gearbook_id":"bcddd0ba136b1c9c","via":"ring"}
 {"alias":"Carl Zeiss Jena Biometar 80mm f/2.8 MC Bronica","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"name"}
 {"alias":"Biometar 80mm f/2.8 MC Bronica","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"correction"}
-{"alias":"Carl Zeiss Jena Biometar 80mm f/2.8","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"correction"}
 {"alias":"Carl Zeiss Jena Biometar 80mm f/28 MC Bronica","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"punctuation"}
 {"alias":"Carl Zeiss Jena Biometar 80mm f/2 8 MC Bronica","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"punctuation"}
 {"alias":"Carl Zeiss Jena Biometar 1:2.8 80mm MC Bronica","gearbook_kind":"lens","gearbook_id":"13b017de2d925ec2","via":"ring"}
@@ -53606,7 +53598,6 @@
 {"alias":"Minolta Maxxum AF 20mm f/2.8","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"correction"}
 {"alias":"Minolta Dynax AF 20mm f/2.8","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"correction"}
 {"alias":"AF 20mm f/2.8","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"correction"}
-{"alias":"Minolta 20mm f/2.8","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"correction"}
 {"alias":"Minolta AF 20mm f/28","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"punctuation"}
 {"alias":"Minolta AF 20mm f/2 8","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"punctuation"}
 {"alias":"Minolta AF 1:2.8 20mm","gearbook_kind":"lens","gearbook_id":"5957de236103f82e","via":"ring"}
@@ -53616,7 +53607,6 @@
 {"alias":"Minolta Maxxum AF 24mm f/2.8","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"correction"}
 {"alias":"Minolta Dynax AF 24mm f/2.8","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"correction"}
 {"alias":"AF 24mm f/2.8","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"correction"}
-{"alias":"Minolta 24mm f/2.8","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"correction"}
 {"alias":"Minolta AF 24mm f/28","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"punctuation"}
 {"alias":"Minolta AF 24mm f/2 8","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"punctuation"}
 {"alias":"Minolta AF 1:2.8 24mm","gearbook_kind":"lens","gearbook_id":"2890dec1d374aeda","via":"ring"}
@@ -53634,7 +53624,6 @@
 {"alias":"Minolta Maxxum AF 28mm f/2.8","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"correction"}
 {"alias":"Minolta Dynax AF 28mm f/2.8","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"correction"}
 {"alias":"AF 28mm f/2.8","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"correction"}
-{"alias":"Minolta 28mm f/2.8","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"correction"}
 {"alias":"Minolta AF 28mm f/28","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"punctuation"}
 {"alias":"Minolta AF 28mm f/2 8","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"punctuation"}
 {"alias":"Minolta AF 1:2.8 28mm","gearbook_kind":"lens","gearbook_id":"d989b52622777a15","via":"ring"}
@@ -53662,7 +53651,6 @@
 {"alias":"Minolta Maxxum AF 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"correction"}
 {"alias":"Minolta Dynax AF 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"correction"}
 {"alias":"AF 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"correction"}
-{"alias":"Minolta 50mm f/1.4","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"correction"}
 {"alias":"Minolta AF 50mm f/14","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"punctuation"}
 {"alias":"Minolta AF 50mm f/1 4","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"punctuation"}
 {"alias":"Minolta AF 1:1.4 50mm","gearbook_kind":"lens","gearbook_id":"7d7f531e53426c78","via":"ring"}
@@ -53672,7 +53660,6 @@
 {"alias":"Minolta Maxxum AF 50mm f/1.7","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"correction"}
 {"alias":"Minolta Dynax AF 50mm f/1.7","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"correction"}
 {"alias":"AF 50mm f/1.7","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"correction"}
-{"alias":"Minolta 50mm f/1.7","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"correction"}
 {"alias":"Minolta AF 50mm f/17","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"punctuation"}
 {"alias":"Minolta AF 50mm f/1 7","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"punctuation"}
 {"alias":"Minolta AF 1:1.7 50mm","gearbook_kind":"lens","gearbook_id":"6be11ce39ce7f829","via":"ring"}
@@ -53696,7 +53683,6 @@
 {"alias":"Minolta Maxxum AF 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"correction"}
 {"alias":"Minolta Dynax AF 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"correction"}
 {"alias":"AF 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"correction"}
-{"alias":"Minolta 85mm f/1.4","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"correction"}
 {"alias":"Minolta AF 85mm f/14","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"punctuation"}
 {"alias":"Minolta AF 85mm f/1 4","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"punctuation"}
 {"alias":"Minolta AF 1:1.4 85mm","gearbook_kind":"lens","gearbook_id":"ceeb4b4561564a89","via":"ring"}
@@ -53728,7 +53714,6 @@
 {"alias":"Minolta Maxxum AF 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"correction"}
 {"alias":"Minolta Dynax AF 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"correction"}
 {"alias":"AF 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"correction"}
-{"alias":"Minolta 135mm f/2.8","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"correction"}
 {"alias":"Minolta AF 135mm f/28","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"punctuation"}
 {"alias":"Minolta AF 135mm f/2 8","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"punctuation"}
 {"alias":"Minolta AF 1:2.8 135mm","gearbook_kind":"lens","gearbook_id":"3f653f8782bf7ec5","via":"ring"}
@@ -55173,7 +55158,6 @@
 {"alias":"Nikon Nikkor 360-1200mm f/11 ED Ai-S","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"name"}
 {"alias":"Nikon Zoom-Nikkor 360-1200mm f/11 ED AI-S","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"correction"}
 {"alias":"Nikkor 360-1200mm f/11 ED AIS","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"correction"}
-{"alias":"Nikon 360-1200mm f/11","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"correction"}
 {"alias":"Nikkor 360-1200mm f/11 ED Ai-S","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"shorthand"}
 {"alias":"Nikon Nikkor 3601200mm f/11 ED AiS","gearbook_kind":"lens","gearbook_id":"f794ccdb6519cf05","via":"punctuation"}
 {"alias":"Nikon Nikkor 35-70mm f/3.5-4.8 Ai-S","gearbook_kind":"lens","gearbook_id":"af9fa3a3a0609e79","via":"name"}
@@ -55986,7 +55970,6 @@
 {"alias":"Olympus Zuiko Digital 1:3.5-5.6 f=14-45mm","gearbook_kind":"lens","gearbook_id":"57a3d3e7f5b1888a","via":"ring"}
 {"alias":"Olympus Zuiko Digital 14-54mm f/2.8-3.5","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"name"}
 {"alias":"ZD 14-54mm","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"correction"}
-{"alias":"Olympus 14-54mm f/2.8-3.5","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"correction"}
 {"alias":"ZUIKO DIGITAL 14-54mm F2.8-3.5","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"correction"}
 {"alias":"Zuiko Digital 14-54mm f/2.8-3.5","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"shorthand"}
 {"alias":"Olympus Zuiko Digital 1454mm f/2835","gearbook_kind":"lens","gearbook_id":"f6766d489bc52581","via":"punctuation"}
